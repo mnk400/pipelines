@@ -12,8 +12,8 @@
       "height": 2103,
       "tags": [],
       "popularity": {
-        "score": 274.7,
-        "pageviews_365d": 5231,
+        "score": 275.3,
+        "pageviews_365d": 5352,
         "sitelinks": 8,
         "globalusage": 47
       },
@@ -148,10 +148,10 @@
       "height": 1307,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Helene Bailly Gallery"
@@ -216,8 +216,8 @@
       "height": 3510,
       "tags": [],
       "popularity": {
-        "score": 197.4,
-        "pageviews_365d": 532,
+        "score": 198.6,
+        "pageviews_365d": 558,
         "sitelinks": 2,
         "globalusage": 18
       },
@@ -250,10 +250,10 @@
       "height": 2043,
       "tags": [],
       "popularity": {
-        "score": 188.6,
-        "pageviews_365d": 782,
+        "score": 195.3,
+        "pageviews_365d": 913,
         "sitelinks": 2,
-        "globalusage": 2
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Southampton City Art Gallery"
@@ -276,18 +276,18 @@
     },
     {
       "id": "wd-Q17492983",
-      "title": "Sisley-Héron",
+      "title": "Le Héron aux ailes déployées",
       "year": "1867",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sisley-H%C3%A9ron.JPG/960px-Sisley-H%C3%A9ron.JPG",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sisley-H%C3%A9ron.JPG",
-      "width": 1977,
-      "height": 1636,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Le_H%C3%A9ron_aux_ailes_d%C3%A9ploy%C3%A9es.jpg/960px-Le_H%C3%A9ron_aux_ailes_d%C3%A9ploy%C3%A9es.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/7/77/Le_H%C3%A9ron_aux_ailes_d%C3%A9ploy%C3%A9es.jpg",
+      "width": 1905,
+      "height": 1550,
       "tags": [],
       "popularity": {
-        "score": 17.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 5
+        "score": 166.5,
+        "pageviews_365d": 199,
+        "sitelinks": 2,
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -304,7 +304,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.museefabre.fr/\">https://www.museefabre.fr/</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -385,8 +385,8 @@
       "height": 355,
       "tags": [],
       "popularity": {
-        "score": 251.9,
-        "pageviews_365d": 3648,
+        "score": 252.8,
+        "pageviews_365d": 3791,
         "sitelinks": 5,
         "globalusage": 17
       },
@@ -419,10 +419,10 @@
       "height": 2358,
       "tags": [],
       "popularity": {
-        "score": 34,
+        "score": 34.7,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 14
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Museum collection Am Römerholz"
@@ -550,10 +550,10 @@
       "height": 185,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 4
       },
       "meta": {
         "Series": "seine"
@@ -584,10 +584,10 @@
       "height": 3150,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -612,16 +612,16 @@
       "id": "wd-Q3563746",
       "title": "Vue du canal Saint-Martin",
       "year": "1870",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sisley%2C_St_Martin_Canal_1870.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Sisley%2C_St_Martin_Canal_1870.jpg",
-      "width": 800,
-      "height": 602,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/de/Alfred_Sisley_-_Vue_du_canal_Saint-Martin.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/d/de/Alfred_Sisley_-_Vue_du_canal_Saint-Martin.jpg",
+      "width": 850,
+      "height": 645,
       "tags": [],
       "popularity": {
-        "score": 269.9,
-        "pageviews_365d": 5858,
+        "score": 259.4,
+        "pageviews_365d": 6088,
         "sitelinks": 7,
-        "globalusage": 24
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -638,7 +638,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://arte-historia.com/paisajes-de-sisley-pintor-impresionista\">http://arte-historia.com/paisajes-de-sisley-pintor-impresionista</a>",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.musee-orsay.fr\">https://www.musee-orsay.fr</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -715,10 +715,10 @@
       "height": 1393,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "seine"
@@ -814,8 +814,8 @@
       "height": 321,
       "tags": [],
       "popularity": {
-        "score": 236.5,
-        "pageviews_365d": 2286,
+        "score": 237.5,
+        "pageviews_365d": 2374,
         "sitelinks": 4,
         "globalusage": 14
       },
@@ -1051,10 +1051,10 @@
       "height": 2627,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -1151,8 +1151,8 @@
       "height": 1671,
       "tags": [],
       "popularity": {
-        "score": 252.7,
-        "pageviews_365d": 3610,
+        "score": 253.3,
+        "pageviews_365d": 3695,
         "sitelinks": 5,
         "globalusage": 19
       },
@@ -1221,10 +1221,10 @@
       "height": 6074,
       "tags": [],
       "popularity": {
-        "score": 11,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 2
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Norton Simon Museum",
@@ -1290,8 +1290,8 @@
       "height": 521,
       "tags": [],
       "popularity": {
-        "score": 206.3,
-        "pageviews_365d": 1042,
+        "score": 206.8,
+        "pageviews_365d": 1064,
         "sitelinks": 1,
         "globalusage": 12
       },
@@ -1325,8 +1325,8 @@
       "height": 1716,
       "tags": [],
       "popularity": {
-        "score": 211,
-        "pageviews_365d": 1017,
+        "score": 211.4,
+        "pageviews_365d": 1033,
         "sitelinks": 3,
         "globalusage": 10
       },
@@ -1372,8 +1372,8 @@
         "qid": "Q115196577",
         "source": "wikidata",
         "dimensions": {
-          "height_cm": 22,
-          "width_cm": 38
+          "height_cm": 46,
+          "width_cm": 61
         },
         "license": {
           "short_name": "Public domain",
@@ -1394,8 +1394,8 @@
       "height": 1352,
       "tags": [],
       "popularity": {
-        "score": 257.4,
-        "pageviews_365d": 4131,
+        "score": 258.7,
+        "pageviews_365d": 4346,
         "sitelinks": 5,
         "globalusage": 22
       },
@@ -1429,10 +1429,10 @@
       "height": 626,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Memphis Brooks Museum of Art"
@@ -1463,10 +1463,10 @@
       "height": 4429,
       "tags": [],
       "popularity": {
-        "score": 304.1,
-        "pageviews_365d": 13483,
+        "score": 304.5,
+        "pageviews_365d": 13779,
         "sitelinks": 9,
-        "globalusage": 75
+        "globalusage": 74
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -1497,10 +1497,10 @@
       "height": 871,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Fogg Museum"
@@ -1528,8 +1528,8 @@
       "height": 757,
       "tags": [],
       "popularity": {
-        "score": 248.3,
-        "pageviews_365d": 2870,
+        "score": 249.2,
+        "pageviews_365d": 2973,
         "sitelinks": 5,
         "globalusage": 22
       },
@@ -1597,8 +1597,8 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 239.6,
-        "pageviews_365d": 2738,
+        "score": 240.2,
+        "pageviews_365d": 2801,
         "sitelinks": 4,
         "globalusage": 12
       },
@@ -1693,16 +1693,16 @@
       "id": "wd-Q67089951",
       "title": "The Route from Saint-Germain to Marly",
       "year": "1872",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Route_from_Saint-Germain_to_Marly_by_Alfred_Sisley.jpg/960px-The_Route_from_Saint-Germain_to_Marly_by_Alfred_Sisley.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_Route_from_Saint-Germain_to_Marly_by_Alfred_Sisley.jpg",
-      "width": 1000,
-      "height": 751,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Alfred_Sisley_-_The_Route_from_Saint-Germain_to_Marly.jpg/960px-Alfred_Sisley_-_The_Route_from_Saint-Germain_to_Marly.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Alfred_Sisley_-_The_Route_from_Saint-Germain_to_Marly.jpg",
+      "width": 1200,
+      "height": 898,
       "tags": [],
       "popularity": {
-        "score": 192.8,
-        "pageviews_365d": 551,
+        "score": 184,
+        "pageviews_365d": 581,
         "sitelinks": 2,
-        "globalusage": 10
+        "globalusage": 3
       },
       "meta": {
         "Collection": "McNay Art Museum",
@@ -1719,7 +1719,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "McNay Art Museum",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://collection.mcnayart.org\">https://collection.mcnayart.org</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -1769,8 +1769,8 @@
       "height": 480,
       "tags": [],
       "popularity": {
-        "score": 251.2,
-        "pageviews_365d": 2840,
+        "score": 251.6,
+        "pageviews_365d": 2888,
         "sitelinks": 6,
         "globalusage": 26
       },
@@ -1790,6 +1790,37 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://notesdemusees.blogspot.fr/2008/11/aix-les-bains.html\">http://notesdemusees.blogspot.fr/2008/11/aix-les-bains.html</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q112219878",
+      "title": "The Seine at Argenteuil, Sun",
+      "year": "1872",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Seine_at_Argenteuil%2C_Sun%2C_Alfred_Sisley.jpg/960px-The_Seine_at_Argenteuil%2C_Sun%2C_Alfred_Sisley.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Seine_at_Argenteuil%2C_Sun%2C_Alfred_Sisley.jpg",
+      "width": 1024,
+      "height": 734,
+      "tags": [],
+      "popularity": {
+        "score": 11,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 2
+      },
+      "meta": {
+        "Collection": "Hermann Göring Collection",
+        "Series": "seine"
+      },
+      "extras": {
+        "qid": "Q112219878",
+        "source": "wikidata",
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://pl.pinterest.com/pin/356065914264490412/\">https://pl.pinterest.com/pin/356065914264490412/</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -1869,10 +1900,10 @@
       "height": 2595,
       "tags": [],
       "popularity": {
-        "score": 259.6,
-        "pageviews_365d": 5029,
+        "score": 260.5,
+        "pageviews_365d": 5078,
         "sitelinks": 6,
-        "globalusage": 14
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Hermitage Museum",
@@ -2032,10 +2063,10 @@
       "height": 2265,
       "tags": [],
       "popularity": {
-        "score": 224.9,
-        "pageviews_365d": 1237,
+        "score": 225.1,
+        "pageviews_365d": 1265,
         "sitelinks": 2,
-        "globalusage": 35
+        "globalusage": 34
       },
       "meta": {
         "Collection": "Montreal Museum of Fine Arts",
@@ -2262,8 +2293,8 @@
       "height": 2472,
       "tags": [],
       "popularity": {
-        "score": 251.4,
-        "pageviews_365d": 4916,
+        "score": 250.9,
+        "pageviews_365d": 4818,
         "sitelinks": 6,
         "globalusage": 6
       },
@@ -2395,8 +2426,8 @@
       "height": 1787,
       "tags": [],
       "popularity": {
-        "score": 224.1,
-        "pageviews_365d": 929,
+        "score": 227.4,
+        "pageviews_365d": 1064,
         "sitelinks": 3,
         "globalusage": 50
       },
@@ -2668,8 +2699,8 @@
       "height": 1917,
       "tags": [],
       "popularity": {
-        "score": 258.5,
-        "pageviews_365d": 5909,
+        "score": 257.5,
+        "pageviews_365d": 5661,
         "sitelinks": 6,
         "globalusage": 8
       },
@@ -3131,10 +3162,10 @@
       "height": 898,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Kreeger Museum",
@@ -3263,8 +3294,8 @@
       "height": 494,
       "tags": [],
       "popularity": {
-        "score": 204.2,
-        "pageviews_365d": 871,
+        "score": 206.5,
+        "pageviews_365d": 955,
         "sitelinks": 2,
         "globalusage": 10
       },
@@ -3602,10 +3633,10 @@
       "height": 3902,
       "tags": [],
       "popularity": {
-        "score": 211.1,
-        "pageviews_365d": 914,
+        "score": 211.8,
+        "pageviews_365d": 929,
         "sitelinks": 1,
-        "globalusage": 28
+        "globalusage": 29
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -3701,8 +3732,8 @@
       "height": 2597,
       "tags": [],
       "popularity": {
-        "score": 257,
-        "pageviews_365d": 4292,
+        "score": 257.4,
+        "pageviews_365d": 4360,
         "sitelinks": 4,
         "globalusage": 23
       },
@@ -3836,10 +3867,10 @@
       "height": 902,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Foundation E.G. Bührle Collection"
@@ -4053,7 +4084,7 @@
         "qid": "Q23940226",
         "source": "wikidata",
         "dimensions": {
-          "height_cm": 55.88,
+          "height_cm": 55,
           "width_cm": 45.72
         },
         "license": {
@@ -4145,8 +4176,8 @@
       "height": 521,
       "tags": [],
       "popularity": {
-        "score": 197.9,
-        "pageviews_365d": 768,
+        "score": 198.2,
+        "pageviews_365d": 776,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -4245,7 +4276,7 @@
       "tags": [],
       "popularity": {
         "score": 250.2,
-        "pageviews_365d": 3584,
+        "pageviews_365d": 3595,
         "sitelinks": 4,
         "globalusage": 18
       },
@@ -4264,7 +4295,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"//www.google.com/culturalinstitute/asset-viewer/ngH5Yu6kjgl6Zw\">ngH5Yu6kjgl6Zw at Google Cultural Institute</a> maximum zoom level",
+          "credit": "<a href=\"https://en.wikipedia.org/wiki/en:Google_Arts_%26_Culture\" class=\"extiw\" title=\"w:en:Google Arts &amp; Culture\"><span title=\"app and website exploring partner museums\">Google Arts &amp; Culture</span></a>  — <a rel=\"nofollow\" class=\"external text\" href=\"//www.google.com/culturalinstitute/asset-viewer/ngH5Yu6kjgl6Zw\">ngH5Yu6kjgl6Zw</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -4279,8 +4310,8 @@
       "height": 635,
       "tags": [],
       "popularity": {
-        "score": 234.8,
-        "pageviews_365d": 2394,
+        "score": 235.4,
+        "pageviews_365d": 2456,
         "sitelinks": 3,
         "globalusage": 13
       },
@@ -4379,10 +4410,10 @@
       "height": 1805,
       "tags": [],
       "popularity": {
-        "score": 274.4,
-        "pageviews_365d": 6232,
-        "sitelinks": 8,
-        "globalusage": 29
+        "score": 277.1,
+        "pageviews_365d": 6487,
+        "sitelinks": 9,
+        "globalusage": 31
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -4414,8 +4445,8 @@
       "height": 1944,
       "tags": [],
       "popularity": {
-        "score": 165.3,
-        "pageviews_365d": 233,
+        "score": 168,
+        "pageviews_365d": 260,
         "sitelinks": 2,
         "globalusage": 5
       },
@@ -4650,8 +4681,8 @@
       "height": 1702,
       "tags": [],
       "popularity": {
-        "score": 264.9,
-        "pageviews_365d": 4248,
+        "score": 265.8,
+        "pageviews_365d": 4398,
         "sitelinks": 7,
         "globalusage": 33
       },
@@ -4718,8 +4749,8 @@
       "height": 2090,
       "tags": [],
       "popularity": {
-        "score": 250,
-        "pageviews_365d": 3180,
+        "score": 250.8,
+        "pageviews_365d": 3284,
         "sitelinks": 6,
         "globalusage": 17
       },
@@ -5120,8 +5151,8 @@
       "height": 1558,
       "tags": [],
       "popularity": {
-        "score": 256.6,
-        "pageviews_365d": 4700,
+        "score": 257,
+        "pageviews_365d": 4767,
         "sitelinks": 3,
         "globalusage": 22
       },
@@ -5313,10 +5344,10 @@
       "height": 219,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Q214867",
@@ -5349,8 +5380,8 @@
       "height": 2286,
       "tags": [],
       "popularity": {
-        "score": 266.3,
-        "pageviews_365d": 5369,
+        "score": 268,
+        "pageviews_365d": 5753,
         "sitelinks": 5,
         "globalusage": 28
       },
@@ -5756,7 +5787,7 @@
       "tags": [],
       "popularity": {
         "score": 228.7,
-        "pageviews_365d": 2635,
+        "pageviews_365d": 2636,
         "sitelinks": 3,
         "globalusage": 5
       },
@@ -5965,8 +5996,8 @@
       "height": 2179,
       "tags": [],
       "popularity": {
-        "score": 261.6,
-        "pageviews_365d": 4594,
+        "score": 263,
+        "pageviews_365d": 4859,
         "sitelinks": 9,
         "globalusage": 15
       },
@@ -6000,10 +6031,10 @@
       "height": 5046,
       "tags": [],
       "popularity": {
-        "score": 264.9,
-        "pageviews_365d": 4181,
+        "score": 265.4,
+        "pageviews_365d": 4232,
         "sitelinks": 5,
-        "globalusage": 46
+        "globalusage": 47
       },
       "meta": {
         "Collection": "Walters Art Museum"
@@ -6477,10 +6508,10 @@
       "height": 146,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 6
       },
       "meta": {
         "Series": "marly"
@@ -6511,8 +6542,8 @@
       "height": 687,
       "tags": [],
       "popularity": {
-        "score": 220.9,
-        "pageviews_365d": 1841,
+        "score": 222.1,
+        "pageviews_365d": 1926,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -6711,8 +6742,8 @@
       "height": 945,
       "tags": [],
       "popularity": {
-        "score": 283.9,
-        "pageviews_365d": 9512,
+        "score": 284.8,
+        "pageviews_365d": 9847,
         "sitelinks": 8,
         "globalusage": 26
       },
@@ -7188,41 +7219,6 @@
       }
     },
     {
-      "id": "wd-Q78833028",
-      "title": "Sisley - Snow-Effect-At-Louveciennes-2",
-      "year": "1876",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sisley_-_Snow-Effect-At-Louveciennes-2.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sisley_-_Snow-Effect-At-Louveciennes-2.jpg",
-      "width": 300,
-      "height": 243,
-      "tags": [],
-      "popularity": {
-        "score": 11,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 2
-      },
-      "meta": {
-        "Collection": "Collection Rau for UNICEF",
-        "Series": "marly"
-      },
-      "extras": {
-        "qid": "Q78833028",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 50,
-          "width_cm": 61
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9\">https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "wd-Q136378918",
       "title": "Sisley - street-scene-in-marly-1876",
       "year": "1876",
@@ -7368,10 +7364,10 @@
       "height": 210,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Museum of Fine Arts of Lyon",
@@ -7389,6 +7385,41 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.wikiart.org/ru/alfred-sisley\">https://www.wikiart.org/ru/alfred-sisley</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q78833028",
+      "title": "Snow Effect at Louveciennes",
+      "year": "1876",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sisley_-_Snow-Effect-At-Louveciennes-2.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sisley_-_Snow-Effect-At-Louveciennes-2.jpg",
+      "width": 300,
+      "height": 243,
+      "tags": [],
+      "popularity": {
+        "score": 11,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 2
+      },
+      "meta": {
+        "Collection": "Collection Rau for UNICEF",
+        "Series": "marly"
+      },
+      "extras": {
+        "qid": "Q78833028",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 50,
+          "width_cm": 61
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9\">https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -7438,8 +7469,8 @@
       "height": 3326,
       "tags": [],
       "popularity": {
-        "score": 234.1,
-        "pageviews_365d": 2455,
+        "score": 235.4,
+        "pageviews_365d": 2590,
         "sitelinks": 6,
         "globalusage": 6
       },
@@ -7610,8 +7641,8 @@
       "height": 662,
       "tags": [],
       "popularity": {
-        "score": 196.4,
-        "pageviews_365d": 661,
+        "score": 200.3,
+        "pageviews_365d": 773,
         "sitelinks": 2,
         "globalusage": 9
       },
@@ -7714,8 +7745,8 @@
       "height": 1909,
       "tags": [],
       "popularity": {
-        "score": 270.5,
-        "pageviews_365d": 3788,
+        "score": 271.6,
+        "pageviews_365d": 3961,
         "sitelinks": 8,
         "globalusage": 69
       },
@@ -7783,8 +7814,8 @@
       "height": 410,
       "tags": [],
       "popularity": {
-        "score": 241.4,
-        "pageviews_365d": 2707,
+        "score": 242,
+        "pageviews_365d": 2771,
         "sitelinks": 4,
         "globalusage": 15
       },
@@ -8028,8 +8059,8 @@
       "height": 2052,
       "tags": [],
       "popularity": {
-        "score": 218,
-        "pageviews_365d": 1232,
+        "score": 218.7,
+        "pageviews_365d": 1269,
         "sitelinks": 4,
         "globalusage": 10
       },
@@ -8353,6 +8384,41 @@
       }
     },
     {
+      "id": "wd-Q141739517",
+      "title": "Seine at Sunrise",
+      "year": "1877",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/La_Seine_%C3%A0_Billancourt%2C_vue_sur_le_viaduc_d%27Auteuil.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/3/33/La_Seine_%C3%A0_Billancourt%2C_vue_sur_le_viaduc_d%27Auteuil.jpg",
+      "width": 605,
+      "height": 495,
+      "tags": [],
+      "popularity": {
+        "score": 13.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 3
+      },
+      "meta": {
+        "Collection": "Mohamed Mahmoud Khalil Museum",
+        "Series": "seine"
+      },
+      "extras": {
+        "qid": "Q141739517",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 46,
+          "width_cm": 55
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.impressionism.nl/sisley-1877-expo/\">https://www.impressionism.nl/sisley-1877-expo/</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q28130743",
       "title": "Sèvres Bridge (Le Pont de Sèvres)",
       "year": "1877",
@@ -8599,8 +8665,8 @@
       "height": 2407,
       "tags": [],
       "popularity": {
-        "score": 261.1,
-        "pageviews_365d": 4226,
+        "score": 262.1,
+        "pageviews_365d": 4397,
         "sitelinks": 8,
         "globalusage": 20
       },
@@ -8634,10 +8700,10 @@
       "height": 2952,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 25.6,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 11
+        "globalusage": 12
       },
       "meta": {
         "Collection": "National Gallery Prague",
@@ -8669,10 +8735,10 @@
       "height": 662,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 9
       },
       "meta": {
         "Collection": "National Gallery",
@@ -8809,10 +8875,10 @@
       "height": 1933,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {
         "Collection": "Dixon Gallery and Gardens",
@@ -8840,10 +8906,10 @@
       "height": 2579,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Führermuseum",
@@ -9134,7 +9200,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.sothebys.com/en/auctions/ecatalogue/2016/impressionist-modern-art-day-sale-n09498/lot.403.html\">http://www.sothebys.com/en/auctions/ecatalogue/2016/impressionist-modern-art-day-sale-n09498/lot.403.html</a>",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/auctions/ecatalogue/2016/impressionist-modern-art-day-sale-n09498/lot.403.html\">https://www.sothebys.com/en/auctions/ecatalogue/2016/impressionist-modern-art-day-sale-n09498/lot.403.html</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
         }
       }
@@ -9244,8 +9310,8 @@
       "height": 4253,
       "tags": [],
       "popularity": {
-        "score": 252.8,
-        "pageviews_365d": 3706,
+        "score": 253.6,
+        "pageviews_365d": 3818,
         "sitelinks": 5,
         "globalusage": 18
       },
@@ -11529,6 +11595,38 @@
       }
     },
     {
+      "id": "wd-Q141679106",
+      "title": "Petit pont sur l'Orvanne, matinée de mars",
+      "year": "1880",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/88/Petit_pont_sur_l%27Orvanne%2C_matin%C3%A9e_de_mars.png",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/8/88/Petit_pont_sur_l%27Orvanne%2C_matin%C3%A9e_de_mars.png",
+      "width": 672,
+      "height": 504,
+      "tags": [],
+      "popularity": {
+        "score": 13.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 3
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q141679106",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 50,
+          "width_cm": 65
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://lesamisdesisley.my.canva.site/\">https://lesamisdesisley.my.canva.site/</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q60607747",
       "title": "River Banks at Veneux",
       "year": "1880",
@@ -11813,38 +11911,6 @@
       }
     },
     {
-      "id": "wd-Q136457444",
-      "title": "Sisley - Walnut-Tree-In-A-Thomery-Field",
-      "year": "1880",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sisley_-_Walnut-Tree-In-A-Thomery-Field.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sisley_-_Walnut-Tree-In-A-Thomery-Field.jpg",
-      "width": 300,
-      "height": 241,
-      "tags": [],
-      "popularity": {
-        "score": 17.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 5
-      },
-      "meta": {},
-      "extras": {
-        "qid": "Q136457444",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 57.8,
-          "width_cm": 71.8
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9\">https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "wd-Q3234637",
       "title": "Small Meadows in Spring - By",
       "year": "1880",
@@ -11854,10 +11920,10 @@
       "height": 818,
       "tags": [],
       "popularity": {
-        "score": 261.3,
-        "pageviews_365d": 5248,
+        "score": 260.1,
+        "pageviews_365d": 5125,
         "sitelinks": 6,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {
         "Collection": "National Gallery"
@@ -11984,10 +12050,10 @@
       "height": 814,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Kröller-Müller Museum"
@@ -12014,8 +12080,8 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 228.8,
-        "pageviews_365d": 1665,
+        "score": 229.6,
+        "pageviews_365d": 1721,
         "sitelinks": 3,
         "globalusage": 18
       },
@@ -12314,6 +12380,40 @@
       }
     },
     {
+      "id": "wd-Q136457444",
+      "title": "Walnuttree on the meadow at Thomery",
+      "year": "1880",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sisley%2C_Alfred_-_Walnuttree_on_the_Meadow_at_Thomery_-_Sotheby%27s_2012.webp/960px-Sisley%2C_Alfred_-_Walnuttree_on_the_Meadow_at_Thomery_-_Sotheby%27s_2012.webp",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/8/89/Sisley%2C_Alfred_-_Walnuttree_on_the_Meadow_at_Thomery_-_Sotheby%27s_2012.webp",
+      "width": 2880,
+      "height": 2320,
+      "tags": [],
+      "popularity": {
+        "score": 13.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 3
+      },
+      "meta": {
+        "Collection": "Toledo Museum of Art"
+      },
+      "extras": {
+        "qid": "Q136457444",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 57.8,
+          "width_cm": 71.8
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/auctions/ecatalogue/2012/impressionist-modern-art-evening-sale-n08850/lot.57.html\">https://www.sothebys.com/en/auctions/ecatalogue/2012/impressionist-modern-art-evening-sale-n08850/lot.57.html</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q19820438",
       "title": "Banks of the Loing, Autumn Effect",
       "year": "1881",
@@ -12323,8 +12423,8 @@
       "height": 3579,
       "tags": [],
       "popularity": {
-        "score": 179.2,
-        "pageviews_365d": 302,
+        "score": 181.7,
+        "pageviews_365d": 333,
         "sitelinks": 1,
         "globalusage": 18
       },
@@ -13407,38 +13507,6 @@
       }
     },
     {
-      "id": "wd-Q137430575",
-      "title": "Sisley - The-Plain-Of-Thomery-And-The-Village-Of-Champagne",
-      "year": "1882",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sisley_-_The-Plain-Of-Thomery-And-The-Village-Of-Champagne.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sisley_-_The-Plain-Of-Thomery-And-The-Village-Of-Champagne.jpg",
-      "width": 300,
-      "height": 216,
-      "tags": [],
-      "popularity": {
-        "score": 17.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 5
-      },
-      "meta": {},
-      "extras": {
-        "qid": "Q137430575",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 53.8,
-          "width_cm": 73.6
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9\">https://www.alfredsisley.org/the-complete-works.html?ps=96&amp;pageno=9</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "wd-Q136368578",
       "title": "Sisley, Alfred - Canal du Loing - Chemin de halage - Christies 2006",
       "year": "1882",
@@ -13578,6 +13646,38 @@
       }
     },
     {
+      "id": "wd-Q137430575",
+      "title": "The Thomery Plain and the village of Champagne",
+      "year": "1882",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Sisley%2C_Alfred_-_La_Plaine_de_Thomery_et_le_village_de_Champagne.jpg/960px-Sisley%2C_Alfred_-_La_Plaine_de_Thomery_et_le_village_de_Champagne.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/0/07/Sisley%2C_Alfred_-_La_Plaine_de_Thomery_et_le_village_de_Champagne.jpg",
+      "width": 4096,
+      "height": 3058,
+      "tags": [],
+      "popularity": {
+        "score": 17.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 5
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q137430575",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 53.8,
+          "width_cm": 73.6
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/buy/auction/2025/modern-contemporary-evening-auction-l25006/la-plaine-de-thomery-et-le-village-de-champagne\">https://www.sothebys.com/en/buy/auction/2025/modern-contemporary-evening-auction-l25006/la-plaine-de-thomery-et-le-village-de-champagne</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q124743883",
       "title": "Walnut trees, sunset effect—first days of october",
       "year": "1882",
@@ -13653,8 +13753,8 @@
       "height": 1456,
       "tags": [],
       "popularity": {
-        "score": 207.3,
-        "pageviews_365d": 1120,
+        "score": 208.1,
+        "pageviews_365d": 1154,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -13823,8 +13923,8 @@
       "height": 4693,
       "tags": [],
       "popularity": {
-        "score": 206,
-        "pageviews_365d": 849,
+        "score": 207.3,
+        "pageviews_365d": 894,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -14994,8 +15094,8 @@
       "height": 1460,
       "tags": [],
       "popularity": {
-        "score": 211.7,
-        "pageviews_365d": 1175,
+        "score": 212.3,
+        "pageviews_365d": 1201,
         "sitelinks": 2,
         "globalusage": 10
       },
@@ -17812,8 +17912,8 @@
       "height": 2132,
       "tags": [],
       "popularity": {
-        "score": 230.7,
-        "pageviews_365d": 2422,
+        "score": 231.1,
+        "pageviews_365d": 2463,
         "sitelinks": 3,
         "globalusage": 8
       },
@@ -18691,10 +18791,10 @@
       "height": 2556,
       "tags": [],
       "popularity": {
-        "score": 38.7,
+        "score": 39.1,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 23
+        "globalusage": 24
       },
       "meta": {
         "Collection": "Musée d'Orsay",
@@ -20247,10 +20347,10 @@
       "height": 205,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Munich Central Collecting Point"
@@ -20508,8 +20608,8 @@
       "height": 387,
       "tags": [],
       "popularity": {
-        "score": 251.5,
-        "pageviews_365d": 3546,
+        "score": 252.2,
+        "pageviews_365d": 3635,
         "sitelinks": 6,
         "globalusage": 15
       },
@@ -20737,10 +20837,10 @@
       "height": 425,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 6.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 1
       },
       "meta": {},
       "extras": {
@@ -20756,34 +20856,6 @@
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.christies.com/lot/lot-1780619\">https://www.christies.com/lot/lot-1780619</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Sisley\" class=\"extiw\" title=\"w:en:Alfred Sisley\"><span title=\"French, British painter (1839–1899)\">Alfred Sisley</span></a></bdi>"
-        }
-      }
-    },
-    {
-      "id": "wd-Q138281627",
-      "title": "Le Chemin de Saint-Mammès, le matin",
-      "year": "1890",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Chemin_de_Saint-Mamm%C3%A8s%2C_le_matin_-_Alfred_Sisley.jpg/960px-Le_Chemin_de_Saint-Mamm%C3%A8s%2C_le_matin_-_Alfred_Sisley.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Le_Chemin_de_Saint-Mamm%C3%A8s%2C_le_matin_-_Alfred_Sisley.jpg",
-      "width": 4096,
-      "height": 3521,
-      "tags": [],
-      "popularity": {
-        "score": 13.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 3
-      },
-      "meta": {},
-      "extras": {
-        "qid": "Q138281627",
-        "source": "wikidata",
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/buy/auction/2025/modern-day-auction-l25007/la-chemin-de-saint-mammes-le-matin\">https://www.sothebys.com/en/buy/auction/2025/modern-day-auction-l25007/la-chemin-de-saint-mammes-le-matin</a>",
-          "artist": "Alfred Sisley"
         }
       }
     },
@@ -21703,8 +21775,8 @@
       "height": 3126,
       "tags": [],
       "popularity": {
-        "score": 187.1,
-        "pageviews_365d": 499,
+        "score": 188.3,
+        "pageviews_365d": 523,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -22116,8 +22188,8 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 229.5,
-        "pageviews_365d": 1791,
+        "score": 231,
+        "pageviews_365d": 1903,
         "sitelinks": 3,
         "globalusage": 16
       },
@@ -22650,8 +22722,8 @@
       "height": 3665,
       "tags": [],
       "popularity": {
-        "score": 184.9,
-        "pageviews_365d": 371,
+        "score": 187.4,
+        "pageviews_365d": 410,
         "sitelinks": 1,
         "globalusage": 19
       },
@@ -22992,8 +23064,8 @@
       "height": 4047,
       "tags": [],
       "popularity": {
-        "score": 270.6,
-        "pageviews_365d": 6020,
+        "score": 271.8,
+        "pageviews_365d": 6327,
         "sitelinks": 7,
         "globalusage": 24
       },
@@ -23971,8 +24043,8 @@
       "height": 2836,
       "tags": [],
       "popularity": {
-        "score": 207.6,
-        "pageviews_365d": 904,
+        "score": 208.1,
+        "pageviews_365d": 925,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -24175,10 +24247,10 @@
       "height": 2124,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 25.6,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 11
+        "globalusage": 12
       },
       "meta": {
         "Collection": "Morohashi Museum of Modern Art"
@@ -25013,10 +25085,10 @@
       "height": 231,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Artizon Museum"
@@ -25242,10 +25314,10 @@
       "height": 535,
       "tags": [],
       "popularity": {
-        "score": 11,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 2
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Landesmuseum Hannover"
@@ -26105,8 +26177,8 @@
       "height": 960,
       "tags": [],
       "popularity": {
-        "score": 197.2,
-        "pageviews_365d": 683,
+        "score": 198.1,
+        "pageviews_365d": 709,
         "sitelinks": 2,
         "globalusage": 9
       },
@@ -26495,8 +26567,8 @@
       "height": 4049,
       "tags": [],
       "popularity": {
-        "score": 210.9,
-        "pageviews_365d": 1052,
+        "score": 211.8,
+        "pageviews_365d": 1090,
         "sitelinks": 3,
         "globalusage": 9
       },
@@ -27025,7 +27097,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-10-01T12:34:58.856Z",
+    "generated": "2026-11-01T13:06:08.902Z",
     "artist": {
       "qid": "Q175130",
       "name": "Alfred Sisley",
@@ -27036,6 +27108,6 @@
       "label": "paintings",
       "manifestKey": "paintings"
     },
-    "count": 813
+    "count": 815
   }
 }

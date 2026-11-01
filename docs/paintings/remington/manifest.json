@@ -77,8 +77,8 @@
       "height": 2400,
       "tags": [],
       "popularity": {
-        "score": 212.2,
-        "pageviews_365d": 1033,
+        "score": 213.5,
+        "pageviews_365d": 1086,
         "sitelinks": 2,
         "globalusage": 15
       },
@@ -410,7 +410,7 @@
       "tags": [],
       "popularity": {
         "score": 231.6,
-        "pageviews_365d": 2817,
+        "pageviews_365d": 2821,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -804,10 +804,10 @@
       "height": 1971,
       "tags": [],
       "popularity": {
-        "score": 27.1,
+        "score": 27.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 14
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Yale University Art Gallery"
@@ -1806,8 +1806,8 @@
       "height": 840,
       "tags": [],
       "popularity": {
-        "score": 226.6,
-        "pageviews_365d": 2423,
+        "score": 227.1,
+        "pageviews_365d": 2473,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -2075,10 +2075,10 @@
       "height": 820,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 7
       },
       "meta": {},
       "extras": {
@@ -2103,8 +2103,8 @@
       "height": 2696,
       "tags": [],
       "popularity": {
-        "score": 220.8,
-        "pageviews_365d": 1920,
+        "score": 221,
+        "pageviews_365d": 1932,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -2241,10 +2241,10 @@
       "height": 5307,
       "tags": [],
       "popularity": {
-        "score": 35,
+        "score": 34.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 32
+        "globalusage": 31
       },
       "meta": {
         "Collection": "Hood Museum of Art"
@@ -2445,10 +2445,10 @@
       "height": 843,
       "tags": [],
       "popularity": {
-        "score": 44.9,
+        "score": 45,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 88
+        "globalusage": 89
       },
       "meta": {},
       "extras": {
@@ -2682,7 +2682,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-10-01T12:22:10.900Z",
+    "generated": "2026-11-01T12:48:58.156Z",
     "artist": {
       "qid": "Q560787",
       "name": "Frederic Remington",

@@ -117,6 +117,10 @@
       "extras": {
         "qid": "Q20188841",
         "source": "wikidata",
+        "dimensions": {
+          "height_cm": 21.5,
+          "width_cm": 27
+        },
         "iiif": "https://www.nga.gov/api/v1/iiif/presentation/manifest.json?cultObj:id=89687",
         "license": {
           "short_name": "Public domain",
@@ -287,8 +291,8 @@
       "height": 3495,
       "tags": [],
       "popularity": {
-        "score": 264.6,
-        "pageviews_365d": 5086,
+        "score": 265.9,
+        "pageviews_365d": 5358,
         "sitelinks": 6,
         "globalusage": 23
       },
@@ -1021,8 +1025,8 @@
       "height": 5286,
       "tags": [],
       "popularity": {
-        "score": 215,
-        "pageviews_365d": 1451,
+        "score": 207.1,
+        "pageviews_365d": 1057,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -1085,8 +1089,8 @@
       "height": 4706,
       "tags": [],
       "popularity": {
-        "score": 238.9,
-        "pageviews_365d": 2747,
+        "score": 239.2,
+        "pageviews_365d": 2783,
         "sitelinks": 4,
         "globalusage": 11
       },
@@ -1489,8 +1493,8 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 281.2,
-        "pageviews_365d": 6030,
+        "score": 281.7,
+        "pageviews_365d": 6168,
         "sitelinks": 8,
         "globalusage": 63
       },
@@ -1584,8 +1588,8 @@
       "height": 2868,
       "tags": [],
       "popularity": {
-        "score": 181.2,
-        "pageviews_365d": 520,
+        "score": 182.3,
+        "pageviews_365d": 542,
         "sitelinks": 1,
         "globalusage": 5
       },
@@ -2059,16 +2063,16 @@
       "id": "wd-Q74454150",
       "title": "Dancer Seated on a Pink Divan",
       "year": "1884",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Dixon_Gallery_Memphis_TN_2014-04-06_006.jpg/960px-Dixon_Gallery_Memphis_TN_2014-04-06_006.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Dixon_Gallery_Memphis_TN_2014-04-06_006.jpg",
-      "width": 1024,
-      "height": 1365,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Toulouse-Lautrec_-_Dancer_Seated_on_a_Pink_Divan%2C_1884.jpg/960px-Toulouse-Lautrec_-_Dancer_Seated_on_a_Pink_Divan%2C_1884.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/9/96/Toulouse-Lautrec_-_Dancer_Seated_on_a_Pink_Divan%2C_1884.jpg",
+      "width": 2121,
+      "height": 2816,
       "tags": [],
       "popularity": {
-        "score": 11,
+        "score": 6.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 2
+        "globalusage": 1
       },
       "meta": {
         "Collection": "Dixon Gallery and Gardens",
@@ -2078,10 +2082,10 @@
         "qid": "Q74454150",
         "source": "wikidata",
         "license": {
-          "short_name": "CC BY 3.0",
-          "url": "https://creativecommons.org/licenses/by/3.0",
-          "usage_terms": "Creative Commons Attribution 3.0",
-          "credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://artsandculture.google.com/asset/wd/EwF-W3cjf5ZhQg\">https://artsandculture.google.com/asset/wd/EwF-W3cjf5ZhQg</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henri_de_Toulouse-Lautrec\" class=\"extiw\" title=\"w:en:Henri de Toulouse-Lautrec\"><span title=\"French painter and illustrator (1864–1901)\">Henri de Toulouse-Lautrec</span></a></bdi>"
         }
       }
@@ -2096,10 +2100,10 @@
       "height": 900,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Kröller-Müller Museum"
@@ -2195,8 +2199,8 @@
       "height": 1000,
       "tags": [],
       "popularity": {
-        "score": 196.5,
-        "pageviews_365d": 814,
+        "score": 197.4,
+        "pageviews_365d": 843,
         "sitelinks": 2,
         "globalusage": 5
       },
@@ -2329,8 +2333,8 @@
       "height": 2105,
       "tags": [],
       "popularity": {
-        "score": 274.5,
-        "pageviews_365d": 9034,
+        "score": 274.6,
+        "pageviews_365d": 9064,
         "sitelinks": 5,
         "globalusage": 17
       },
@@ -2399,8 +2403,8 @@
       "height": 4770,
       "tags": [],
       "popularity": {
-        "score": 230.6,
-        "pageviews_365d": 1638,
+        "score": 231.5,
+        "pageviews_365d": 1697,
         "sitelinks": 4,
         "globalusage": 18
       },
@@ -2434,8 +2438,8 @@
       "height": 645,
       "tags": [],
       "popularity": {
-        "score": 236.9,
-        "pageviews_365d": 3220,
+        "score": 236.8,
+        "pageviews_365d": 3205,
         "sitelinks": 2,
         "globalusage": 10
       },
@@ -2503,10 +2507,10 @@
       "height": 6000,
       "tags": [],
       "popularity": {
-        "score": 236.4,
-        "pageviews_365d": 1498,
+        "score": 239.7,
+        "pageviews_365d": 1684,
         "sitelinks": 3,
-        "globalusage": 52
+        "globalusage": 54
       },
       "meta": {
         "Collection": "Tate"
@@ -2701,7 +2705,7 @@
     },
     {
       "id": "wd-Q56239082",
-      "title": "Portrait of Vincent van Gogh (1887)",
+      "title": "Portrait of Vincent van Gogh",
       "year": "1887",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Toulouse-Lautrec_de_Henri_Vincent_van_Gogh_Sun.jpg/960px-Toulouse-Lautrec_de_Henri_Vincent_van_Gogh_Sun.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Toulouse-Lautrec_de_Henri_Vincent_van_Gogh_Sun.jpg",
@@ -2709,8 +2713,8 @@
       "height": 6431,
       "tags": [],
       "popularity": {
-        "score": 285.9,
-        "pageviews_365d": 11192,
+        "score": 286.2,
+        "pageviews_365d": 11339,
         "sitelinks": 3,
         "globalusage": 48
       },
@@ -3038,8 +3042,8 @@
       "height": 3139,
       "tags": [],
       "popularity": {
-        "score": 261.8,
-        "pageviews_365d": 6087,
+        "score": 261.9,
+        "pageviews_365d": 6103,
         "sitelinks": 8,
         "globalusage": 8
       },
@@ -3292,8 +3296,8 @@
       "height": 1159,
       "tags": [],
       "popularity": {
-        "score": 212.5,
-        "pageviews_365d": 1042,
+        "score": 213.5,
+        "pageviews_365d": 1087,
         "sitelinks": 3,
         "globalusage": 11
       },
@@ -3327,8 +3331,8 @@
       "height": 1870,
       "tags": [],
       "popularity": {
-        "score": 299.3,
-        "pageviews_365d": 25095,
+        "score": 299,
+        "pageviews_365d": 24734,
         "sitelinks": 9,
         "globalusage": 9
       },
@@ -3359,8 +3363,8 @@
       "height": 2421,
       "tags": [],
       "popularity": {
-        "score": 234.5,
-        "pageviews_365d": 2712,
+        "score": 234.9,
+        "pageviews_365d": 2755,
         "sitelinks": 4,
         "globalusage": 7
       },
@@ -3427,8 +3431,8 @@
       "height": 3718,
       "tags": [],
       "popularity": {
-        "score": 232.6,
-        "pageviews_365d": 1587,
+        "score": 234.7,
+        "pageviews_365d": 1725,
         "sitelinks": 5,
         "globalusage": 20
       },
@@ -3461,8 +3465,8 @@
       "height": 2250,
       "tags": [],
       "popularity": {
-        "score": 160,
-        "pageviews_365d": 239,
+        "score": 160.6,
+        "pageviews_365d": 244,
         "sitelinks": 1,
         "globalusage": 4
       },
@@ -3491,8 +3495,8 @@
       "height": 2178,
       "tags": [],
       "popularity": {
-        "score": 300.5,
-        "pageviews_365d": 24689,
+        "score": 299.2,
+        "pageviews_365d": 23422,
         "sitelinks": 8,
         "globalusage": 12
       },
@@ -3622,8 +3626,8 @@
       "height": 1476,
       "tags": [],
       "popularity": {
-        "score": 237.1,
-        "pageviews_365d": 2402,
+        "score": 237.9,
+        "pageviews_365d": 2478,
         "sitelinks": 4,
         "globalusage": 13
       },
@@ -3724,10 +3728,10 @@
       "height": 4476,
       "tags": [],
       "popularity": {
-        "score": 317.7,
-        "pageviews_365d": 28829,
+        "score": 318,
+        "pageviews_365d": 28916,
         "sitelinks": 11,
-        "globalusage": 36
+        "globalusage": 37
       },
       "meta": {
         "Collection": "Philadelphia Museum of Art",
@@ -3927,8 +3931,8 @@
       "height": 2689,
       "tags": [],
       "popularity": {
-        "score": 180.2,
-        "pageviews_365d": 469,
+        "score": 181.8,
+        "pageviews_365d": 499,
         "sitelinks": 1,
         "globalusage": 6
       },
@@ -3962,8 +3966,8 @@
       "height": 1954,
       "tags": [],
       "popularity": {
-        "score": 233.7,
-        "pageviews_365d": 1746,
+        "score": 232.8,
+        "pageviews_365d": 1682,
         "sitelinks": 2,
         "globalusage": 36
       },
@@ -4376,7 +4380,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.nationalgallery.org.uk/paintings/henri-de-toulouse-lautrec-woman-seated-in-a-garden\">National Gallery, London</a>",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.nationalgallery.org.uk/paintings/henri-de-toulouse-lautrec-woman-seated-in-a-garden\">National Gallery, London</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henri_de_Toulouse-Lautrec\" class=\"extiw\" title=\"w:en:Henri de Toulouse-Lautrec\"><span title=\"French painter and illustrator (1864–1901)\">Henri de Toulouse-Lautrec</span></a></bdi>"
         }
       }
@@ -4391,8 +4395,8 @@
       "height": 5044,
       "tags": [],
       "popularity": {
-        "score": 161.6,
-        "pageviews_365d": 211,
+        "score": 163.7,
+        "pageviews_365d": 229,
         "sitelinks": 1,
         "globalusage": 7
       },
@@ -4426,8 +4430,8 @@
       "height": 2250,
       "tags": [],
       "popularity": {
-        "score": 337.8,
-        "pageviews_365d": 68456,
+        "score": 337.7,
+        "pageviews_365d": 68218,
         "sitelinks": 18,
         "globalusage": 19
       },
@@ -4461,8 +4465,8 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 246.7,
-        "pageviews_365d": 3060,
+        "score": 246.5,
+        "pageviews_365d": 3038,
         "sitelinks": 4,
         "globalusage": 19
       },
@@ -4526,8 +4530,8 @@
       "height": 815,
       "tags": [],
       "popularity": {
-        "score": 276.8,
-        "pageviews_365d": 9330,
+        "score": 276.6,
+        "pageviews_365d": 9266,
         "sitelinks": 4,
         "globalusage": 24
       },
@@ -4628,8 +4632,8 @@
       "height": 2400,
       "tags": [],
       "popularity": {
-        "score": 208.7,
-        "pageviews_365d": 798,
+        "score": 210,
+        "pageviews_365d": 840,
         "sitelinks": 3,
         "globalusage": 15
       },
@@ -4663,8 +4667,8 @@
       "height": 5109,
       "tags": [],
       "popularity": {
-        "score": 213.8,
-        "pageviews_365d": 1452,
+        "score": 215.4,
+        "pageviews_365d": 1545,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -4734,8 +4738,8 @@
       "height": 3719,
       "tags": [],
       "popularity": {
-        "score": 260.7,
-        "pageviews_365d": 4560,
+        "score": 261.5,
+        "pageviews_365d": 4707,
         "sitelinks": 5,
         "globalusage": 24
       },
@@ -4769,8 +4773,8 @@
       "height": 599,
       "tags": [],
       "popularity": {
-        "score": 241.3,
-        "pageviews_365d": 2463,
+        "score": 241.4,
+        "pageviews_365d": 2478,
         "sitelinks": 4,
         "globalusage": 19
       },
@@ -5144,8 +5148,8 @@
       "height": 6000,
       "tags": [],
       "popularity": {
-        "score": 237.7,
-        "pageviews_365d": 2377,
+        "score": 238.5,
+        "pageviews_365d": 2462,
         "sitelinks": 3,
         "globalusage": 18
       },
@@ -5249,7 +5253,7 @@
       "tags": [],
       "popularity": {
         "score": 306.5,
-        "pageviews_365d": 14396,
+        "pageviews_365d": 14413,
         "sitelinks": 8,
         "globalusage": 90
       },
@@ -5317,8 +5321,8 @@
       "height": 7495,
       "tags": [],
       "popularity": {
-        "score": 223.8,
-        "pageviews_365d": 1426,
+        "score": 226.3,
+        "pageviews_365d": 1578,
         "sitelinks": 3,
         "globalusage": 16
       },
@@ -5389,8 +5393,8 @@
       "height": 1930,
       "tags": [],
       "popularity": {
-        "score": 204.7,
-        "pageviews_365d": 630,
+        "score": 200.8,
+        "pageviews_365d": 537,
         "sitelinks": 2,
         "globalusage": 25
       },
@@ -5457,8 +5461,8 @@
       "height": 1541,
       "tags": [],
       "popularity": {
-        "score": 176.6,
-        "pageviews_365d": 507,
+        "score": 178.8,
+        "pageviews_365d": 554,
         "sitelinks": 1,
         "globalusage": 3
       },
@@ -5519,8 +5523,8 @@
       "height": 991,
       "tags": [],
       "popularity": {
-        "score": 230.7,
-        "pageviews_365d": 1731,
+        "score": 232,
+        "pageviews_365d": 1821,
         "sitelinks": 3,
         "globalusage": 20
       },
@@ -5689,8 +5693,8 @@
       "height": 4097,
       "tags": [],
       "popularity": {
-        "score": 241.2,
-        "pageviews_365d": 3293,
+        "score": 241.9,
+        "pageviews_365d": 3383,
         "sitelinks": 3,
         "globalusage": 11
       },
@@ -5725,8 +5729,8 @@
       "height": 1085,
       "tags": [],
       "popularity": {
-        "score": 249.9,
-        "pageviews_365d": 3595,
+        "score": 249.7,
+        "pageviews_365d": 3572,
         "sitelinks": 3,
         "globalusage": 22
       },
@@ -5761,10 +5765,10 @@
       "height": 2566,
       "tags": [],
       "popularity": {
-        "score": 45,
+        "score": 45.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 44
+        "globalusage": 46
       },
       "meta": {
         "Collection": "Museum collection Am Römerholz",
@@ -5796,8 +5800,8 @@
       "height": 912,
       "tags": [],
       "popularity": {
-        "score": 210.2,
-        "pageviews_365d": 1408,
+        "score": 210.8,
+        "pageviews_365d": 1446,
         "sitelinks": 2,
         "globalusage": 5
       },
@@ -5899,8 +5903,8 @@
       "height": 7012,
       "tags": [],
       "popularity": {
-        "score": 221.2,
-        "pageviews_365d": 1478,
+        "score": 221.4,
+        "pageviews_365d": 1490,
         "sitelinks": 3,
         "globalusage": 11
       },
@@ -5968,8 +5972,8 @@
       "height": 6785,
       "tags": [],
       "popularity": {
-        "score": 325.6,
-        "pageviews_365d": 36011,
+        "score": 326,
+        "pageviews_365d": 36581,
         "sitelinks": 9,
         "globalusage": 55
       },
@@ -6476,8 +6480,8 @@
       "height": 2428,
       "tags": [],
       "popularity": {
-        "score": 228.8,
-        "pageviews_365d": 1973,
+        "score": 229.6,
+        "pageviews_365d": 2032,
         "sitelinks": 4,
         "globalusage": 9
       },
@@ -6578,8 +6582,8 @@
       "height": 4155,
       "tags": [],
       "popularity": {
-        "score": 252.2,
-        "pageviews_365d": 5060,
+        "score": 252.4,
+        "pageviews_365d": 5114,
         "sitelinks": 6,
         "globalusage": 6
       },
@@ -6718,7 +6722,7 @@
       "tags": [],
       "popularity": {
         "score": 231.8,
-        "pageviews_365d": 1840,
+        "pageviews_365d": 1841,
         "sitelinks": 3,
         "globalusage": 19
       },
@@ -6783,8 +6787,8 @@
       "height": 4988,
       "tags": [],
       "popularity": {
-        "score": 208.2,
-        "pageviews_365d": 684,
+        "score": 207.4,
+        "pageviews_365d": 662,
         "sitelinks": 2,
         "globalusage": 29
       },
@@ -6852,10 +6856,10 @@
       "height": 2368,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "São Paulo Museum of Art"
@@ -6886,10 +6890,10 @@
       "height": 3547,
       "tags": [],
       "popularity": {
-        "score": 242,
-        "pageviews_365d": 3029,
+        "score": 244,
+        "pageviews_365d": 3198,
         "sitelinks": 3,
-        "globalusage": 15
+        "globalusage": 16
       },
       "meta": {
         "Collection": "São Paulo Museum of Art"
@@ -7223,10 +7227,10 @@
       "height": 3508,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {
         "Collection": "Belvedere"
@@ -7490,8 +7494,8 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 268.8,
-        "pageviews_365d": 8163,
+        "score": 268.5,
+        "pageviews_365d": 8074,
         "sitelinks": 5,
         "globalusage": 12
       },
@@ -7526,9 +7530,9 @@
       "tags": [],
       "popularity": {
         "score": 344.8,
-        "pageviews_365d": 54597,
+        "pageviews_365d": 54435,
         "sitelinks": 6,
-        "globalusage": 192
+        "globalusage": 194
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -7560,10 +7564,10 @@
       "height": 4161,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 31.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 11
       },
       "meta": {
         "Collection": "São Paulo Museum of Art"
@@ -7849,7 +7853,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-10-01T12:38:08.993Z",
+    "generated": "2026-11-01T13:16:28.589Z",
     "artist": {
       "qid": "Q82445",
       "name": "Henri de Toulouse-Lautrec",
