@@ -1,24 +1,24 @@
 {
   "nightOwlArtists": [
     {
-      "artist": "Thelonious Monk",
-      "score": 5.976971030436378,
-      "nightCount": 20,
-      "overallCount": 20,
-      "nightPct": "0.15",
-      "overallPct": "0.02"
-    },
-    {
       "artist": "Shye Ben-Tzur, Jonny Greenwood & The Rajasthan Express",
-      "score": 5.976971030436377,
+      "score": 6.030422700014626,
       "nightCount": 13,
       "overallCount": 13,
       "nightPct": "0.10",
       "overallPct": "0.02"
     },
     {
+      "artist": "Thelonious Monk",
+      "score": 6.030422700014626,
+      "nightCount": 20,
+      "overallCount": 20,
+      "nightPct": "0.15",
+      "overallPct": "0.02"
+    },
+    {
       "artist": "Sofiane Pamart",
-      "score": 5.976971030436377,
+      "score": 6.030422700014626,
       "nightCount": 12,
       "overallCount": 12,
       "nightPct": "0.09",
@@ -26,7 +26,7 @@
     },
     {
       "artist": "Ludovico Einaudi",
-      "score": 5.976971030436377,
+      "score": 6.030422700014626,
       "nightCount": 15,
       "overallCount": 15,
       "nightPct": "0.11",
@@ -34,7 +34,7 @@
     },
     {
       "artist": "Teen Suicide & American Pleasure Club",
-      "score": 5.976971030436377,
+      "score": 6.0304227000146255,
       "nightCount": 11,
       "overallCount": 11,
       "nightPct": "0.08",
@@ -42,7 +42,7 @@
     },
     {
       "artist": "Stephan Moccio",
-      "score": 5.727930570834862,
+      "score": 5.779155087514017,
       "nightCount": 23,
       "overallCount": 24,
       "nightPct": "0.17",
@@ -50,7 +50,7 @@
     },
     {
       "artist": "Kenny Segal & Milo",
-      "score": 5.692353362320358,
+      "score": 5.743259714299644,
       "nightCount": 20,
       "overallCount": 21,
       "nightPct": "0.15",
@@ -58,7 +58,7 @@
     },
     {
       "artist": "Big Sean",
-      "score": 5.6253844992342374,
+      "score": 5.675691952954942,
       "nightCount": 16,
       "overallCount": 17,
       "nightPct": "0.12",
@@ -66,7 +66,7 @@
     },
     {
       "artist": "Alexis Ffrench",
-      "score": 5.517204028095117,
+      "score": 5.566544030782732,
       "nightCount": 12,
       "overallCount": 13,
       "nightPct": "0.09",
@@ -74,7 +74,7 @@
     },
     {
       "artist": "Olivia Belli",
-      "score": 5.517204028095117,
+      "score": 5.566544030782732,
       "nightCount": 12,
       "overallCount": 13,
       "nightPct": "0.09",
@@ -82,7 +82,7 @@
     },
     {
       "artist": "Swet Shop Boys",
-      "score": 5.478890111233346,
+      "score": 5.527887475013407,
       "nightCount": 11,
       "overallCount": 12,
       "nightPct": "0.08",
@@ -90,7 +90,7 @@
     },
     {
       "artist": "Víkingur Ólafsson",
-      "score": 5.478890111233346,
+      "score": 5.527887475013407,
       "nightCount": 22,
       "overallCount": 24,
       "nightPct": "0.16",
@@ -98,7 +98,7 @@
     },
     {
       "artist": "RIOPY",
-      "score": 5.478890111233346,
+      "score": 5.527887475013407,
       "nightCount": 11,
       "overallCount": 12,
       "nightPct": "0.08",
@@ -106,7 +106,7 @@
     },
     {
       "artist": "Matteo Myderwyk",
-      "score": 5.478890111233346,
+      "score": 5.527887475013407,
       "nightCount": 11,
       "overallCount": 12,
       "nightPct": "0.08",
@@ -114,7 +114,7 @@
     },
     {
       "artist": "Dirk Maassen",
-      "score": 5.37927392739274,
+      "score": 5.427380430013164,
       "nightCount": 18,
       "overallCount": 20,
       "nightPct": "0.13",
@@ -122,7 +122,7 @@
     },
     {
       "artist": "Andreas Ihlebæk",
-      "score": 5.265426860146332,
+      "score": 5.312515235727171,
       "nightCount": 37,
       "overallCount": 42,
       "nightPct": "0.27",
@@ -130,7 +130,7 @@
     },
     {
       "artist": "Joy Division",
-      "score": 5.252489693413786,
+      "score": 5.299462372740126,
       "nightCount": 29,
       "overallCount": 33,
       "nightPct": "0.21",
@@ -138,7 +138,7 @@
     },
     {
       "artist": "Khatia Buniatishvili",
-      "score": 5.123118026088323,
+      "score": 5.1689337428696795,
       "nightCount": 12,
       "overallCount": 14,
       "nightPct": "0.09",
@@ -146,7 +146,7 @@
     },
     {
       "artist": "Keane Wang",
-      "score": 5.123118026088323,
+      "score": 5.1689337428696795,
       "nightCount": 12,
       "overallCount": 14,
       "nightPct": "0.09",
@@ -154,7 +154,7 @@
     },
     {
       "artist": "Massive Attack",
-      "score": 5.057437025753857,
+      "score": 5.102665361550837,
       "nightCount": 11,
       "overallCount": 13,
       "nightPct": "0.08",
@@ -181,7 +181,7 @@
       },
       {
         "artist": "Gonzales",
-        "count": 258
+        "count": 274
       },
       {
         "artist": "Bon Iver",
@@ -231,15 +231,15 @@
       },
       {
         "artist": "Peach Pit",
-        "count": 315
+        "count": 322
       },
       {
         "artist": "The Strokes",
-        "count": 186
+        "count": 187
       },
       {
         "artist": "Mac DeMarco",
-        "count": 174
+        "count": 175
       },
       {
         "artist": "Big Thief",
@@ -251,7 +251,7 @@
       },
       {
         "artist": "Elliott Smith",
-        "count": 161
+        "count": 169
       },
       {
         "artist": "Arctic Monkeys",
@@ -267,49 +267,49 @@
       },
       {
         "artist": "feeble little horse",
-        "count": 91
+        "count": 92
       },
       {
         "artist": "Alex G",
-        "count": 90
+        "count": 91
+      },
+      {
+        "artist": "Adrianne Lenker",
+        "count": 82
       },
       {
         "artist": "Beach House",
         "count": 81
       },
       {
-        "artist": "Interpol",
+        "artist": "Crumb",
         "count": 80
-      },
-      {
-        "artist": "Beach Bunny",
-        "count": 75
       }
     ],
     "Daytime": [
       {
         "artist": "Peach Pit",
-        "count": 767
+        "count": 769
+      },
+      {
+        "artist": "Elliott Smith",
+        "count": 579
       },
       {
         "artist": "The Strokes",
-        "count": 570
+        "count": 571
       },
       {
         "artist": "Charli xcx",
         "count": 570
       },
       {
-        "artist": "Elliott Smith",
-        "count": 549
+        "artist": "Wilco",
+        "count": 505
       },
       {
         "artist": "Radiohead",
-        "count": 490
-      },
-      {
-        "artist": "Wilco",
-        "count": 482
+        "count": 491
       },
       {
         "artist": "Soccer Mommy",
@@ -317,31 +317,31 @@
       },
       {
         "artist": "Beach Bunny",
-        "count": 424
+        "count": 425
       },
       {
         "artist": "Mac DeMarco",
-        "count": 417
+        "count": 418
       },
       {
         "artist": "Big Thief",
         "count": 396
       },
       {
+        "artist": "Crumb",
+        "count": 377
+      },
+      {
         "artist": "Vince Staples",
         "count": 357
       },
       {
-        "artist": "Crumb",
-        "count": 349
+        "artist": "Interpol",
+        "count": 356
       },
       {
         "artist": "Alex G",
-        "count": 327
-      },
-      {
-        "artist": "Interpol",
-        "count": 313
+        "count": 328
       },
       {
         "artist": "Good Morning",
@@ -351,35 +351,43 @@
     "Evening": [
       {
         "artist": "Peach Pit",
-        "count": 468
+        "count": 487
       },
       {
         "artist": "Interpol",
-        "count": 337
+        "count": 339
       },
       {
         "artist": "Radiohead",
-        "count": 296
+        "count": 298
       },
       {
         "artist": "Wilco",
-        "count": 240
+        "count": 249
       },
       {
         "artist": "The Strokes",
-        "count": 234
+        "count": 236
       },
       {
         "artist": "Mac DeMarco",
-        "count": 234
+        "count": 235
+      },
+      {
+        "artist": "Elliott Smith",
+        "count": 208
       },
       {
         "artist": "Vince Staples",
-        "count": 189
+        "count": 190
       },
       {
         "artist": "Beach Bunny",
-        "count": 188
+        "count": 189
+      },
+      {
+        "artist": "feeble little horse",
+        "count": 186
       },
       {
         "artist": "Frank Ocean",
@@ -387,27 +395,19 @@
       },
       {
         "artist": "Soccer Mommy",
-        "count": 174
-      },
-      {
-        "artist": "Elliott Smith",
-        "count": 173
-      },
-      {
-        "artist": "feeble little horse",
-        "count": 161
+        "count": 178
       },
       {
         "artist": "Mac Miller",
         "count": 151
       },
       {
-        "artist": "Madvillain, Madlib & MF DOOM",
-        "count": 139
+        "artist": "Big Thief",
+        "count": 148
       },
       {
         "artist": "Teen Suicide",
-        "count": 139
+        "count": 143
       }
     ],
     "Night": [
@@ -477,7 +477,7 @@
     {
       "hour": 0,
       "label": "12AM",
-      "totalPlays": 3933,
+      "totalPlays": 3942,
       "topArtists": [
         {
           "artist": "Radiohead",
@@ -526,7 +526,7 @@
     {
       "hour": 1,
       "label": "1AM",
-      "totalPlays": 3122,
+      "totalPlays": 3123,
       "topArtists": [
         {
           "artist": "Radiohead",
@@ -624,7 +624,7 @@
     {
       "hour": 3,
       "label": "3AM",
-      "totalPlays": 1965,
+      "totalPlays": 1981,
       "topArtists": [
         {
           "artist": "Radiohead",
@@ -643,8 +643,8 @@
           "count": 75
         },
         {
-          "artist": "Sufjan Stevens",
-          "count": 52
+          "artist": "Gonzales",
+          "count": 58
         }
       ],
       "topTracks": [
@@ -722,7 +722,7 @@
     {
       "hour": 5,
       "label": "5AM",
-      "totalPlays": 457,
+      "totalPlays": 470,
       "topArtists": [
         {
           "artist": "Frank Ocean",
@@ -869,7 +869,7 @@
     {
       "hour": 8,
       "label": "8AM",
-      "totalPlays": 2468,
+      "totalPlays": 2496,
       "topArtists": [
         {
           "artist": "Wilco",
@@ -877,7 +877,7 @@
         },
         {
           "artist": "Peach Pit",
-          "count": 131
+          "count": 133
         },
         {
           "artist": "Big Thief",
@@ -918,7 +918,7 @@
     {
       "hour": 9,
       "label": "9AM",
-      "totalPlays": 3443,
+      "totalPlays": 3548,
       "topArtists": [
         {
           "artist": "Wilco",
@@ -926,11 +926,11 @@
         },
         {
           "artist": "Peach Pit",
-          "count": 183
+          "count": 188
         },
         {
           "artist": "The Strokes",
-          "count": 132
+          "count": 133
         },
         {
           "artist": "SMERZ",
@@ -938,7 +938,7 @@
         },
         {
           "artist": "Elliott Smith",
-          "count": 84
+          "count": 92
         }
       ],
       "topTracks": [
@@ -967,19 +967,19 @@
     {
       "hour": 10,
       "label": "10AM",
-      "totalPlays": 2526,
+      "totalPlays": 2580,
       "topArtists": [
         {
           "artist": "Elliott Smith",
           "count": 95
         },
         {
-          "artist": "The Strokes",
-          "count": 68
+          "artist": "Wilco",
+          "count": 75
         },
         {
-          "artist": "Wilco",
-          "count": 65
+          "artist": "The Strokes",
+          "count": 68
         },
         {
           "artist": "Big Thief",
@@ -1016,7 +1016,7 @@
     {
       "hour": 11,
       "label": "11AM",
-      "totalPlays": 2142,
+      "totalPlays": 2174,
       "topArtists": [
         {
           "artist": "Vince Staples",
@@ -1065,11 +1065,11 @@
     {
       "hour": 12,
       "label": "12PM",
-      "totalPlays": 4040,
+      "totalPlays": 4069,
       "topArtists": [
         {
           "artist": "Peach Pit",
-          "count": 101
+          "count": 103
         },
         {
           "artist": "Elliott Smith",
@@ -1114,7 +1114,7 @@
     {
       "hour": 13,
       "label": "1PM",
-      "totalPlays": 5307,
+      "totalPlays": 5367,
       "topArtists": [
         {
           "artist": "Peach Pit",
@@ -1130,7 +1130,7 @@
         },
         {
           "artist": "Elliott Smith",
-          "count": 95
+          "count": 105
         },
         {
           "artist": "The Strokes",
@@ -1163,7 +1163,7 @@
     {
       "hour": 14,
       "label": "2PM",
-      "totalPlays": 5692,
+      "totalPlays": 5797,
       "topArtists": [
         {
           "artist": "The Strokes",
@@ -1182,8 +1182,8 @@
           "count": 105
         },
         {
-          "artist": "Soccer Mommy",
-          "count": 87
+          "artist": "Crumb",
+          "count": 88
         }
       ],
       "topTracks": [
@@ -1212,7 +1212,7 @@
     {
       "hour": 15,
       "label": "3PM",
-      "totalPlays": 5787,
+      "totalPlays": 5822,
       "topArtists": [
         {
           "artist": "Charli xcx",
@@ -1261,11 +1261,11 @@
     {
       "hour": 16,
       "label": "4PM",
-      "totalPlays": 5908,
+      "totalPlays": 6051,
       "topArtists": [
         {
           "artist": "Wilco",
-          "count": 221
+          "count": 222
         },
         {
           "artist": "Peach Pit",
@@ -1273,15 +1273,15 @@
         },
         {
           "artist": "Elliott Smith",
-          "count": 115
+          "count": 128
         },
         {
           "artist": "Mac DeMarco",
-          "count": 102
+          "count": 103
         },
         {
-          "artist": "Charli xcx",
-          "count": 101
+          "artist": "Interpol",
+          "count": 102
         }
       ],
       "topTracks": [
@@ -1310,7 +1310,7 @@
     {
       "hour": 17,
       "label": "5PM",
-      "totalPlays": 3984,
+      "totalPlays": 4053,
       "topArtists": [
         {
           "artist": "Wilco",
@@ -1359,19 +1359,19 @@
     {
       "hour": 18,
       "label": "6PM",
-      "totalPlays": 3392,
+      "totalPlays": 3508,
       "topArtists": [
         {
           "artist": "Peach Pit",
-          "count": 112
+          "count": 113
         },
         {
           "artist": "Interpol",
-          "count": 111
+          "count": 112
         },
         {
           "artist": "Radiohead",
-          "count": 94
+          "count": 95
         },
         {
           "artist": "Mac Miller",
@@ -1379,7 +1379,7 @@
         },
         {
           "artist": "Mac DeMarco",
-          "count": 55
+          "count": 56
         }
       ],
       "topTracks": [
@@ -1408,27 +1408,27 @@
     {
       "hour": 19,
       "label": "7PM",
-      "totalPlays": 4079,
+      "totalPlays": 4176,
       "topArtists": [
         {
           "artist": "Peach Pit",
-          "count": 162
+          "count": 175
         },
         {
           "artist": "Interpol",
-          "count": 120
+          "count": 121
         },
         {
           "artist": "Radiohead",
           "count": 103
         },
         {
-          "artist": "Mac DeMarco",
-          "count": 76
+          "artist": "feeble little horse",
+          "count": 81
         },
         {
-          "artist": "feeble little horse",
-          "count": 70
+          "artist": "Mac DeMarco",
+          "count": 76
         }
       ],
       "topTracks": [
@@ -1445,19 +1445,19 @@
           "count": 8
         },
         {
-          "track": "Interpol — Leif Erikson",
-          "count": 7
+          "track": "Peach Pit — Vickie",
+          "count": 8
         },
         {
-          "track": "Teen Suicide — doing all the things i used to do with people, pt. 2",
-          "count": 7
+          "track": "Peach Pit — Lips Like Yours",
+          "count": 8
         }
       ]
     },
     {
       "hour": 20,
       "label": "8PM",
-      "totalPlays": 4230,
+      "totalPlays": 4259,
       "topArtists": [
         {
           "artist": "Madvillain, Madlib & MF DOOM",
@@ -1465,7 +1465,7 @@
         },
         {
           "artist": "Peach Pit",
-          "count": 84
+          "count": 89
         },
         {
           "artist": "Beach Bunny",
@@ -1506,7 +1506,7 @@
     {
       "hour": 21,
       "label": "9PM",
-      "totalPlays": 4443,
+      "totalPlays": 4453,
       "topArtists": [
         {
           "artist": "The Strokes",
@@ -1604,7 +1604,7 @@
     {
       "hour": 23,
       "label": "11PM",
-      "totalPlays": 4895,
+      "totalPlays": 4908,
       "topArtists": [
         {
           "artist": "Radiohead",
@@ -1652,17 +1652,17 @@
     }
   ],
   "dayOfWeekLateNight": {
-    "Sun": 2198,
+    "Sun": 2214,
     "Mon": 2215,
     "Tue": 1285,
-    "Wed": 1738,
-    "Thu": 1900,
-    "Fri": 2150,
-    "Sat": 2149
+    "Wed": 1740,
+    "Thu": 1901,
+    "Fri": 2163,
+    "Sat": 2156
   },
   "meta": {
-    "totalScrobbles": 81496,
-    "lateNightScrobbles": 13635,
-    "lateNightPct": "16.7"
+    "totalScrobbles": 82460,
+    "lateNightScrobbles": 13674,
+    "lateNightPct": "16.6"
   }
 }

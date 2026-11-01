@@ -144174,5 +144174,294 @@
       "name": "alternative",
       "count": 1
     }
+  ],
+  "Slow Leaves": [
+    {
+      "name": "indie folk",
+      "count": 100
+    },
+    {
+      "name": "indie pop",
+      "count": 100
+    },
+    {
+      "name": "sxsw 2017",
+      "count": 17
+    },
+    {
+      "name": "folk pop",
+      "count": 17
+    }
+  ],
+  "Adult DVD": [
+    {
+      "name": "post-punk",
+      "count": 100
+    },
+    {
+      "name": "indie rock",
+      "count": 100
+    },
+    {
+      "name": "synthpunk",
+      "count": 66
+    },
+    {
+      "name": "uk",
+      "count": 17
+    },
+    {
+      "name": "england",
+      "count": 8
+    },
+    {
+      "name": "british",
+      "count": 8
+    },
+    {
+      "name": "dance rock",
+      "count": 8
+    },
+    {
+      "name": "crank wave",
+      "count": 3
+    },
+    {
+      "name": "synth punk",
+      "count": 3
+    },
+    {
+      "name": "leeds",
+      "count": 3
+    }
+  ],
+  "BABEHOVEN": [
+    {
+      "name": "indie pop",
+      "count": 100
+    },
+    {
+      "name": "indie rock",
+      "count": 16
+    },
+    {
+      "name": "female vocalists",
+      "count": 3
+    },
+    {
+      "name": "usa",
+      "count": 3
+    },
+    {
+      "name": "indie folk",
+      "count": 1
+    },
+    {
+      "name": "spotify",
+      "count": 1
+    },
+    {
+      "name": "3-5",
+      "count": 1
+    },
+    {
+      "name": "rare sads",
+      "count": 1
+    }
+  ],
+  "Dragonflies, Dhani Harrison & Nigel Godrich": [],
+  "Gilla Band": [
+    {
+      "name": "post-punk",
+      "count": 100
+    },
+    {
+      "name": "noise rock",
+      "count": 100
+    },
+    {
+      "name": "crank wave",
+      "count": 48
+    },
+    {
+      "name": "no wave",
+      "count": 43
+    },
+    {
+      "name": "experimental rock",
+      "count": 13
+    },
+    {
+      "name": "industrial rock",
+      "count": 4
+    },
+    {
+      "name": "noise",
+      "count": 3
+    },
+    {
+      "name": "irish",
+      "count": 1
+    },
+    {
+      "name": "experimental",
+      "count": 1
+    },
+    {
+      "name": "post-hardcore",
+      "count": 1
+    }
+  ],
+  "Marinelli": [
+    {
+      "name": "indie pop",
+      "count": 100
+    },
+    {
+      "name": "usa",
+      "count": 100
+    },
+    {
+      "name": "los angeles",
+      "count": 66
+    },
+    {
+      "name": "lo-fi",
+      "count": 66
+    },
+    {
+      "name": "blogrebellen",
+      "count": 33
+    },
+    {
+      "name": "indie pop idfk",
+      "count": 33
+    }
+  ],
+  "Starcleaner Reunion": [
+    {
+      "name": "indie pop",
+      "count": 100
+    },
+    {
+      "name": "shoegaze",
+      "count": 44
+    },
+    {
+      "name": "noise pop",
+      "count": 29
+    },
+    {
+      "name": "dream pop",
+      "count": 29
+    },
+    {
+      "name": "new york",
+      "count": 4
+    },
+    {
+      "name": "indie",
+      "count": 4
+    },
+    {
+      "name": "indie rock",
+      "count": 4
+    },
+    {
+      "name": "discweekly",
+      "count": 1
+    },
+    {
+      "name": "united states",
+      "count": 1
+    }
+  ],
+  "Wilmah": [],
+  "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard": [],
+  "Olivia Rodrigo & Chappell Roan": [],
+  "Phoebe Bridgers & Felice County Fair": [],
+  "waveform*": [
+    {
+      "name": "slowcore",
+      "count": 100
+    },
+    {
+      "name": "lo-fi",
+      "count": 100
+    },
+    {
+      "name": "bedroom pop",
+      "count": 34
+    },
+    {
+      "name": "indie pop",
+      "count": 22
+    },
+    {
+      "name": "indie folk",
+      "count": 11
+    },
+    {
+      "name": "shoegaze",
+      "count": 11
+    },
+    {
+      "name": "indie",
+      "count": 6
+    },
+    {
+      "name": "indie rock",
+      "count": 2
+    },
+    {
+      "name": "dream pop",
+      "count": 1
+    },
+    {
+      "name": "usa",
+      "count": 1
+    }
+  ],
+  "Syd Matters": [
+    {
+      "name": "indie",
+      "count": 100
+    },
+    {
+      "name": "singer-songwriter",
+      "count": 96
+    },
+    {
+      "name": "french",
+      "count": 55
+    },
+    {
+      "name": "folk",
+      "count": 45
+    },
+    {
+      "name": "alternative",
+      "count": 20
+    },
+    {
+      "name": "acoustic",
+      "count": 10
+    },
+    {
+      "name": "rock",
+      "count": 7
+    },
+    {
+      "name": "indie folk",
+      "count": 2
+    },
+    {
+      "name": "life is strange",
+      "count": 1
+    },
+    {
+      "name": "indie rock",
+      "count": 1
+    }
   ]
 }

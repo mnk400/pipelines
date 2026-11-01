@@ -932,17 +932,25 @@
       "month": "2026-09",
       "newArtists": 9,
       "totalArtists": 130,
-      "totalPlays": 527,
+      "totalPlays": 528,
       "newPct": 6.9,
       "cumulativeArtists": 4592
     },
     {
       "month": "2026-10",
-      "newArtists": 0,
+      "newArtists": 6,
+      "totalArtists": 110,
+      "totalPlays": 963,
+      "newPct": 5.5,
+      "cumulativeArtists": 4598
+    },
+    {
+      "month": "2026-11",
+      "newArtists": 1,
       "totalArtists": 18,
       "totalPlays": 18,
-      "newPct": 0,
-      "cumulativeArtists": 4592
+      "newPct": 5.6,
+      "cumulativeArtists": 4599
     }
   ],
   "quarterly": [
@@ -1278,22 +1286,22 @@
       "quarter": "2026-Q3",
       "newArtists": 77,
       "totalArtists": 294,
-      "totalPlays": 2112,
+      "totalPlays": 2113,
       "newPct": 26.2,
       "cumulativeArtists": 4592
     },
     {
       "quarter": "2026-Q4",
-      "newArtists": 0,
-      "totalArtists": 18,
-      "totalPlays": 18,
-      "newPct": 0,
-      "cumulativeArtists": 4592
+      "newArtists": 7,
+      "totalArtists": 120,
+      "totalPlays": 981,
+      "newPct": 5.8,
+      "cumulativeArtists": 4599
     }
   ],
   "meta": {
-    "totalUniqueArtists": 4592,
+    "totalUniqueArtists": 4599,
     "firstMonth": "2016-03",
-    "lastMonth": "2026-10"
+    "lastMonth": "2026-11"
   }
 }

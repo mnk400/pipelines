@@ -366,11 +366,11 @@
     },
     {
       "artist": "Yves Tumor",
-      "totalPlays": 271,
+      "totalPlays": 273,
       "peakQuarter": "2020-Q3",
       "peakPlays": 117,
       "firstQuarter": "2019-Q1",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -542,7 +542,7 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 2
         }
       ]
     },
@@ -1275,6 +1275,188 @@
       ]
     },
     {
+      "artist": "Faye Webster",
+      "totalPlays": 235,
+      "peakQuarter": "2021-Q3",
+      "peakPlays": 72,
+      "firstQuarter": "2019-Q1",
+      "lastActiveQuarter": "2026-Q4",
+      "timeline": [
+        {
+          "quarter": "2016-Q1",
+          "plays": 0
+        },
+        {
+          "quarter": "2016-Q2",
+          "plays": 0
+        },
+        {
+          "quarter": "2016-Q3",
+          "plays": 0
+        },
+        {
+          "quarter": "2016-Q4",
+          "plays": 0
+        },
+        {
+          "quarter": "2017-Q1",
+          "plays": 0
+        },
+        {
+          "quarter": "2017-Q3",
+          "plays": 0
+        },
+        {
+          "quarter": "2017-Q4",
+          "plays": 0
+        },
+        {
+          "quarter": "2018-Q1",
+          "plays": 0
+        },
+        {
+          "quarter": "2018-Q2",
+          "plays": 0
+        },
+        {
+          "quarter": "2018-Q3",
+          "plays": 0
+        },
+        {
+          "quarter": "2018-Q4",
+          "plays": 0
+        },
+        {
+          "quarter": "2019-Q1",
+          "plays": 1
+        },
+        {
+          "quarter": "2019-Q2",
+          "plays": 0
+        },
+        {
+          "quarter": "2019-Q3",
+          "plays": 0
+        },
+        {
+          "quarter": "2019-Q4",
+          "plays": 0
+        },
+        {
+          "quarter": "2020-Q1",
+          "plays": 0
+        },
+        {
+          "quarter": "2020-Q2",
+          "plays": 0
+        },
+        {
+          "quarter": "2020-Q3",
+          "plays": 0
+        },
+        {
+          "quarter": "2020-Q4",
+          "plays": 0
+        },
+        {
+          "quarter": "2021-Q1",
+          "plays": 15
+        },
+        {
+          "quarter": "2021-Q2",
+          "plays": 14
+        },
+        {
+          "quarter": "2021-Q3",
+          "plays": 72
+        },
+        {
+          "quarter": "2021-Q4",
+          "plays": 33
+        },
+        {
+          "quarter": "2022-Q1",
+          "plays": 1
+        },
+        {
+          "quarter": "2022-Q2",
+          "plays": 5
+        },
+        {
+          "quarter": "2022-Q3",
+          "plays": 18
+        },
+        {
+          "quarter": "2022-Q4",
+          "plays": 0
+        },
+        {
+          "quarter": "2023-Q1",
+          "plays": 7
+        },
+        {
+          "quarter": "2023-Q2",
+          "plays": 4
+        },
+        {
+          "quarter": "2023-Q3",
+          "plays": 3
+        },
+        {
+          "quarter": "2023-Q4",
+          "plays": 13
+        },
+        {
+          "quarter": "2024-Q1",
+          "plays": 2
+        },
+        {
+          "quarter": "2024-Q2",
+          "plays": 3
+        },
+        {
+          "quarter": "2024-Q3",
+          "plays": 2
+        },
+        {
+          "quarter": "2024-Q4",
+          "plays": 2
+        },
+        {
+          "quarter": "2025-Q1",
+          "plays": 8
+        },
+        {
+          "quarter": "2025-Q2",
+          "plays": 15
+        },
+        {
+          "quarter": "2025-Q3",
+          "plays": 4
+        },
+        {
+          "quarter": "2025-Q4",
+          "plays": 6
+        },
+        {
+          "quarter": "2026-Q1",
+          "plays": 2
+        },
+        {
+          "quarter": "2026-Q2",
+          "plays": 1
+        },
+        {
+          "quarter": "2026-Q3",
+          "plays": 3
+        },
+        {
+          "quarter": "2026-Q4",
+          "plays": 1
+        }
+      ]
+    },
+    {
       "artist": "Jai Paul",
       "totalPlays": 235,
       "peakQuarter": "2019-Q2",
@@ -1449,188 +1631,6 @@
         {
           "quarter": "2026-Q3",
           "plays": 1
-        },
-        {
-          "quarter": "2026-Q4",
-          "plays": 0
-        }
-      ]
-    },
-    {
-      "artist": "Faye Webster",
-      "totalPlays": 234,
-      "peakQuarter": "2021-Q3",
-      "peakPlays": 72,
-      "firstQuarter": "2019-Q1",
-      "lastActiveQuarter": "2026-Q3",
-      "timeline": [
-        {
-          "quarter": "2016-Q1",
-          "plays": 0
-        },
-        {
-          "quarter": "2016-Q2",
-          "plays": 0
-        },
-        {
-          "quarter": "2016-Q3",
-          "plays": 0
-        },
-        {
-          "quarter": "2016-Q4",
-          "plays": 0
-        },
-        {
-          "quarter": "2017-Q1",
-          "plays": 0
-        },
-        {
-          "quarter": "2017-Q3",
-          "plays": 0
-        },
-        {
-          "quarter": "2017-Q4",
-          "plays": 0
-        },
-        {
-          "quarter": "2018-Q1",
-          "plays": 0
-        },
-        {
-          "quarter": "2018-Q2",
-          "plays": 0
-        },
-        {
-          "quarter": "2018-Q3",
-          "plays": 0
-        },
-        {
-          "quarter": "2018-Q4",
-          "plays": 0
-        },
-        {
-          "quarter": "2019-Q1",
-          "plays": 1
-        },
-        {
-          "quarter": "2019-Q2",
-          "plays": 0
-        },
-        {
-          "quarter": "2019-Q3",
-          "plays": 0
-        },
-        {
-          "quarter": "2019-Q4",
-          "plays": 0
-        },
-        {
-          "quarter": "2020-Q1",
-          "plays": 0
-        },
-        {
-          "quarter": "2020-Q2",
-          "plays": 0
-        },
-        {
-          "quarter": "2020-Q3",
-          "plays": 0
-        },
-        {
-          "quarter": "2020-Q4",
-          "plays": 0
-        },
-        {
-          "quarter": "2021-Q1",
-          "plays": 15
-        },
-        {
-          "quarter": "2021-Q2",
-          "plays": 14
-        },
-        {
-          "quarter": "2021-Q3",
-          "plays": 72
-        },
-        {
-          "quarter": "2021-Q4",
-          "plays": 33
-        },
-        {
-          "quarter": "2022-Q1",
-          "plays": 1
-        },
-        {
-          "quarter": "2022-Q2",
-          "plays": 5
-        },
-        {
-          "quarter": "2022-Q3",
-          "plays": 18
-        },
-        {
-          "quarter": "2022-Q4",
-          "plays": 0
-        },
-        {
-          "quarter": "2023-Q1",
-          "plays": 7
-        },
-        {
-          "quarter": "2023-Q2",
-          "plays": 4
-        },
-        {
-          "quarter": "2023-Q3",
-          "plays": 3
-        },
-        {
-          "quarter": "2023-Q4",
-          "plays": 13
-        },
-        {
-          "quarter": "2024-Q1",
-          "plays": 2
-        },
-        {
-          "quarter": "2024-Q2",
-          "plays": 3
-        },
-        {
-          "quarter": "2024-Q3",
-          "plays": 2
-        },
-        {
-          "quarter": "2024-Q4",
-          "plays": 2
-        },
-        {
-          "quarter": "2025-Q1",
-          "plays": 8
-        },
-        {
-          "quarter": "2025-Q2",
-          "plays": 15
-        },
-        {
-          "quarter": "2025-Q3",
-          "plays": 4
-        },
-        {
-          "quarter": "2025-Q4",
-          "plays": 6
-        },
-        {
-          "quarter": "2026-Q1",
-          "plays": 2
-        },
-        {
-          "quarter": "2026-Q2",
-          "plays": 1
-        },
-        {
-          "quarter": "2026-Q3",
-          "plays": 3
         },
         {
           "quarter": "2026-Q4",
@@ -2734,11 +2734,11 @@
   "constants": [
     {
       "artist": "Radiohead",
-      "totalPlays": 2680,
+      "totalPlays": 2683,
       "peakQuarter": "2019-Q2",
       "peakPlays": 316,
       "firstQuarter": "2016-Q1",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -2910,17 +2910,17 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 3
         }
       ]
     },
     {
       "artist": "Peach Pit",
-      "totalPlays": 1932,
+      "totalPlays": 1960,
       "peakQuarter": "2025-Q2",
       "peakPlays": 362,
       "firstQuarter": "2018-Q3",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -3092,13 +3092,13 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 28
         }
       ]
     },
     {
       "artist": "The Strokes",
-      "totalPlays": 1368,
+      "totalPlays": 1372,
       "peakQuarter": "2025-Q1",
       "peakPlays": 136,
       "firstQuarter": "2018-Q3",
@@ -3274,7 +3274,7 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 1
+          "plays": 5
         }
       ]
     },
@@ -3462,11 +3462,11 @@
     },
     {
       "artist": "Mac DeMarco",
-      "totalPlays": 1051,
+      "totalPlays": 1054,
       "peakQuarter": "2023-Q1",
       "peakPlays": 156,
       "firstQuarter": "2018-Q4",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -3638,17 +3638,17 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 3
         }
       ]
     },
     {
       "artist": "Soccer Mommy",
-      "totalPlays": 954,
+      "totalPlays": 959,
       "peakQuarter": "2021-Q1",
       "peakPlays": 99,
       "firstQuarter": "2018-Q4",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -3820,13 +3820,13 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 5
         }
       ]
     },
     {
       "artist": "Beach Bunny",
-      "totalPlays": 950,
+      "totalPlays": 952,
       "peakQuarter": "2026-Q1",
       "peakPlays": 135,
       "firstQuarter": "2019-Q2",
@@ -4002,17 +4002,17 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 1
+          "plays": 3
         }
       ]
     },
     {
       "artist": "Beach House",
-      "totalPlays": 760,
+      "totalPlays": 762,
       "peakQuarter": "2023-Q4",
       "peakPlays": 88,
       "firstQuarter": "2018-Q3",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -4184,17 +4184,17 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 2
         }
       ]
     },
     {
       "artist": "Sufjan Stevens",
-      "totalPlays": 630,
+      "totalPlays": 631,
       "peakQuarter": "2020-Q2",
       "peakPlays": 95,
       "firstQuarter": "2018-Q3",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -4366,17 +4366,17 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 1
         }
       ]
     },
     {
       "artist": "Bon Iver",
-      "totalPlays": 622,
+      "totalPlays": 624,
       "peakQuarter": "2020-Q3",
       "peakPlays": 79,
       "firstQuarter": "2016-Q1",
-      "lastActiveQuarter": "2026-Q3",
+      "lastActiveQuarter": "2026-Q4",
       "timeline": [
         {
           "quarter": "2016-Q1",
@@ -4548,14 +4548,14 @@
         },
         {
           "quarter": "2026-Q4",
-          "plays": 0
+          "plays": 2
         }
       ]
     }
   ],
   "meta": {
-    "totalArtists": 4592,
-    "qualifyingArtists": 277,
+    "totalArtists": 4599,
+    "qualifyingArtists": 280,
     "phaseCount": 15,
     "constantCount": 10
   }

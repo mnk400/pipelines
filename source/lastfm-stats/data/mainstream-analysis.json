@@ -2917,22 +2917,47 @@
     },
     {
       "month": "2026-09",
-      "totalPlays": 427,
-      "medianListeners": 1776548,
-      "p25Listeners": 514425,
-      "p75Listeners": 3168369,
-      "obscurityScore": 37.5,
+      "totalPlays": 604,
+      "medianListeners": 1571982,
+      "p25Listeners": 615157,
+      "p75Listeners": 2617667,
+      "obscurityScore": 40.2,
       "tierPct": {
-        "obscure": 5.15,
-        "niche": 18.97,
-        "mid": 40.98,
-        "popular": 31.62,
-        "mainstream": 3.28
+        "obscure": 5.63,
+        "niche": 16.56,
+        "mid": 47.68,
+        "popular": 26.99,
+        "mainstream": 3.15
       },
       "mostObscure": {
-        "name": "Hello Mary",
-        "listeners": 70577,
-        "plays": 9
+        "name": "Slow Leaves",
+        "listeners": 13975,
+        "plays": 4
+      },
+      "mostMainstream": {
+        "name": "Radiohead",
+        "listeners": 8130713,
+        "plays": 1
+      }
+    },
+    {
+      "month": "2026-10",
+      "totalPlays": 874,
+      "medianListeners": 1074222,
+      "p25Listeners": 225155,
+      "p75Listeners": 1947824,
+      "obscurityScore": 48.4,
+      "tierPct": {
+        "obscure": 20.14,
+        "niche": 15.68,
+        "mid": 41.99,
+        "popular": 19.91,
+        "mainstream": 2.29
+      },
+      "mostObscure": {
+        "name": "Alves",
+        "listeners": 7520,
+        "plays": 10
       },
       "mostMainstream": {
         "name": "Radiohead",
@@ -3438,22 +3463,35 @@
     },
     {
       "month": "2026-07",
-      "totalPlays": 1985,
-      "obscurityScore": 39.4,
-      "medianListeners": 1644981,
+      "totalPlays": 2162,
+      "obscurityScore": 40.3,
+      "medianListeners": 1576793,
       "tierPct": {
-        "obscure": 6.8,
-        "niche": 17.36,
-        "mid": 35.84,
-        "popular": 35.6,
-        "mainstream": 4.39
+        "obscure": 6.96,
+        "niche": 16.56,
+        "mid": 38.07,
+        "popular": 34.05,
+        "mainstream": 4.35
+      }
+    },
+    {
+      "month": "2026-10",
+      "totalPlays": 874,
+      "obscurityScore": 48.4,
+      "medianListeners": 1074222,
+      "tierPct": {
+        "obscure": 20.14,
+        "niche": 15.68,
+        "mid": 41.99,
+        "popular": 19.91,
+        "mainstream": 2.29
       }
     }
   ],
   "meta": {
-    "totalArtists": 4571,
+    "totalArtists": 4584,
     "firstMonth": "2016-03",
-    "lastMonth": "2026-09",
-    "overallMedianListeners": 1554144
+    "lastMonth": "2026-10",
+    "overallMedianListeners": 1548343
   }
 }
