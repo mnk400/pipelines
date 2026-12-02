@@ -12,10 +12,10 @@
       "height": 1779,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -44,10 +44,10 @@
       "height": 952,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {
         "Series": "mora"
@@ -78,10 +78,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -110,10 +110,10 @@
       "height": 2941,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -142,10 +142,10 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -176,10 +176,10 @@
       "height": 2407,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -208,10 +208,10 @@
       "height": 3021,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -240,10 +240,10 @@
       "height": 6799,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -275,10 +275,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -292,7 +292,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://auktionsverket.com/auction/fine-arts/2011-05-25/2340-anders-zorn-1860-1920-bankir-ludvig-arosenius-sign/\">Auktionsverk</a>",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://auktionsverket.com/auction/fine-arts/2011-05-25/2340-anders-zorn-1860-1920-bankir-ludvig-arosenius-sign/\">Stockholms Auktionsverk</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
         }
       }
@@ -307,10 +307,10 @@
       "height": 2375,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -339,10 +339,10 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -373,10 +373,10 @@
       "height": 3888,
       "tags": [],
       "popularity": {
-        "score": 208.1,
-        "pageviews_365d": 1117,
+        "score": 207.2,
+        "pageviews_365d": 1116,
         "sitelinks": 1,
-        "globalusage": 12
+        "globalusage": 11
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -408,10 +408,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -431,6 +431,40 @@
       }
     },
     {
+      "id": "wd-Q142349006",
+      "title": "Portrait of a young Southern woman",
+      "year": "1880",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Anders_Zorn_-_Portrait_of_a_young_Southern_woman_1880.jpg/960px-Anders_Zorn_-_Portrait_of_a_young_Southern_woman_1880.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Anders_Zorn_-_Portrait_of_a_young_Southern_woman_1880.jpg",
+      "width": 1692,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {
+        "Series": "portrait"
+      },
+      "extras": {
+        "qid": "Q142349006",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 19.5,
+          "width_cm": 16.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/665/744-anders-zorn-portratt-av-en-ung-sydlandsk-kvinna?from_language=en\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q125555439",
       "title": "Portrait of Miss Nyström",
       "year": "1880",
@@ -440,10 +474,10 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Thiel Gallery",
@@ -466,6 +500,70 @@
       }
     },
     {
+      "id": "wd-Q142352381",
+      "title": "The model Skald, academy janitor",
+      "year": "1880",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Anders_Zorn_-_The_model_Skald%2C_academy_janitor_1880.jpg/960px-Anders_Zorn_-_The_model_Skald%2C_academy_janitor_1880.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Anders_Zorn_-_The_model_Skald%2C_academy_janitor_1880.jpg",
+      "width": 1603,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142352381",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 81,
+          "width_cm": 65
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/en/auctions/665/717A-anders-zorn-modellen-skald-akademievaktmastare?from_language=sv\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q142352348",
+      "title": "Lieutenant Carl Mesterton",
+      "year": "1881",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Anders_Zorn_-_Lieutenant_Carl_Mesterton_1881.jpg/960px-Anders_Zorn_-_Lieutenant_Carl_Mesterton_1881.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Anders_Zorn_-_Lieutenant_Carl_Mesterton_1881.jpg",
+      "width": 1184,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142352348",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 56,
+          "width_cm": 32.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/661/586-anders-zorn-lojtnant-carl-mesterton\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q125554605",
       "title": "Mourning",
       "year": "1881",
@@ -475,10 +573,10 @@
       "height": 3129,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -505,10 +603,10 @@
       "height": 1893,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {
         "Series": "portrait"
@@ -535,10 +633,10 @@
       "height": 3543,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -554,7 +652,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/609/466-anders-zorn-flickportratt-froken-hjerta\">Bukowskis</a>",
+          "credit": "Bukowskis, Stockholm, Sweden, 7 juni 2018, <a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/609/466-anders-zorn-flickportratt-froken-hjerta\">lot 466</a> as <i><b>Flickporträtt (Fröken Hjerta?)</b></i>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
         }
       }
@@ -569,10 +667,10 @@
       "height": 2811,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -603,10 +701,10 @@
       "height": 2953,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -637,10 +735,10 @@
       "height": 1900,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -669,10 +767,10 @@
       "height": 3255,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -701,10 +799,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -733,10 +831,10 @@
       "height": 3409,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -765,10 +863,10 @@
       "height": 5234,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -822,6 +920,38 @@
       }
     },
     {
+      "id": "wd-Q142348774",
+      "title": "Italian street musicians",
+      "year": "1882",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Anders_Zorn_-_Italian_street_musicians_1882.jpg/960px-Anders_Zorn_-_Italian_street_musicians_1882.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Anders_Zorn_-_Italian_street_musicians_1882.jpg",
+      "width": 1308,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142348774",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 39,
+          "width_cm": 25.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/665/718-anders-zorn-italienska-gatumusikanter?from_language=en\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q125546462",
       "title": "Mother Joy",
       "year": "1882",
@@ -831,10 +961,10 @@
       "height": 4683,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -863,10 +993,10 @@
       "height": 2933,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -897,10 +1027,10 @@
       "height": 4726,
       "tags": [],
       "popularity": {
-        "score": 35.8,
+        "score": 35.3,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 17
+        "globalusage": 16
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -933,10 +1063,10 @@
       "height": 2301,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -965,10 +1095,10 @@
       "height": 3862,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -997,10 +1127,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -1029,10 +1159,10 @@
       "height": 2221,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -1061,10 +1191,10 @@
       "height": 2433,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -1091,10 +1221,10 @@
       "height": 2586,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Finnish National Gallery"
@@ -1125,10 +1255,10 @@
       "height": 3642,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -1153,10 +1283,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -1183,10 +1313,10 @@
       "height": 6712,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -1215,10 +1345,10 @@
       "height": 4474,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -1250,10 +1380,10 @@
       "height": 3512,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Parliament of Sweden"
@@ -1284,10 +1414,10 @@
       "height": 5179,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -1319,10 +1449,10 @@
       "height": 2372,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -1351,10 +1481,10 @@
       "height": 1678,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -1385,10 +1515,10 @@
       "height": 5483,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 32.6,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 12
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -1420,10 +1550,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -1452,10 +1582,10 @@
       "height": 7686,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -1484,10 +1614,10 @@
       "height": 7086,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -1514,10 +1644,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -1548,10 +1678,10 @@
       "height": 2496,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -1580,10 +1710,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -1612,10 +1742,10 @@
       "height": 4761,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -1647,10 +1777,10 @@
       "height": 1151,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -1679,10 +1809,10 @@
       "height": 1895,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -1720,10 +1850,10 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -1748,10 +1878,10 @@
       "height": 740,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -1780,10 +1910,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -1814,10 +1944,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -1845,10 +1975,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -1877,10 +2007,10 @@
       "height": 3541,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -1913,10 +2043,10 @@
       "height": 3077,
       "tags": [],
       "popularity": {
-        "score": 200.8,
-        "pageviews_365d": 690,
+        "score": 200.6,
+        "pageviews_365d": 705,
         "sitelinks": 2,
-        "globalusage": 13
+        "globalusage": 12
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -1948,10 +2078,10 @@
       "height": 2695,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 24,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -1983,9 +2113,9 @@
       "tags": [],
       "popularity": {
         "score": 307,
-        "pageviews_365d": 16385,
+        "pageviews_365d": 16513,
         "sitelinks": 7,
-        "globalusage": 77
+        "globalusage": 76
       },
       "meta": {},
       "extras": {
@@ -2014,10 +2144,10 @@
       "height": 4280,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 30,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -2049,10 +2179,10 @@
       "height": 2371,
       "tags": [],
       "popularity": {
-        "score": 188.6,
-        "pageviews_365d": 465,
+        "score": 187.7,
+        "pageviews_365d": 466,
         "sitelinks": 2,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -2084,10 +2214,10 @@
       "height": 2437,
       "tags": [],
       "popularity": {
-        "score": 39.1,
+        "score": 38.7,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 24
+        "globalusage": 23
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -2118,10 +2248,10 @@
       "height": 5168,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -2148,10 +2278,10 @@
       "height": 5558,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -2178,10 +2308,10 @@
       "height": 652,
       "tags": [],
       "popularity": {
-        "score": 187.5,
-        "pageviews_365d": 611,
+        "score": 185.8,
+        "pageviews_365d": 624,
         "sitelinks": 2,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -2206,10 +2336,10 @@
       "height": 4222,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -2234,10 +2364,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 28.3,
+        "score": 27.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {},
       "extras": {
@@ -2266,10 +2396,10 @@
       "height": 3307,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 27.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {},
       "extras": {
@@ -2298,10 +2428,10 @@
       "height": 275,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -2332,10 +2462,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Series": "portrait"
@@ -2362,10 +2492,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -2394,10 +2524,10 @@
       "height": 3532,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -2426,10 +2556,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -2458,10 +2588,10 @@
       "height": 1307,
       "tags": [],
       "popularity": {
-        "score": 207.6,
-        "pageviews_365d": 1173,
+        "score": 206.2,
+        "pageviews_365d": 1153,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Statens Museum for Kunst"
@@ -2488,10 +2618,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -2520,10 +2650,10 @@
       "height": 2972,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -2548,10 +2678,10 @@
       "height": 850,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -2582,8 +2712,8 @@
       "height": 4132,
       "tags": [],
       "popularity": {
-        "score": 262,
-        "pageviews_365d": 4318,
+        "score": 262.1,
+        "pageviews_365d": 4337,
         "sitelinks": 4,
         "globalusage": 38
       },
@@ -2617,10 +2747,10 @@
       "height": 3594,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -2645,10 +2775,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Isabella Stewart Gardner Museum"
@@ -2679,10 +2809,10 @@
       "height": 4190,
       "tags": [],
       "popularity": {
-        "score": 36.9,
+        "score": 36.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -2713,10 +2843,10 @@
       "height": 756,
       "tags": [],
       "popularity": {
-        "score": 32.6,
+        "score": 31.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 12
+        "globalusage": 11
       },
       "meta": {
         "Series": "portrait"
@@ -2747,10 +2877,10 @@
       "height": 5079,
       "tags": [],
       "popularity": {
-        "score": 171.3,
-        "pageviews_365d": 279,
+        "score": 170,
+        "pageviews_365d": 281,
         "sitelinks": 2,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art",
@@ -2778,10 +2908,10 @@
       "height": 3026,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -2808,10 +2938,10 @@
       "height": 6870,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Finnish National Gallery"
@@ -2842,10 +2972,10 @@
       "height": 2756,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -2876,10 +3006,10 @@
       "height": 1652,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -2904,10 +3034,10 @@
       "height": 3358,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art",
@@ -2935,10 +3065,10 @@
       "height": 1073,
       "tags": [],
       "popularity": {
-        "score": 32.2,
+        "score": 31.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 24
+        "globalusage": 23
       },
       "meta": {},
       "extras": {
@@ -2998,10 +3128,10 @@
       "height": 400,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -3032,10 +3162,10 @@
       "height": 1585,
       "tags": [],
       "popularity": {
-        "score": 199.8,
-        "pageviews_365d": 739,
+        "score": 200.4,
+        "pageviews_365d": 799,
         "sitelinks": 3,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -3066,10 +3196,10 @@
       "height": 1400,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -3098,10 +3228,10 @@
       "height": 566,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -3130,10 +3260,10 @@
       "height": 2417,
       "tags": [],
       "popularity": {
-        "score": 207.1,
-        "pageviews_365d": 942,
+        "score": 205.8,
+        "pageviews_365d": 940,
         "sitelinks": 3,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {},
       "extras": {
@@ -3158,10 +3288,10 @@
       "height": 1125,
       "tags": [],
       "popularity": {
-        "score": 36.9,
+        "score": 36.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Uffizi Gallery",
@@ -3193,10 +3323,10 @@
       "height": 4602,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -3228,10 +3358,10 @@
       "height": 850,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -3262,10 +3392,10 @@
       "height": 600,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Pushkin Museum of Fine Arts"
@@ -3292,10 +3422,10 @@
       "height": 3535,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -3326,10 +3456,10 @@
       "height": 4425,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -3360,10 +3490,10 @@
       "height": 2663,
       "tags": [],
       "popularity": {
-        "score": 222,
-        "pageviews_365d": 1715,
+        "score": 222.2,
+        "pageviews_365d": 1786,
         "sitelinks": 2,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {
         "Collection": "Finnish National Gallery",
@@ -3386,6 +3516,40 @@
       }
     },
     {
+      "id": "wd-Q142348724",
+      "title": "Hemulån, Mora",
+      "year": "1890",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Anders_Zorn_-_Hemul%C3%A5n%2C_Mora_1890.jpg/960px-Anders_Zorn_-_Hemul%C3%A5n%2C_Mora_1890.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Anders_Zorn_-_Hemul%C3%A5n%2C_Mora_1890.jpg",
+      "width": 2000,
+      "height": 1187,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {
+        "Series": "mora"
+      },
+      "extras": {
+        "qid": "Q142348724",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 10,
+          "width_cm": 16.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/673/720-anders-zorn-hemulan-mora\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q108157771",
       "title": "Impressions de Londres",
       "year": "1890",
@@ -3395,10 +3559,10 @@
       "height": 502,
       "tags": [],
       "popularity": {
-        "score": 177.7,
-        "pageviews_365d": 452,
+        "score": 176.4,
+        "pageviews_365d": 461,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -3425,10 +3589,10 @@
       "height": 675,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -3457,10 +3621,10 @@
       "height": 4745,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -3491,10 +3655,10 @@
       "height": 572,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -3523,10 +3687,10 @@
       "height": 679,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "mora"
@@ -3557,10 +3721,10 @@
       "height": 2985,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -3589,10 +3753,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -3621,10 +3785,10 @@
       "height": 4615,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -3653,10 +3817,10 @@
       "height": 714,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -3681,10 +3845,10 @@
       "height": 6409,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -3711,10 +3875,10 @@
       "height": 2124,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -3746,10 +3910,10 @@
       "height": 692,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -3774,10 +3938,10 @@
       "height": 1902,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -3802,10 +3966,10 @@
       "height": 2090,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -3834,10 +3998,10 @@
       "height": 1073,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Zornmuseet"
@@ -3868,10 +4032,10 @@
       "height": 4048,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -3896,10 +4060,10 @@
       "height": 464,
       "tags": [],
       "popularity": {
-        "score": 248.3,
-        "pageviews_365d": 4272,
+        "score": 244.5,
+        "pageviews_365d": 3761,
         "sitelinks": 2,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -3930,10 +4094,10 @@
       "height": 1557,
       "tags": [],
       "popularity": {
-        "score": 210.5,
+        "score": 209.6,
         "pageviews_365d": 1318,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -3964,10 +4128,10 @@
       "height": 3543,
       "tags": [],
       "popularity": {
-        "score": 119.9,
-        "pageviews_365d": 33,
+        "score": 123.1,
+        "pageviews_365d": 39,
         "sitelinks": 1,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -3999,10 +4163,10 @@
       "height": 4649,
       "tags": [],
       "popularity": {
-        "score": 172.8,
-        "pageviews_365d": 268,
+        "score": 174.5,
+        "pageviews_365d": 301,
         "sitelinks": 2,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -4034,10 +4198,10 @@
       "height": 2956,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Worcester Art Museum"
@@ -4064,10 +4228,10 @@
       "height": 3121,
       "tags": [],
       "popularity": {
-        "score": 228.4,
-        "pageviews_365d": 2118,
+        "score": 226.6,
+        "pageviews_365d": 2061,
         "sitelinks": 3,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -4099,10 +4263,10 @@
       "height": 2048,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Musée des Beaux-Arts de Dijon",
@@ -4134,10 +4298,10 @@
       "height": 6963,
       "tags": [],
       "popularity": {
-        "score": 224.9,
-        "pageviews_365d": 2664,
+        "score": 223.8,
+        "pageviews_365d": 2690,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -4157,6 +4321,38 @@
       }
     },
     {
+      "id": "wd-Q142324979",
+      "title": "Sunday Morning",
+      "year": "1891",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Anders_Zorn_Sunday_Morning.jpg/960px-Anders_Zorn_Sunday_Morning.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Anders_Zorn_Sunday_Morning.jpg",
+      "width": 2934,
+      "height": 3995,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142324979",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 121,
+          "width_cm": 93
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Aliaksei_Lastouski&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Aliaksei Lastouski (page does not exist)\">Aliaksei Lastouski</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q126911613",
       "title": "The Waltz",
       "year": "1891",
@@ -4166,10 +4362,10 @@
       "height": 1120,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 32.6,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 12
       },
       "meta": {},
       "extras": {
@@ -4198,10 +4394,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 258,
-        "pageviews_365d": 4803,
+        "score": 257.2,
+        "pageviews_365d": 4749,
         "sitelinks": 4,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Series": "portrait"
@@ -4228,10 +4424,10 @@
       "height": 3538,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 32.6,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 12
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -4263,10 +4459,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 205.9,
-        "pageviews_365d": 783,
+        "score": 206.7,
+        "pageviews_365d": 828,
         "sitelinks": 2,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {},
       "extras": {
@@ -4291,10 +4487,10 @@
       "height": 1510,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -4319,10 +4515,10 @@
       "height": 2556,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -4351,10 +4547,10 @@
       "height": 3556,
       "tags": [],
       "popularity": {
-        "score": 273.2,
-        "pageviews_365d": 6594,
+        "score": 273.7,
+        "pageviews_365d": 6839,
         "sitelinks": 7,
-        "globalusage": 25
+        "globalusage": 24
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -4386,10 +4582,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -4420,10 +4616,10 @@
       "height": 2962,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Isabella Stewart Gardner Museum"
@@ -4454,10 +4650,10 @@
       "height": 2250,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Art Institute of Chicago"
@@ -4484,10 +4680,10 @@
       "height": 1381,
       "tags": [],
       "popularity": {
-        "score": 198.6,
-        "pageviews_365d": 978,
+        "score": 197,
+        "pageviews_365d": 976,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -4516,10 +4712,10 @@
       "height": 693,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -4550,10 +4746,10 @@
       "height": 6223,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -4580,10 +4776,10 @@
       "height": 1932,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 30,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -4614,10 +4810,10 @@
       "height": 4065,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Prince Eugens Waldemarsudde"
@@ -4648,10 +4844,10 @@
       "height": 1367,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -4683,10 +4879,10 @@
       "height": 6633,
       "tags": [],
       "popularity": {
-        "score": 34,
+        "score": 33.3,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 14
+        "globalusage": 13
       },
       "meta": {
         "Collection": "National Museum of Art, Architecture and Design"
@@ -4717,10 +4913,10 @@
       "height": 2730,
       "tags": [],
       "popularity": {
-        "score": 36.4,
+        "score": 35.3,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 18
+        "globalusage": 16
       },
       "meta": {
         "Collection": "Isabella Stewart Gardner Museum"
@@ -4751,10 +4947,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -4783,10 +4979,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -4802,6 +4998,34 @@
       }
     },
     {
+      "id": "wd-Q125547479",
+      "title": "Spetssöm",
+      "year": "1894",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Anders_Zorn_-_Spetss%C3%B6m.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Anders_Zorn_-_Spetss%C3%B6m.jpg",
+      "width": 928,
+      "height": 800,
+      "tags": [],
+      "popularity": {
+        "score": 11,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 2
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q125547479",
+        "source": "wikidata",
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://en.wahooart.com/A55A04/w.nsf/OPRA/BRUE-8BWMX4\">http://en.wahooart.com/A55A04/w.nsf/OPRA/BRUE-8BWMX4</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q19961799",
       "title": "Summer bath",
       "year": "1894",
@@ -4811,10 +5035,10 @@
       "height": 3843,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Zorn Collections",
@@ -4842,10 +5066,10 @@
       "height": 4448,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -4878,10 +5102,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Art Institute of Chicago"
@@ -4912,10 +5136,10 @@
       "height": 7087,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -4940,16 +5164,16 @@
       "id": "wd-Q20064548",
       "title": "William B. Ogden",
       "year": "1895",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c5/William_B._Ogden_by_Anders_Zorn%2C_1895.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/William_B._Ogden_by_Anders_Zorn%2C_1895.jpg/960px-William_B._Ogden_by_Anders_Zorn%2C_1895.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/c/c5/William_B._Ogden_by_Anders_Zorn%2C_1895.jpg",
-      "width": 729,
-      "height": 1000,
+      "width": 1453,
+      "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 24,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {
         "Collection": "Wadsworth Atheneum Museum of Art"
@@ -4961,7 +5185,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "Unknown source<span style=\"display: none;\">Unknown source</span>",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://5058.sydneyplus.com/argus/final/Portal/Public.aspx?lang=en-US&amp;g_AABJ=final+%7cObject+%7cPortalAggr+%3d+%27zorn%27&amp;d=d\">Wadsworth Atheneum</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
         }
       }
@@ -4976,10 +5200,10 @@
       "height": 6999,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Museum of Fine Arts Ghent (MSK)"
@@ -5011,10 +5235,10 @@
       "height": 7128,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -5047,10 +5271,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -5079,10 +5303,10 @@
       "height": 2550,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Speed Art Museum"
@@ -5109,10 +5333,10 @@
       "height": 3722,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 32.6,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 12
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -5143,10 +5367,10 @@
       "height": 3612,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Saint Louis Art Museum"
@@ -5178,9 +5402,9 @@
       "tags": [],
       "popularity": {
         "score": 282.5,
-        "pageviews_365d": 11915,
+        "pageviews_365d": 12174,
         "sitelinks": 5,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -5213,10 +5437,10 @@
       "height": 3722,
       "tags": [],
       "popularity": {
-        "score": 38.3,
+        "score": 37.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 22
+        "globalusage": 21
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art",
@@ -5248,10 +5472,10 @@
       "height": 6251,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 27.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -5282,10 +5506,10 @@
       "height": 1397,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -5316,10 +5540,10 @@
       "height": 5315,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -5346,10 +5570,10 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Thiel Gallery",
@@ -5378,9 +5602,9 @@
       "tags": [],
       "popularity": {
         "score": 220.5,
-        "pageviews_365d": 911,
+        "pageviews_365d": 916,
         "sitelinks": 1,
-        "globalusage": 74
+        "globalusage": 73
       },
       "meta": {},
       "extras": {
@@ -5409,10 +5633,10 @@
       "height": 6224,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -5439,10 +5663,10 @@
       "height": 2259,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 27.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {},
       "extras": {
@@ -5467,10 +5691,10 @@
       "height": 890,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 24,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {},
       "extras": {
@@ -5499,10 +5723,10 @@
       "height": 750,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "National Portrait Gallery"
@@ -5529,10 +5753,10 @@
       "height": 1600,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston"
@@ -5563,8 +5787,8 @@
       "height": 5849,
       "tags": [],
       "popularity": {
-        "score": 228.5,
-        "pageviews_365d": 1485,
+        "score": 229,
+        "pageviews_365d": 1510,
         "sitelinks": 2,
         "globalusage": 32
       },
@@ -5597,10 +5821,10 @@
       "height": 4554,
       "tags": [],
       "popularity": {
-        "score": 34.7,
+        "score": 34,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -5632,10 +5856,10 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 2
       },
       "meta": {
         "Collection": "Harvard Art Museums"
@@ -5663,10 +5887,10 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Isabella Stewart Gardner Museum"
@@ -5697,10 +5921,10 @@
       "height": 1598,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 19
+        "globalusage": 17
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston",
@@ -5732,10 +5956,10 @@
       "height": 1150,
       "tags": [],
       "popularity": {
-        "score": 28.9,
+        "score": 28.3,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 17
+        "globalusage": 16
       },
       "meta": {
         "Series": "portrait"
@@ -5766,10 +5990,10 @@
       "height": 2456,
       "tags": [],
       "popularity": {
-        "score": 194.8,
-        "pageviews_365d": 840,
+        "score": 199.5,
+        "pageviews_365d": 1082,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Alte Nationalgalerie"
@@ -5791,6 +6015,38 @@
       }
     },
     {
+      "id": "wd-Q142348936",
+      "title": "Marie Cohn",
+      "year": "1900",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Anders_Zorn_-_Marie_Cohn_1900.jpg/960px-Anders_Zorn_-_Marie_Cohn_1900.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/9/98/Anders_Zorn_-_Marie_Cohn_1900.jpg",
+      "width": 1570,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142348936",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 66,
+          "width_cm": 52
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/673/627-anders-zorn-marie-cohn\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q50911759",
       "title": "Mother and Child",
       "year": "1900",
@@ -5800,10 +6056,10 @@
       "height": 3260,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Hungarian National Gallery"
@@ -5834,10 +6090,10 @@
       "height": 1000,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -5861,14 +6117,14 @@
       "year": "1900",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Mrs._John_Crosby_Brown_%28Mary_Elizabeth_Adams%2C_1842%E2%80%931918%29_MET_ep60.85.R.jpg/960px-Mrs._John_Crosby_Brown_%28Mary_Elizabeth_Adams%2C_1842%E2%80%931918%29_MET_ep60.85.R.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Mrs._John_Crosby_Brown_%28Mary_Elizabeth_Adams%2C_1842%E2%80%931918%29_MET_ep60.85.R.jpg",
-      "width": 1329,
-      "height": 1613,
+      "width": 3253,
+      "height": 3970,
       "tags": [],
       "popularity": {
-        "score": 29.4,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 18
+        "globalusage": 17
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -5899,10 +6155,10 @@
       "height": 2250,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Art Institute of Chicago",
@@ -5930,10 +6186,10 @@
       "height": 750,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "National Portrait Gallery"
@@ -5960,10 +6216,10 @@
       "height": 3533,
       "tags": [],
       "popularity": {
-        "score": 37.8,
+        "score": 37.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 21
+        "globalusage": 20
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -5990,16 +6246,16 @@
       "id": "wd-Q19868981",
       "title": "Daniel Catlin",
       "year": "1901",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anders_Zorn_-_Daniel_Catlin.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Anders_Zorn_-_Daniel_Catlin.jpg/960px-Anders_Zorn_-_Daniel_Catlin.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/d/da/Anders_Zorn_-_Daniel_Catlin.jpg",
-      "width": 496,
-      "height": 600,
+      "width": 2973,
+      "height": 3631,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Saint Louis Art Museum"
@@ -6030,10 +6286,10 @@
       "height": 464,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6062,10 +6318,10 @@
       "height": 450,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6094,10 +6350,10 @@
       "height": 4036,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Series": "portrait"
@@ -6128,10 +6384,10 @@
       "height": 2250,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Art Institute of Chicago",
@@ -6189,10 +6445,10 @@
       "height": 498,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6217,10 +6473,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6249,10 +6505,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6277,14 +6533,14 @@
       "year": "1903",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Anders_Zorn_-_R%C3%B6d_sand.jpg/960px-Anders_Zorn_-_R%C3%B6d_sand.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/7/79/Anders_Zorn_-_R%C3%B6d_sand.jpg",
-      "width": 2334,
-      "height": 3000,
+      "width": 3142,
+      "height": 4000,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -6343,10 +6599,10 @@
       "height": 1056,
       "tags": [],
       "popularity": {
-        "score": 244.8,
-        "pageviews_365d": 2556,
+        "score": 246,
+        "pageviews_365d": 2714,
         "sitelinks": 2,
-        "globalusage": 42
+        "globalusage": 41
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -6377,10 +6633,10 @@
       "height": 2233,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -6407,10 +6663,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6439,10 +6695,10 @@
       "height": 2689,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Series": "bathing"
@@ -6473,10 +6729,10 @@
       "height": 4312,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -6503,10 +6759,10 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston",
@@ -6538,10 +6794,10 @@
       "height": 3382,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -6573,10 +6829,10 @@
       "height": 2604,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -6640,10 +6896,10 @@
       "height": 1591,
       "tags": [],
       "popularity": {
-        "score": 204.6,
-        "pageviews_365d": 1004,
+        "score": 203.9,
+        "pageviews_365d": 1028,
         "sitelinks": 2,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Finnish National Gallery"
@@ -6674,10 +6930,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6706,10 +6962,10 @@
       "height": 850,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -6741,10 +6997,10 @@
       "height": 600,
       "tags": [],
       "popularity": {
-        "score": 32.6,
+        "score": 31.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 12
+        "globalusage": 11
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -6776,10 +7032,10 @@
       "height": 600,
       "tags": [],
       "popularity": {
-        "score": 31.8,
+        "score": 30.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {},
       "extras": {
@@ -6804,10 +7060,10 @@
       "height": 480,
       "tags": [],
       "popularity": {
-        "score": 214.7,
-        "pageviews_365d": 586,
+        "score": 215.7,
+        "pageviews_365d": 612,
         "sitelinks": 1,
-        "globalusage": 125
+        "globalusage": 124
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -6834,10 +7090,10 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6866,10 +7122,10 @@
       "height": 3489,
       "tags": [],
       "popularity": {
-        "score": 38.7,
+        "score": 38.3,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 23
+        "globalusage": 22
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -6902,10 +7158,10 @@
       "height": 761,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -6934,10 +7190,10 @@
       "height": 674,
       "tags": [],
       "popularity": {
-        "score": 31.4,
+        "score": 30.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 22
+        "globalusage": 21
       },
       "meta": {},
       "extras": {
@@ -6962,10 +7218,10 @@
       "height": 484,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -6994,10 +7250,10 @@
       "height": 3533,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 30,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -7029,10 +7285,10 @@
       "height": 4164,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Parliament of Sweden"
@@ -7063,10 +7319,10 @@
       "height": 3089,
       "tags": [],
       "popularity": {
-        "score": 42.8,
+        "score": 42.5,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 35
+        "globalusage": 34
       },
       "meta": {
         "Collection": "Q214867"
@@ -7098,10 +7354,10 @@
       "height": 1548,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7130,10 +7386,10 @@
       "height": 850,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Musée d'Orsay",
@@ -7165,10 +7421,10 @@
       "height": 1221,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 29.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Malmö Art Museum",
@@ -7200,10 +7456,10 @@
       "height": 3438,
       "tags": [],
       "popularity": {
-        "score": 28.9,
+        "score": 28.3,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 17
+        "globalusage": 16
       },
       "meta": {},
       "extras": {
@@ -7232,10 +7488,10 @@
       "height": 5433,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -7264,10 +7520,10 @@
       "height": 2117,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7287,6 +7543,38 @@
       }
     },
     {
+      "id": "wd-Q142350537",
+      "title": "The Water Pails",
+      "year": "1907",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Anders_Zorn_-_The_Water_Pails_1907.jpg/960px-Anders_Zorn_-_The_Water_Pails_1907.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Anders_Zorn_-_The_Water_Pails_1907.jpg",
+      "width": 1517,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142350537",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 120,
+          "width_cm": 91
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/en/auctions/673/665-anders-zorn-hamta-vatten?from_language=sv\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q125516573",
       "title": "En konfirmand",
       "year": "1908",
@@ -7296,10 +7584,10 @@
       "height": 1464,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7328,10 +7616,10 @@
       "height": 1327,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Zornmuseet"
@@ -7362,10 +7650,10 @@
       "height": 3337,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7385,6 +7673,40 @@
       }
     },
     {
+      "id": "wd-Q79029556",
+      "title": "Peasant Girl (Floda Kullan)",
+      "year": "1908",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/32/Anders_Zorn_-_Peasant_Girl_1908.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/3/32/Anders_Zorn_-_Peasant_Girl_1908.jpg",
+      "width": 802,
+      "height": 1200,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {
+        "Collection": "Worcester Art Museum"
+      },
+      "extras": {
+        "qid": "Q79029556",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 90.5,
+          "width_cm": 60.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://worcester.emuseum.com/objects/25722/peasant-girl-floda-kullan\">https://worcester.emuseum.com/objects/25722/peasant-girl-floda-kullan</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q19887347",
       "title": "The Hinds",
       "year": "1908",
@@ -7394,10 +7716,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {},
       "extras": {
@@ -7426,10 +7748,10 @@
       "height": 3817,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -7459,10 +7781,10 @@
       "height": 1168,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Zornmuseet"
@@ -7489,10 +7811,10 @@
       "height": 1413,
       "tags": [],
       "popularity": {
-        "score": 233.2,
-        "pageviews_365d": 1525,
+        "score": 233.6,
+        "pageviews_365d": 1565,
         "sitelinks": 2,
-        "globalusage": 48
+        "globalusage": 47
       },
       "meta": {
         "Collection": "Prince Eugens Waldemarsudde"
@@ -7523,10 +7845,10 @@
       "height": 2892,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7555,10 +7877,10 @@
       "height": 4000,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "National Museum of Fine Arts, Argentina"
@@ -7585,10 +7907,10 @@
       "height": 5476,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7617,10 +7939,10 @@
       "height": 1400,
       "tags": [],
       "popularity": {
-        "score": 35.3,
+        "score": 35,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 33
+        "globalusage": 32
       },
       "meta": {
         "Collection": "Prince Eugens Waldemarsudde"
@@ -7651,10 +7973,10 @@
       "height": 4996,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -7685,10 +8007,10 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Isabella Stewart Gardner Museum"
@@ -7719,10 +8041,10 @@
       "height": 2249,
       "tags": [],
       "popularity": {
-        "score": 31.4,
+        "score": 30.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 22
+        "globalusage": 21
       },
       "meta": {},
       "extras": {
@@ -7747,10 +8069,10 @@
       "height": 1600,
       "tags": [],
       "popularity": {
-        "score": 193,
-        "pageviews_365d": 578,
+        "score": 193.5,
+        "pageviews_365d": 614,
         "sitelinks": 2,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -7775,10 +8097,10 @@
       "height": 3462,
       "tags": [],
       "popularity": {
-        "score": 160.6,
-        "pageviews_365d": 227,
+        "score": 154.3,
+        "pageviews_365d": 190,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "County Museum of Gävleborg"
@@ -7805,10 +8127,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -7837,10 +8159,10 @@
       "height": 6622,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Minneapolis Institute of Art"
@@ -7871,10 +8193,10 @@
       "height": 5064,
       "tags": [],
       "popularity": {
-        "score": 234.1,
-        "pageviews_365d": 2076,
+        "score": 233.9,
+        "pageviews_365d": 2087,
         "sitelinks": 2,
-        "globalusage": 24
+        "globalusage": 23
       },
       "meta": {
         "Collection": "White House"
@@ -7905,10 +8227,10 @@
       "height": 3095,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -7940,10 +8262,10 @@
       "height": 7102,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Gothenburg Museum of Art"
@@ -7974,10 +8296,10 @@
       "height": 4966,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8006,10 +8328,10 @@
       "height": 2920,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8038,10 +8360,10 @@
       "height": 3022,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8070,10 +8392,10 @@
       "height": 750,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {
         "Collection": "National Portrait Gallery"
@@ -8104,10 +8426,10 @@
       "height": 913,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -8136,10 +8458,10 @@
       "height": 2247,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Thiel Gallery"
@@ -8170,10 +8492,10 @@
       "height": 3264,
       "tags": [],
       "popularity": {
-        "score": 212.6,
-        "pageviews_365d": 1046,
+        "score": 211.8,
+        "pageviews_365d": 1043,
         "sitelinks": 2,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -8200,10 +8522,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8232,10 +8554,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8264,10 +8586,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8296,10 +8618,10 @@
       "height": 2816,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -8363,10 +8685,10 @@
       "height": 3552,
       "tags": [],
       "popularity": {
-        "score": 36.9,
+        "score": 36.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Zorn Collections",
@@ -8398,10 +8720,10 @@
       "height": 6458,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -8430,10 +8752,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8462,10 +8784,10 @@
       "height": 6483,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -8494,10 +8816,10 @@
       "height": 3827,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -8526,10 +8848,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -8558,10 +8880,10 @@
       "height": 1860,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8590,10 +8912,10 @@
       "height": 2018,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8622,10 +8944,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8645,6 +8967,38 @@
       }
     },
     {
+      "id": "wd-Q142325035",
+      "title": "Woman from Småland",
+      "year": "1916",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Anders_Zorn_-_Woman_from_Sm%C3%A5land_1916.jpg/960px-Anders_Zorn_-_Woman_from_Sm%C3%A5land_1916.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/1/11/Anders_Zorn_-_Woman_from_Sm%C3%A5land_1916.jpg",
+      "width": 1272,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 6.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 1
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142325035",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 101,
+          "width_cm": 65
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.bukowskis.com/sv/auctions/673/777-anders-zorn-smalandska-motiv-fran-sandhamn-med-korso-fyr-i-bakgrunden\">Bukowskis</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q125516675",
       "title": "Axel Jacobsen",
       "year": "1917",
@@ -8654,10 +9008,10 @@
       "height": 2818,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8686,10 +9040,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8718,10 +9072,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8750,10 +9104,10 @@
       "height": 3232,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8782,10 +9136,10 @@
       "height": 609,
       "tags": [],
       "popularity": {
-        "score": 29.4,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 18
+        "globalusage": 17
       },
       "meta": {},
       "extras": {
@@ -8810,10 +9164,10 @@
       "height": 2773,
       "tags": [],
       "popularity": {
-        "score": 29.4,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 18
+        "globalusage": 17
       },
       "meta": {},
       "extras": {
@@ -8838,10 +9192,10 @@
       "height": 4637,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -8870,10 +9224,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8902,10 +9256,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -8934,10 +9288,10 @@
       "height": 2060,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Finnish National Gallery"
@@ -8968,10 +9322,10 @@
       "height": 1649,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -8996,10 +9350,10 @@
       "height": 5338,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {},
       "extras": {
@@ -9028,10 +9382,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9060,10 +9414,10 @@
       "height": 3107,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9092,10 +9446,10 @@
       "height": 1326,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {},
       "extras": {
@@ -9124,10 +9478,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -9156,10 +9510,10 @@
       "height": 3138,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9188,10 +9542,10 @@
       "height": 516,
       "tags": [],
       "popularity": {
-        "score": 36.4,
+        "score": 35.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 18
+        "globalusage": 17
       },
       "meta": {},
       "extras": {
@@ -9216,10 +9570,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9248,10 +9602,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9280,10 +9634,10 @@
       "height": 3533,
       "tags": [],
       "popularity": {
-        "score": 27.7,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -9315,10 +9669,10 @@
       "height": 5163,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9347,10 +9701,10 @@
       "height": 525,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -9378,10 +9732,10 @@
       "height": 2500,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -9410,10 +9764,10 @@
       "height": 263,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -9438,10 +9792,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -9466,10 +9820,10 @@
       "height": 1208,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {
         "Series": "mora"
@@ -9496,10 +9850,10 @@
       "height": 3784,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Saint Louis Art Museum"
@@ -9530,10 +9884,10 @@
       "height": 725,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {},
       "extras": {
@@ -9558,10 +9912,10 @@
       "height": 4172,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -9590,10 +9944,10 @@
       "height": 1616,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -9618,10 +9972,10 @@
       "height": 581,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -9646,10 +10000,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9674,10 +10028,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Prince Eugens Waldemarsudde"
@@ -9704,10 +10058,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9732,10 +10086,10 @@
       "height": 1200,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {
         "Collection": "Nationalmuseum"
@@ -9767,10 +10121,10 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 27.1,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 14
+        "globalusage": 13
       },
       "meta": {},
       "extras": {
@@ -9799,10 +10153,10 @@
       "height": 3026,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 13.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 3
       },
       "meta": {
         "Collection": "Zorn Collections",
@@ -9830,10 +10184,10 @@
       "height": 2815,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -9862,10 +10216,10 @@
       "height": 2358,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9894,10 +10248,10 @@
       "height": 1351,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -9917,34 +10271,6 @@
       }
     },
     {
-      "id": "wd-Q125547479",
-      "title": "Spetssöm",
-      "year": null,
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Anders_Zorn_-_Spetss%C3%B6m.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Anders_Zorn_-_Spetss%C3%B6m.jpg",
-      "width": 928,
-      "height": 800,
-      "tags": [],
-      "popularity": {
-        "score": 13.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 3
-      },
-      "meta": {},
-      "extras": {
-        "qid": "Q125547479",
-        "source": "wikidata",
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://en.wahooart.com/A55A04/w.nsf/OPRA/BRUE-8BWMX4\">http://en.wahooart.com/A55A04/w.nsf/OPRA/BRUE-8BWMX4</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Zorn\" class=\"extiw\" title=\"w:en:Anders Zorn\"><span title=\"Swedish painter and engraver (1860-1920)\">Anders Zorn</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "wd-Q18601366",
       "title": "Study of a Nude",
       "year": null,
@@ -9954,10 +10280,10 @@
       "height": 2776,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -9990,10 +10316,10 @@
       "height": 1484,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {
         "Collection": "Zorn Collections"
@@ -10020,10 +10346,10 @@
       "height": 2198,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -10052,10 +10378,10 @@
       "height": 1330,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -10073,7 +10399,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T13:26:48.610Z",
+    "generated": "2026-12-02T01:18:37.992Z",
     "artist": {
       "qid": "Q206820",
       "name": "Anders Zorn",
@@ -10084,6 +10410,6 @@
       "label": "paintings",
       "manifestKey": "paintings"
     },
-    "count": 312
+    "count": 322
   }
 }

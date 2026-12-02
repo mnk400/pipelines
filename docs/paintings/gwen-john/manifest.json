@@ -12,8 +12,8 @@
       "height": 1724,
       "tags": [],
       "popularity": {
-        "score": 237.4,
-        "pageviews_365d": 1432,
+        "score": 238.5,
+        "pageviews_365d": 1496,
         "sitelinks": 2,
         "globalusage": 87
       },
@@ -46,10 +46,10 @@
       "height": 1693,
       "tags": [],
       "popularity": {
-        "score": 44.1,
+        "score": 44.2,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 81
+        "globalusage": 82
       },
       "meta": {
         "Collection": "National Portrait Gallery"
@@ -115,10 +115,10 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 27.1,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 14
+        "globalusage": 13
       },
       "meta": {
         "Collection": "Museum of Modern Art",
@@ -146,8 +146,8 @@
       "height": 5238,
       "tags": [],
       "popularity": {
-        "score": 249.2,
-        "pageviews_365d": 2548,
+        "score": 249.5,
+        "pageviews_365d": 2581,
         "sitelinks": 6,
         "globalusage": 28
       },
@@ -182,10 +182,10 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Museum of Modern Art",
@@ -902,10 +902,10 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 9
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Museum of Modern Art",
@@ -933,8 +933,8 @@
       "height": 2321,
       "tags": [],
       "popularity": {
-        "score": 249.8,
-        "pageviews_365d": 2600,
+        "score": 249.6,
+        "pageviews_365d": 2580,
         "sitelinks": 2,
         "globalusage": 67
       },
@@ -2347,6 +2347,35 @@
       }
     },
     {
+      "id": "commons-gwen-john-young-woman-in-a-red-shawl",
+      "title": "Young Woman in a Red Shawl",
+      "year": null,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Gwen_John_Young_Woman_in_a_Red_Shawl.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Gwen_John_Young_Woman_in_a_Red_Shawl.jpg",
+      "width": 431,
+      "height": 544,
+      "tags": [],
+      "popularity": {
+        "score": 19.5,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 6
+      },
+      "meta": {
+        "Series": "portrait"
+      },
+      "extras": {
+        "source": "commons-category",
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<p>Gwen John (1876–1939)  \"Young Woman in a Red Shawl\" 1917–1923\n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"https://artuk.org/discover/stories/quiet-intensity-the-life-and-art-of-gwen-john\">https://artuk.org/discover/stories/quiet-intensity-the-life-and-art-of-gwen-john</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Gwen_John\" class=\"extiw\" title=\"w:en:Gwen John\"><span title=\"Welsh painter (1876-1939)\">Gwen John</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q23699101",
       "title": "Young Woman in Mulberry Dress",
       "year": null,
@@ -2384,7 +2413,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T12:09:54.829Z",
+    "generated": "2026-12-02T00:32:29.650Z",
     "artist": {
       "qid": "Q274339",
       "name": "Gwen John",
@@ -2395,6 +2424,6 @@
       "label": "paintings",
       "manifestKey": "paintings"
     },
-    "count": 72
+    "count": 73
   }
 }

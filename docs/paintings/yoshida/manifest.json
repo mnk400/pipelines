@@ -106,6 +106,33 @@
       }
     },
     {
+      "id": "commons-high-gate-in-ajmer-a-woodblock-print-by-hiroshi-yoshida-1931",
+      "title": "\"High Gate in Ajmer,\" a woodblock print by Hiroshi Yoshida, 1931",
+      "year": null,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%22High_Gate_in_Ajmer%2C%22_a_woodblock_print_by_Hiroshi_Yoshida%2C_1931.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%22High_Gate_in_Ajmer%2C%22_a_woodblock_print_by_Hiroshi_Yoshida%2C_1931.jpg",
+      "width": 418,
+      "height": 625,
+      "tags": [],
+      "popularity": {
+        "score": 0,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 0
+      },
+      "meta": {},
+      "extras": {
+        "source": "commons-category",
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://franpritchett.com/00routesdata/1100_1199/muinuddin/muingate/muingate.html\">https://franpritchett.com/00routesdata/1100_1199/muinuddin/muingate/muingate.html</a>",
+          "artist": "Hiroshi Yoshida"
+        }
+      }
+    },
+    {
       "id": "commons-a-gate-to-the-stupa-of-sanchi-from-the-series-india-and-southeast-asia-hiroshi-yoshida",
       "title": "A Gate to the Stupa of Sanchi",
       "year": null,
@@ -583,33 +610,6 @@
       }
     },
     {
-      "id": "commons-hiroshi-landschaft",
-      "title": "Hiroshi Landschaft",
-      "year": null,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hiroshi_Landschaft.jpg/960px-Hiroshi_Landschaft.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hiroshi_Landschaft.jpg",
-      "width": 1780,
-      "height": 2480,
-      "tags": [],
-      "popularity": {
-        "score": 13.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 3
-      },
-      "meta": {},
-      "extras": {
-        "source": "commons-category",
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "Catalogue",
-          "artist": "Yoshida Hiroshi"
-        }
-      }
-    },
-    {
       "id": "commons-hodakayama-from-the-series-twelve-scenes-in-the-japan-alps-hiroshi-yoshida",
       "title": "Hodakayama",
       "year": null,
@@ -747,35 +747,6 @@
           "usage_terms": "Public domain",
           "credit": "Honolulu Museum of Art",
           "artist": "Yoshida Hiroshi"
-        }
-      }
-    },
-    {
-      "id": "commons-hiroshi-yoshida-memories-of-japan-99-3-detroit-institute-of-arts",
-      "title": "Memories of Japan - 99.3 - Detroit Institute of Arts",
-      "year": null,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hiroshi_Yoshida_-_Memories_of_Japan_-_99.3_-_Detroit_Institute_of_Arts.jpg/960px-Hiroshi_Yoshida_-_Memories_of_Japan_-_99.3_-_Detroit_Institute_of_Arts.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hiroshi_Yoshida_-_Memories_of_Japan_-_99.3_-_Detroit_Institute_of_Arts.jpg",
-      "width": 2000,
-      "height": 1539,
-      "tags": [],
-      "popularity": {
-        "score": 13.9,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 3
-      },
-      "meta": {
-        "Series": "japan"
-      },
-      "extras": {
-        "source": "commons-category",
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.dia.org/art/collection/object/memories-japan-65740\">https://www.dia.org/art/collection/object/memories-japan-65740</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Hiroshi_Yoshida\" class=\"extiw\" title=\"w:en:Hiroshi Yoshida\"><span title=\"Japanese artist (1876-1950)\">Hiroshi Yoshida</span></a></bdi>"
         }
       }
     },
@@ -1922,7 +1893,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T13:24:07.125Z",
+    "generated": "2026-12-02T01:15:41.516Z",
     "artist": {
       "qid": "Q2916723",
       "name": "Hiroshi Yoshida",
@@ -1933,6 +1904,6 @@
       "label": "prints",
       "manifestKey": "paintings"
     },
-    "count": 69
+    "count": 68
   }
 }

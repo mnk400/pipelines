@@ -381,8 +381,8 @@
       "height": 4567,
       "tags": [],
       "popularity": {
-        "score": 202,
-        "pageviews_365d": 904,
+        "score": 203.3,
+        "pageviews_365d": 955,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -1116,8 +1116,8 @@
       "height": 7116,
       "tags": [],
       "popularity": {
-        "score": 269.3,
-        "pageviews_365d": 5313,
+        "score": 270.1,
+        "pageviews_365d": 5504,
         "sitelinks": 7,
         "globalusage": 29
       },
@@ -1398,8 +1398,8 @@
       "height": 903,
       "tags": [],
       "popularity": {
-        "score": 262.3,
-        "pageviews_365d": 5147,
+        "score": 262.5,
+        "pageviews_365d": 5172,
         "sitelinks": 4,
         "globalusage": 25
       },
@@ -1537,8 +1537,8 @@
       "height": 720,
       "tags": [],
       "popularity": {
-        "score": 284.1,
-        "pageviews_365d": 8832,
+        "score": 286,
+        "pageviews_365d": 9550,
         "sitelinks": 7,
         "globalusage": 36
       },
@@ -1572,8 +1572,8 @@
       "height": 3266,
       "tags": [],
       "popularity": {
-        "score": 219.4,
-        "pageviews_365d": 2036,
+        "score": 218,
+        "pageviews_365d": 1924,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -1707,8 +1707,8 @@
       "height": 4887,
       "tags": [],
       "popularity": {
-        "score": 205.7,
-        "pageviews_365d": 1175,
+        "score": 205.4,
+        "pageviews_365d": 1162,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -1812,8 +1812,8 @@
       "height": 2000,
       "tags": [],
       "popularity": {
-        "score": 189.9,
-        "pageviews_365d": 485,
+        "score": 191,
+        "pageviews_365d": 507,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -2163,8 +2163,8 @@
       "height": 2955,
       "tags": [],
       "popularity": {
-        "score": 280.7,
-        "pageviews_365d": 9368,
+        "score": 281.1,
+        "pageviews_365d": 9496,
         "sitelinks": 2,
         "globalusage": 60
       },
@@ -2579,8 +2579,8 @@
       "height": 3319,
       "tags": [],
       "popularity": {
-        "score": 201,
-        "pageviews_365d": 899,
+        "score": 204.2,
+        "pageviews_365d": 1024,
         "sitelinks": 1,
         "globalusage": 10
       },
@@ -2821,8 +2821,8 @@
       "height": 3225,
       "tags": [],
       "popularity": {
-        "score": 208.4,
-        "pageviews_365d": 1545,
+        "score": 209.2,
+        "pageviews_365d": 1591,
         "sitelinks": 1,
         "globalusage": 5
       },
@@ -3329,8 +3329,8 @@
       "height": 3200,
       "tags": [],
       "popularity": {
-        "score": 233.6,
-        "pageviews_365d": 2858,
+        "score": 233,
+        "pageviews_365d": 2785,
         "sitelinks": 3,
         "globalusage": 7
       },
@@ -3602,8 +3602,8 @@
       "height": 3168,
       "tags": [],
       "popularity": {
-        "score": 197.2,
-        "pageviews_365d": 684,
+        "score": 201.6,
+        "pageviews_365d": 815,
         "sitelinks": 1,
         "globalusage": 14
       },
@@ -3930,7 +3930,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T12:13:07.729Z",
+    "generated": "2026-12-02T00:34:02.601Z",
     "artist": {
       "qid": "Q380706",
       "name": "Vilhelm Hammershøi",

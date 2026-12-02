@@ -77,8 +77,8 @@
       "height": 2400,
       "tags": [],
       "popularity": {
-        "score": 213.5,
-        "pageviews_365d": 1086,
+        "score": 213.9,
+        "pageviews_365d": 1106,
         "sitelinks": 2,
         "globalusage": 15
       },
@@ -409,8 +409,8 @@
       "height": 2110,
       "tags": [],
       "popularity": {
-        "score": 231.6,
-        "pageviews_365d": 2821,
+        "score": 231.2,
+        "pageviews_365d": 2776,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -898,10 +898,10 @@
       "height": 5429,
       "tags": [],
       "popularity": {
-        "score": 37.8,
+        "score": 36.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 21
+        "globalusage": 19
       },
       "meta": {
         "Collection": "Museum of Fine Arts, Houston"
@@ -1806,8 +1806,8 @@
       "height": 840,
       "tags": [],
       "popularity": {
-        "score": 227.1,
-        "pageviews_365d": 2473,
+        "score": 227.5,
+        "pageviews_365d": 2506,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -2103,8 +2103,8 @@
       "height": 2696,
       "tags": [],
       "popularity": {
-        "score": 221,
-        "pageviews_365d": 1932,
+        "score": 221.5,
+        "pageviews_365d": 1978,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -2445,10 +2445,10 @@
       "height": 843,
       "tags": [],
       "popularity": {
-        "score": 45,
+        "score": 44.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 89
+        "globalusage": 88
       },
       "meta": {},
       "extras": {
@@ -2682,7 +2682,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T12:48:58.156Z",
+    "generated": "2026-12-02T00:57:56.384Z",
     "artist": {
       "qid": "Q560787",
       "name": "Frederic Remington",

@@ -12,10 +12,10 @@
       "height": 1500,
       "tags": [],
       "popularity": {
-        "score": 330.8,
-        "pageviews_365d": 32082,
+        "score": 331.1,
+        "pageviews_365d": 32307,
         "sitelinks": 16,
-        "globalusage": 73
+        "globalusage": 74
       },
       "meta": {
         "Collection": "National Museum of Western Art",
@@ -47,10 +47,10 @@
       "height": 4278,
       "tags": [],
       "popularity": {
-        "score": 357.3,
-        "pageviews_365d": 90216,
+        "score": 358,
+        "pageviews_365d": 91429,
         "sitelinks": 24,
-        "globalusage": 53
+        "globalusage": 55
       },
       "meta": {
         "Collection": "Staatliche Kunstsammlungen Dresden"
@@ -81,10 +81,10 @@
       "height": 3759,
       "tags": [],
       "popularity": {
-        "score": 340.8,
-        "pageviews_365d": 32681,
+        "score": 341.3,
+        "pageviews_365d": 33439,
         "sitelinks": 21,
-        "globalusage": 148
+        "globalusage": 147
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art",
@@ -116,10 +116,10 @@
       "height": 5213,
       "tags": [],
       "popularity": {
-        "score": 349,
-        "pageviews_365d": 52952,
+        "score": 349.9,
+        "pageviews_365d": 54746,
         "sitelinks": 24,
-        "globalusage": 88
+        "globalusage": 89
       },
       "meta": {
         "Collection": "The Frick Collection",
@@ -151,10 +151,10 @@
       "height": 4954,
       "tags": [],
       "popularity": {
-        "score": 365.8,
-        "pageviews_365d": 96743,
+        "score": 367,
+        "pageviews_365d": 100946,
         "sitelinks": 31,
-        "globalusage": 82
+        "globalusage": 83
       },
       "meta": {
         "Collection": "Rijksmuseum",
@@ -177,41 +177,6 @@
       }
     },
     {
-      "id": "wd-Q1169874",
-      "title": "The Girl with the Wine Glass",
-      "year": "1659",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jan_Vermeer_van_Delft_006.jpg/960px-Jan_Vermeer_van_Delft_006.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jan_Vermeer_van_Delft_006.jpg",
-      "width": 1000,
-      "height": 1137,
-      "tags": [],
-      "popularity": {
-        "score": 344.4,
-        "pageviews_365d": 38278,
-        "sitelinks": 22,
-        "globalusage": 137
-      },
-      "meta": {
-        "Collection": "Herzog Anton Ulrich Museum",
-        "Series": "interior"
-      },
-      "extras": {
-        "qid": "Q1169874",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 78,
-          "width_cm": 67.5
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<cite class=\"book\" style=\"font-style:normal\">The Yorck Project (2002)      <i> 10.000 Meisterwerke der Malerei</i> (DVD-ROM), distributed by <a href=\"//commons.wikimedia.org/wiki/Commons:10,000_paintings_from_Directmedia\" title=\"Commons:10,000 paintings from Directmedia\">DIRECTMEDIA</a> Publishing GmbH.  <small><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/ISBN\" class=\"extiw\" title=\"en:ISBN\"><span lang=\"en\" dir=\"ltr\">ISBN</span></a></span>:  <a href=\"//commons.wikimedia.org/wiki/Special:BookSources/3936122202\" title=\"Special:BookSources/3936122202\">3936122202</a>. </small></cite>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">Johannes Vermeer</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "wd-Q1219698",
       "title": "Girl Interrupted at her Music",
       "year": "1660",
@@ -221,8 +186,8 @@
       "height": 2850,
       "tags": [],
       "popularity": {
-        "score": 339.9,
-        "pageviews_365d": 39174,
+        "score": 340.2,
+        "pageviews_365d": 39641,
         "sitelinks": 17,
         "globalusage": 105
       },
@@ -256,10 +221,10 @@
       "height": 4485,
       "tags": [],
       "popularity": {
-        "score": 422.2,
-        "pageviews_365d": 479611,
+        "score": 422.8,
+        "pageviews_365d": 491656,
         "sitelinks": 44,
-        "globalusage": 300
+        "globalusage": 301
       },
       "meta": {
         "Collection": "Rijksmuseum"
@@ -290,10 +255,10 @@
       "height": 3722,
       "tags": [],
       "popularity": {
-        "score": 348.9,
-        "pageviews_365d": 43993,
+        "score": 349.2,
+        "pageviews_365d": 44641,
         "sitelinks": 23,
-        "globalusage": 145
+        "globalusage": 144
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art",
@@ -325,8 +290,8 @@
       "height": 5014,
       "tags": [],
       "popularity": {
-        "score": 353.7,
-        "pageviews_365d": 51392,
+        "score": 354.2,
+        "pageviews_365d": 52256,
         "sitelinks": 25,
         "globalusage": 147
       },
@@ -360,8 +325,8 @@
       "height": 6723,
       "tags": [],
       "popularity": {
-        "score": 325.2,
-        "pageviews_365d": 20963,
+        "score": 326.1,
+        "pageviews_365d": 21687,
         "sitelinks": 16,
         "globalusage": 122
       },
@@ -395,8 +360,8 @@
       "height": 2400,
       "tags": [],
       "popularity": {
-        "score": 373.7,
-        "pageviews_365d": 147045,
+        "score": 373.6,
+        "pageviews_365d": 146252,
         "sitelinks": 25,
         "globalusage": 78
       },
@@ -430,10 +395,10 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 376.6,
-        "pageviews_365d": 93096,
+        "score": 377.7,
+        "pageviews_365d": 96889,
         "sitelinks": 33,
-        "globalusage": 252
+        "globalusage": 253
       },
       "meta": {
         "Collection": "Department of Paintings of the Louvre"
@@ -464,10 +429,10 @@
       "height": 5341,
       "tags": [],
       "popularity": {
-        "score": 361.7,
-        "pageviews_365d": 67191,
+        "score": 362,
+        "pageviews_365d": 68426,
         "sitelinks": 25,
-        "globalusage": 167
+        "globalusage": 165
       },
       "meta": {
         "Collection": "Rijksmuseum",
@@ -490,6 +455,42 @@
       }
     },
     {
+      "id": "wd-Q914984",
+      "title": "A Lady Writing a Letter",
+      "year": "1665",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Lady_Writing_by_Johannes_Vermeer%2C_1665-6.png/960px-A_Lady_Writing_by_Johannes_Vermeer%2C_1665-6.png",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_Lady_Writing_by_Johannes_Vermeer%2C_1665-6.png",
+      "width": 2469,
+      "height": 2789,
+      "tags": [],
+      "popularity": {
+        "score": 325.5,
+        "pageviews_365d": 29153,
+        "sitelinks": 15,
+        "globalusage": 58
+      },
+      "meta": {
+        "Collection": "Q214867",
+        "Series": "interior"
+      },
+      "extras": {
+        "qid": "Q914984",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 45,
+          "width_cm": 40
+        },
+        "iiif": "https://www.nga.gov/api/v1/iiif/presentation/manifest.json?cultObj:id=46437",
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "The National Gallery of Art",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">Johannes Vermeer</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q185372",
       "title": "Girl with a Pearl Earring",
       "year": "1665",
@@ -499,10 +500,10 @@
       "height": 14550,
       "tags": [],
       "popularity": {
-        "score": 475.4,
-        "pageviews_365d": 2405700,
+        "score": 475.3,
+        "pageviews_365d": 2386219,
         "sitelinks": 72,
-        "globalusage": 677
+        "globalusage": 679
       },
       "meta": {
         "Collection": "Mauritshuis",
@@ -526,7 +527,7 @@
     },
     {
       "id": "wd-Q958088",
-      "title": "Portrait of a Young Woman",
+      "title": "Study of a Young Woman",
       "year": "1665",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Vermeer-Portrait_of_a_Young_Woman.jpg/960px-Vermeer-Portrait_of_a_Young_Woman.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Vermeer-Portrait_of_a_Young_Woman.jpg",
@@ -535,9 +536,9 @@
       "tags": [],
       "popularity": {
         "score": 349.1,
-        "pageviews_365d": 46934,
+        "pageviews_365d": 47189,
         "sitelinks": 18,
-        "globalusage": 159
+        "globalusage": 156
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art",
@@ -569,10 +570,10 @@
       "height": 8143,
       "tags": [],
       "popularity": {
-        "score": 355,
-        "pageviews_365d": 66553,
+        "score": 355.8,
+        "pageviews_365d": 68340,
         "sitelinks": 27,
-        "globalusage": 81
+        "globalusage": 82
       },
       "meta": {
         "Collection": "Q214867",
@@ -605,10 +606,10 @@
       "height": 3260,
       "tags": [],
       "popularity": {
-        "score": 329.9,
-        "pageviews_365d": 24541,
+        "score": 330.5,
+        "pageviews_365d": 25223,
         "sitelinks": 17,
-        "globalusage": 124
+        "globalusage": 123
       },
       "meta": {
         "Collection": "The Frick Collection",
@@ -640,8 +641,8 @@
       "height": 18526,
       "tags": [],
       "popularity": {
-        "score": 344.5,
-        "pageviews_365d": 74773,
+        "score": 345,
+        "pageviews_365d": 76243,
         "sitelinks": 25,
         "globalusage": 22
       },
@@ -674,10 +675,10 @@
       "height": 4638,
       "tags": [],
       "popularity": {
-        "score": 328.6,
-        "pageviews_365d": 41321,
-        "sitelinks": 19,
-        "globalusage": 26
+        "score": 330,
+        "pageviews_365d": 42231,
+        "sitelinks": 20,
+        "globalusage": 27
       },
       "meta": {
         "Collection": "Rijksmuseum",
@@ -709,10 +710,10 @@
       "height": 4096,
       "tags": [],
       "popularity": {
-        "score": 340.6,
-        "pageviews_365d": 40938,
+        "score": 341,
+        "pageviews_365d": 41429,
         "sitelinks": 19,
-        "globalusage": 90
+        "globalusage": 91
       },
       "meta": {
         "Collection": "Q214867",
@@ -745,10 +746,10 @@
       "height": 1830,
       "tags": [],
       "popularity": {
-        "score": 359.2,
-        "pageviews_365d": 90880,
+        "score": 359.4,
+        "pageviews_365d": 91177,
         "sitelinks": 24,
-        "globalusage": 63
+        "globalusage": 64
       },
       "meta": {
         "Collection": "Department of Paintings of the Louvre"
@@ -779,10 +780,10 @@
       "height": 3788,
       "tags": [],
       "popularity": {
-        "score": 315.3,
-        "pageviews_365d": 29138,
+        "score": 316.7,
+        "pageviews_365d": 30086,
         "sitelinks": 18,
-        "globalusage": 17
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Leiden Collection",
@@ -814,10 +815,10 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 330.2,
-        "pageviews_365d": 36558,
-        "sitelinks": 19,
-        "globalusage": 42
+        "score": 331.7,
+        "pageviews_365d": 37362,
+        "sitelinks": 20,
+        "globalusage": 44
       },
       "meta": {
         "Collection": "National Gallery of Ireland",
@@ -849,10 +850,10 @@
       "height": 4226,
       "tags": [],
       "popularity": {
-        "score": 340.3,
-        "pageviews_365d": 30349,
-        "sitelinks": 15,
-        "globalusage": 233
+        "score": 341.9,
+        "pageviews_365d": 31571,
+        "sitelinks": 16,
+        "globalusage": 234
       },
       "meta": {
         "Collection": "Kenwood House",
@@ -875,42 +876,6 @@
       }
     },
     {
-      "id": "wd-Q914984",
-      "title": "A Lady Writing a Letter",
-      "year": null,
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Lady_Writing_by_Johannes_Vermeer%2C_1665-6.png/960px-A_Lady_Writing_by_Johannes_Vermeer%2C_1665-6.png",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_Lady_Writing_by_Johannes_Vermeer%2C_1665-6.png",
-      "width": 2469,
-      "height": 2789,
-      "tags": [],
-      "popularity": {
-        "score": 324.8,
-        "pageviews_365d": 28373,
-        "sitelinks": 15,
-        "globalusage": 58
-      },
-      "meta": {
-        "Collection": "Q214867",
-        "Series": "interior"
-      },
-      "extras": {
-        "qid": "Q914984",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 45,
-          "width_cm": 40
-        },
-        "iiif": "https://www.nga.gov/api/v1/iiif/presentation/manifest.json?cultObj:id=46437",
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "The National Gallery of Art",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">Johannes Vermeer</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "wd-Q2267440",
       "title": "A Young Woman seated at a Virginal",
       "year": null,
@@ -920,8 +885,8 @@
       "height": 11371,
       "tags": [],
       "popularity": {
-        "score": 317.4,
-        "pageviews_365d": 29784,
+        "score": 317.9,
+        "pageviews_365d": 30400,
         "sitelinks": 18,
         "globalusage": 20
       },
@@ -955,10 +920,10 @@
       "height": 11367,
       "tags": [],
       "popularity": {
-        "score": 314.3,
-        "pageviews_365d": 25707,
+        "score": 314.5,
+        "pageviews_365d": 26444,
         "sitelinks": 19,
-        "globalusage": 20
+        "globalusage": 19
       },
       "meta": {
         "Collection": "National Gallery",
@@ -991,7 +956,7 @@
       "tags": [],
       "popularity": {
         "score": 340.4,
-        "pageviews_365d": 44603,
+        "pageviews_365d": 44712,
         "sitelinks": 19,
         "globalusage": 71
       },
@@ -1025,8 +990,8 @@
       "height": 4001,
       "tags": [],
       "popularity": {
-        "score": 350.8,
-        "pageviews_365d": 44279,
+        "score": 351.3,
+        "pageviews_365d": 45046,
         "sitelinks": 23,
         "globalusage": 173
       },
@@ -1060,8 +1025,8 @@
       "height": 5571,
       "tags": [],
       "popularity": {
-        "score": 343.8,
-        "pageviews_365d": 48102,
+        "score": 344.3,
+        "pageviews_365d": 49037,
         "sitelinks": 19,
         "globalusage": 83
       },
@@ -1095,10 +1060,10 @@
       "height": 4263,
       "tags": [],
       "popularity": {
-        "score": 373.1,
-        "pageviews_365d": 121574,
+        "score": 373.5,
+        "pageviews_365d": 122647,
         "sitelinks": 27,
-        "globalusage": 110
+        "globalusage": 112
       },
       "meta": {
         "Collection": "Staatliche Kunstsammlungen Dresden",
@@ -1130,10 +1095,10 @@
       "height": 7377,
       "tags": [],
       "popularity": {
-        "score": 394.6,
-        "pageviews_365d": 166701,
+        "score": 395.2,
+        "pageviews_365d": 170193,
         "sitelinks": 33,
-        "globalusage": 356
+        "globalusage": 357
       },
       "meta": {
         "Collection": "Kunsthistorisches Museum"
@@ -1155,8 +1120,43 @@
       }
     },
     {
+      "id": "wd-Q1169874",
+      "title": "The Girl with the Wine Glass",
+      "year": null,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jan_Vermeer_van_Delft_006.jpg/960px-Jan_Vermeer_van_Delft_006.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jan_Vermeer_van_Delft_006.jpg",
+      "width": 1000,
+      "height": 1137,
+      "tags": [],
+      "popularity": {
+        "score": 344.9,
+        "pageviews_365d": 38915,
+        "sitelinks": 22,
+        "globalusage": 137
+      },
+      "meta": {
+        "Collection": "Herzog Anton Ulrich Museum",
+        "Series": "interior"
+      },
+      "extras": {
+        "qid": "Q1169874",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 78,
+          "width_cm": 67.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<cite class=\"book\" style=\"font-style:normal\">The Yorck Project (2002)      <i> 10.000 Meisterwerke der Malerei</i> (DVD-ROM), distributed by <a href=\"//commons.wikimedia.org/wiki/Commons:10,000_paintings_from_Directmedia\" title=\"Commons:10,000 paintings from Directmedia\">DIRECTMEDIA</a> Publishing GmbH.  <small><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/ISBN\" class=\"extiw\" title=\"en:ISBN\"><span lang=\"en\" dir=\"ltr\">ISBN</span></a></span>:  <a href=\"//commons.wikimedia.org/wiki/Special:BookSources/3936122202\" title=\"Special:BookSources/3936122202\">3936122202</a>. </small></cite>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johannes_Vermeer\" class=\"extiw\" title=\"w:en:Johannes Vermeer\"><span title=\"Dutch painter (1632–1675)\">Johannes Vermeer</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q782639",
-      "title": "The Wine Glass",
+      "title": "The Glass of Wine",
       "year": null,
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Jan_Vermeer_van_Delft_-_The_Glass_of_Wine_-_Google_Art_Project.jpg/960px-Jan_Vermeer_van_Delft_-_The_Glass_of_Wine_-_Google_Art_Project.jpg",
       "full": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Jan_Vermeer_van_Delft_-_The_Glass_of_Wine_-_Google_Art_Project.jpg",
@@ -1164,10 +1164,10 @@
       "height": 4604,
       "tags": [],
       "popularity": {
-        "score": 342,
-        "pageviews_365d": 43358,
+        "score": 342.6,
+        "pageviews_365d": 44198,
         "sitelinks": 20,
-        "globalusage": 86
+        "globalusage": 87
       },
       "meta": {
         "Collection": "Gemäldegalerie Berlin"
@@ -1198,8 +1198,8 @@
       "height": 5002,
       "tags": [],
       "popularity": {
-        "score": 376.1,
-        "pageviews_365d": 198403,
+        "score": 377.1,
+        "pageviews_365d": 206399,
         "sitelinks": 40,
         "globalusage": 29
       },
@@ -1233,10 +1233,10 @@
       "height": 5236,
       "tags": [],
       "popularity": {
-        "score": 348,
-        "pageviews_365d": 63930,
+        "score": 349.7,
+        "pageviews_365d": 67443,
         "sitelinks": 19,
-        "globalusage": 62
+        "globalusage": 64
       },
       "meta": {
         "Collection": "Gemäldegalerie Berlin",
@@ -1261,7 +1261,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T13:22:00.932Z",
+    "generated": "2026-12-02T01:13:45.754Z",
     "artist": {
       "qid": "Q41264",
       "name": "Johannes Vermeer",

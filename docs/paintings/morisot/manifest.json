@@ -305,7 +305,7 @@
       "tags": [],
       "popularity": {
         "score": 269.9,
-        "pageviews_365d": 9299,
+        "pageviews_365d": 9316,
         "sitelinks": 6,
         "globalusage": 8
       },
@@ -606,8 +606,8 @@
       "height": 5000,
       "tags": [],
       "popularity": {
-        "score": 318.7,
-        "pageviews_365d": 48722,
+        "score": 319,
+        "pageviews_365d": 49393,
         "sitelinks": 11,
         "globalusage": 10
       },
@@ -641,10 +641,10 @@
       "height": 3200,
       "tags": [],
       "popularity": {
-        "score": 232.9,
-        "pageviews_365d": 2649,
+        "score": 231.1,
+        "pageviews_365d": 2557,
         "sitelinks": 2,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {
         "Collection": "Artizon Museum",
@@ -943,8 +943,8 @@
       "height": 5287,
       "tags": [],
       "popularity": {
-        "score": 268.5,
-        "pageviews_365d": 6807,
+        "score": 269.3,
+        "pageviews_365d": 7011,
         "sitelinks": 7,
         "globalusage": 14
       },
@@ -1113,10 +1113,10 @@
       "height": 573,
       "tags": [],
       "popularity": {
-        "score": 223,
-        "pageviews_365d": 1472,
+        "score": 223.3,
+        "pageviews_365d": 1510,
         "sitelinks": 1,
-        "globalusage": 28
+        "globalusage": 27
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -1148,10 +1148,10 @@
       "height": 1864,
       "tags": [],
       "popularity": {
-        "score": 205.1,
-        "pageviews_365d": 938,
+        "score": 204.3,
+        "pageviews_365d": 1048,
         "sitelinks": 2,
-        "globalusage": 9
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Musée Marmottan Monet"
@@ -1210,16 +1210,16 @@
       "id": "wd-Q26164546",
       "title": "Eugène Manet on Isle of Wight",
       "year": "1875",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Berthe_Morisot_-_Eug%C3%A8ne_Manet_%C3%A0_l%27%C3%AEle_de_Wight.jpg/960px-Berthe_Morisot_-_Eug%C3%A8ne_Manet_%C3%A0_l%27%C3%AEle_de_Wight.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Berthe_Morisot_-_Eug%C3%A8ne_Manet_%C3%A0_l%27%C3%AEle_de_Wight.jpg",
-      "width": 2536,
-      "height": 2157,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Berthe_Morisot_-_Eug%C3%A8ne_Manet_on_the_Isle_of_Wight_%281875%2C_Mus%C3%A9e_Marmottan_Monet%2C_Paris%29.jpg/960px-Berthe_Morisot_-_Eug%C3%A8ne_Manet_on_the_Isle_of_Wight_%281875%2C_Mus%C3%A9e_Marmottan_Monet%2C_Paris%29.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Berthe_Morisot_-_Eug%C3%A8ne_Manet_on_the_Isle_of_Wight_%281875%2C_Mus%C3%A9e_Marmottan_Monet%2C_Paris%29.jpg",
+      "width": 4417,
+      "height": 3631,
       "tags": [],
       "popularity": {
-        "score": 287,
-        "pageviews_365d": 9222,
+        "score": 258.9,
+        "pageviews_365d": 9287,
         "sitelinks": 6,
-        "globalusage": 50
+        "globalusage": 2
       },
       "meta": {
         "Collection": "Musée Marmottan Monet"
@@ -1235,7 +1235,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<cite class=\"book\" style=\"font-style:normal\">The Yorck Project (2002)      <i> 10.000 Meisterwerke der Malerei</i> (DVD-ROM), distributed by <a href=\"//commons.wikimedia.org/wiki/Commons:10,000_paintings_from_Directmedia\" title=\"Commons:10,000 paintings from Directmedia\">DIRECTMEDIA</a> Publishing GmbH.  <small><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/ISBN\" class=\"extiw\" title=\"en:ISBN\"><span lang=\"en\" dir=\"ltr\">ISBN</span></a></span>:  <a href=\"//commons.wikimedia.org/wiki/Special:BookSources/3936122202\" title=\"Special:BookSources/3936122202\">3936122202</a>. </small></cite>",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://wahooart.com/en/art/berthe-morisot-eugene-manet-on-the-isle-of-wight-7YUECX-en/\">WahooArt</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berthe_Morisot\" class=\"extiw\" title=\"w:en:Berthe Morisot\"><span title=\"French painter (1841-1895)\">Berthe Morisot</span></a></bdi>"
         }
       }
@@ -1313,10 +1313,10 @@
       "height": 1758,
       "tags": [],
       "popularity": {
-        "score": 35.3,
+        "score": 35,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 33
+        "globalusage": 32
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -1382,8 +1382,8 @@
       "height": 2343,
       "tags": [],
       "popularity": {
-        "score": 178.3,
-        "pageviews_365d": 463,
+        "score": 183,
+        "pageviews_365d": 557,
         "sitelinks": 1,
         "globalusage": 5
       },
@@ -1578,8 +1578,8 @@
       "height": 2750,
       "tags": [],
       "popularity": {
-        "score": 295.1,
-        "pageviews_365d": 14375,
+        "score": 295.5,
+        "pageviews_365d": 14598,
         "sitelinks": 7,
         "globalusage": 32
       },
@@ -1612,8 +1612,8 @@
       "height": 1200,
       "tags": [],
       "popularity": {
-        "score": 201.5,
-        "pageviews_365d": 754,
+        "score": 202.2,
+        "pageviews_365d": 775,
         "sitelinks": 3,
         "globalusage": 8
       },
@@ -1715,10 +1715,10 @@
       "height": 850,
       "tags": [],
       "popularity": {
-        "score": 207.2,
-        "pageviews_365d": 1248,
+        "score": 205.6,
+        "pageviews_365d": 1228,
         "sitelinks": 1,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -1750,8 +1750,8 @@
       "height": 3000,
       "tags": [],
       "popularity": {
-        "score": 181.7,
-        "pageviews_365d": 450,
+        "score": 187.6,
+        "pageviews_365d": 571,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -1818,8 +1818,8 @@
       "height": 3748,
       "tags": [],
       "popularity": {
-        "score": 203.9,
-        "pageviews_365d": 1052,
+        "score": 203.1,
+        "pageviews_365d": 1019,
         "sitelinks": 1,
         "globalusage": 9
       },
@@ -1882,10 +1882,10 @@
       "height": 4226,
       "tags": [],
       "popularity": {
-        "score": 319.3,
-        "pageviews_365d": 23597,
-        "sitelinks": 10,
-        "globalusage": 77
+        "score": 320.5,
+        "pageviews_365d": 23771,
+        "sitelinks": 11,
+        "globalusage": 78
       },
       "meta": {
         "Collection": "National Gallery"
@@ -1946,10 +1946,10 @@
       "height": 5217,
       "tags": [],
       "popularity": {
-        "score": 251.1,
-        "pageviews_365d": 3886,
+        "score": 250.7,
+        "pageviews_365d": 3921,
         "sitelinks": 4,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -2039,10 +2039,10 @@
       "height": 12000,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 5
       },
       "meta": {
         "Collection": "Tel Aviv Museum of Art"
@@ -2137,8 +2137,8 @@
       "height": 8512,
       "tags": [],
       "popularity": {
-        "score": 195.7,
-        "pageviews_365d": 439,
+        "score": 199.2,
+        "pageviews_365d": 505,
         "sitelinks": 1,
         "globalusage": 38
       },
@@ -2201,10 +2201,10 @@
       "height": 2589,
       "tags": [],
       "popularity": {
-        "score": 207.1,
-        "pageviews_365d": 1016,
+        "score": 207.7,
+        "pageviews_365d": 1000,
         "sitelinks": 2,
-        "globalusage": 9
+        "globalusage": 10
       },
       "meta": {},
       "extras": {
@@ -2242,8 +2242,8 @@
       "height": 2593,
       "tags": [],
       "popularity": {
-        "score": 193.5,
-        "pageviews_365d": 319,
+        "score": 195.9,
+        "pageviews_365d": 352,
         "sitelinks": 2,
         "globalusage": 45
       },
@@ -2277,8 +2277,8 @@
       "height": 1190,
       "tags": [],
       "popularity": {
-        "score": 215.1,
-        "pageviews_365d": 1221,
+        "score": 217.8,
+        "pageviews_365d": 1361,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -2311,8 +2311,8 @@
       "height": 2073,
       "tags": [],
       "popularity": {
-        "score": 162.3,
-        "pageviews_365d": 194,
+        "score": 170,
+        "pageviews_365d": 265,
         "sitelinks": 2,
         "globalusage": 6
       },
@@ -2770,6 +2770,36 @@
       }
     },
     {
+      "id": "wd-Q78654710",
+      "title": "In the Garden at Maurecourt",
+      "year": "1884",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Morisot_-_in-the-garden-at-maurecourt.jpg/960px-Morisot_-_in-the-garden-at-maurecourt.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Morisot_-_in-the-garden-at-maurecourt.jpg",
+      "width": 1600,
+      "height": 1364,
+      "tags": [],
+      "popularity": {
+        "score": 13.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 3
+      },
+      "meta": {
+        "Collection": "Toledo Museum of Art"
+      },
+      "extras": {
+        "qid": "Q78654710",
+        "source": "wikidata",
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.wikiart.org/en/berthe-morisot\">https://www.wikiart.org/en/berthe-morisot</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berthe_Morisot\" class=\"extiw\" title=\"w:en:Berthe Morisot\"><span title=\"French painter (1841-1895)\">Berthe Morisot</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "wd-Q63928683",
       "title": "Le jardin à Bougival - Musée Marmottan-Monet",
       "year": "1884",
@@ -3006,8 +3036,8 @@
       "height": 1663,
       "tags": [],
       "popularity": {
-        "score": 155.4,
-        "pageviews_365d": 173,
+        "score": 158.3,
+        "pageviews_365d": 195,
         "sitelinks": 1,
         "globalusage": 6
       },
@@ -3069,10 +3099,10 @@
       "height": 1836,
       "tags": [],
       "popularity": {
-        "score": 214.4,
-        "pageviews_365d": 1239,
+        "score": 218.7,
+        "pageviews_365d": 1440,
         "sitelinks": 1,
-        "globalusage": 18
+        "globalusage": 19
       },
       "meta": {
         "Collection": "Musée Marmottan Monet"
@@ -3201,8 +3231,8 @@
       "height": 6258,
       "tags": [],
       "popularity": {
-        "score": 196.6,
-        "pageviews_365d": 553,
+        "score": 198.1,
+        "pageviews_365d": 586,
         "sitelinks": 2,
         "globalusage": 15
       },
@@ -3269,8 +3299,8 @@
       "height": 3276,
       "tags": [],
       "popularity": {
-        "score": 186.3,
-        "pageviews_365d": 425,
+        "score": 189.2,
+        "pageviews_365d": 477,
         "sitelinks": 2,
         "globalusage": 10
       },
@@ -3406,8 +3436,8 @@
       "height": 4000,
       "tags": [],
       "popularity": {
-        "score": 263.1,
-        "pageviews_365d": 4667,
+        "score": 264,
+        "pageviews_365d": 4839,
         "sitelinks": 4,
         "globalusage": 35
       },
@@ -3473,8 +3503,8 @@
       "height": 1361,
       "tags": [],
       "popularity": {
-        "score": 198.8,
-        "pageviews_365d": 796,
+        "score": 200.6,
+        "pageviews_365d": 855,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -3575,10 +3605,10 @@
       "height": 3456,
       "tags": [],
       "popularity": {
-        "score": 201.7,
-        "pageviews_365d": 787,
+        "score": 202,
+        "pageviews_365d": 828,
         "sitelinks": 2,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -3670,10 +3700,10 @@
       "height": 2716,
       "tags": [],
       "popularity": {
-        "score": 23,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 4
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -3835,8 +3865,8 @@
       "height": 1332,
       "tags": [],
       "popularity": {
-        "score": 234.6,
-        "pageviews_365d": 2594,
+        "score": 235.3,
+        "pageviews_365d": 2664,
         "sitelinks": 4,
         "globalusage": 8
       },
@@ -4165,8 +4195,8 @@
       "height": 837,
       "tags": [],
       "popularity": {
-        "score": 189.2,
-        "pageviews_365d": 542,
+        "score": 192.6,
+        "pageviews_365d": 621,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -4234,8 +4264,8 @@
       "height": 2768,
       "tags": [],
       "popularity": {
-        "score": 205.4,
-        "pageviews_365d": 1165,
+        "score": 208.9,
+        "pageviews_365d": 1338,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -4268,10 +4298,10 @@
       "height": 1309,
       "tags": [],
       "popularity": {
-        "score": 236.3,
-        "pageviews_365d": 2209,
+        "score": 236,
+        "pageviews_365d": 2227,
         "sitelinks": 3,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Thyssen-Bornemisza Museum"
@@ -4403,8 +4433,8 @@
       "height": 3200,
       "tags": [],
       "popularity": {
-        "score": 194.9,
-        "pageviews_365d": 763,
+        "score": 197.1,
+        "pageviews_365d": 836,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -4564,8 +4594,8 @@
       "height": 660,
       "tags": [],
       "popularity": {
-        "score": 221.8,
-        "pageviews_365d": 1084,
+        "score": 224.4,
+        "pageviews_365d": 1201,
         "sitelinks": 2,
         "globalusage": 36
       },
@@ -4633,8 +4663,8 @@
       "height": 3311,
       "tags": [],
       "popularity": {
-        "score": 188,
-        "pageviews_365d": 544,
+        "score": 190.7,
+        "pageviews_365d": 606,
         "sitelinks": 2,
         "globalusage": 6
       },
@@ -4653,6 +4683,40 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/jeune-fille-au-decollete-la-fleur-aux-cheveux#infos-principales\">http://parismuseescollections.paris.fr/fr/petit-palais/oeuvres/jeune-fille-au-decollete-la-fleur-aux-cheveux#infos-principales</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berthe_Morisot\" class=\"extiw\" title=\"w:en:Berthe Morisot\"><span title=\"French painter (1841-1895)\">Berthe Morisot</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q142248351",
+      "title": "Study of woods",
+      "year": "1893",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Morisot_-_%C3%89TUDE_DE_FOR%C3%8AT%2C_1893.jpg/960px-Morisot_-_%C3%89TUDE_DE_FOR%C3%8AT%2C_1893.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/5/53/Morisot_-_%C3%89TUDE_DE_FOR%C3%8AT%2C_1893.jpg",
+      "width": 1331,
+      "height": 2000,
+      "tags": [],
+      "popularity": {
+        "score": 11,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 2
+      },
+      "meta": {
+        "Collection": "Museo Soumaya"
+      },
+      "extras": {
+        "qid": "Q142248351",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 32.7,
+          "width_cm": 22.1
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/search-results.html?query=Berthe%20Morisot\">https://www.sothebys.com/en/search-results.html?query=Berthe%20Morisot</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berthe_Morisot\" class=\"extiw\" title=\"w:en:Berthe Morisot\"><span title=\"French painter (1841-1895)\">Berthe Morisot</span></a></bdi>"
         }
       }
@@ -4701,8 +4765,8 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 260.8,
-        "pageviews_365d": 4575,
+        "score": 261.8,
+        "pageviews_365d": 4752,
         "sitelinks": 5,
         "globalusage": 24
       },
@@ -4735,8 +4799,8 @@
       "height": 491,
       "tags": [],
       "popularity": {
-        "score": 192.3,
-        "pageviews_365d": 689,
+        "score": 193,
+        "pageviews_365d": 708,
         "sitelinks": 2,
         "globalusage": 5
       },
@@ -4775,20 +4839,54 @@
         "globalusage": 8
       },
       "meta": {
-        "Collection": "Mougins Museum of Classical Art"
+        "Collection": "The Philip and Janice Levin Foundation"
       },
       "extras": {
         "qid": "Q65966406",
         "source": "wikidata",
         "dimensions": {
           "height_cm": 64,
-          "width_cm": 77
+          "width_cm": 80
         },
         "license": {
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
           "credit": "Unknown source<span style=\"display: none;\">Unknown source</span>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berthe_Morisot\" class=\"extiw\" title=\"w:en:Berthe Morisot\"><span title=\"French painter (1841-1895)\">Berthe Morisot</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q142248334",
+      "title": "Bather in Shirt",
+      "year": "1894",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Morisot_-_BAIGNEUSE_EN_CHEMISE%2C_1894.jpg/960px-Morisot_-_BAIGNEUSE_EN_CHEMISE%2C_1894.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Morisot_-_BAIGNEUSE_EN_CHEMISE%2C_1894.jpg",
+      "width": 3249,
+      "height": 4000,
+      "tags": [],
+      "popularity": {
+        "score": 11,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 2
+      },
+      "meta": {
+        "Collection": "Museo Soumaya"
+      },
+      "extras": {
+        "qid": "Q142248334",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 65,
+          "width_cm": 54.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.sothebys.com/en/search-results.html?query=Berthe%20Morisot\">https://www.sothebys.com/en/search-results.html?query=Berthe%20Morisot</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Berthe_Morisot\" class=\"extiw\" title=\"w:en:Berthe Morisot\"><span title=\"French painter (1841-1895)\">Berthe Morisot</span></a></bdi>"
         }
       }
@@ -4833,10 +4931,10 @@
       "height": 524,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Musée d'Orsay",
@@ -4875,7 +4973,7 @@
         "globalusage": 6
       },
       "meta": {
-        "Collection": "Museum of Art and History Geneva"
+        "Collection": "Musée d’Art et d’Histoire Genève"
       },
       "extras": {
         "qid": "Q67799034",
@@ -4934,10 +5032,10 @@
       "height": 2301,
       "tags": [],
       "popularity": {
-        "score": 192.7,
-        "pageviews_365d": 587,
+        "score": 193.6,
+        "pageviews_365d": 626,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 12
       },
       "meta": {
         "Collection": "Musée d'Orsay",
@@ -4970,8 +5068,8 @@
       "height": 960,
       "tags": [],
       "popularity": {
-        "score": 197.9,
-        "pageviews_365d": 768,
+        "score": 199.1,
+        "pageviews_365d": 804,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -5004,10 +5102,10 @@
       "height": 650,
       "tags": [],
       "popularity": {
-        "score": 205.9,
-        "pageviews_365d": 1094,
+        "score": 205.8,
+        "pageviews_365d": 1131,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -5073,8 +5171,8 @@
       "height": 4001,
       "tags": [],
       "popularity": {
-        "score": 169,
-        "pageviews_365d": 259,
+        "score": 170.3,
+        "pageviews_365d": 273,
         "sitelinks": 1,
         "globalusage": 9
       },
@@ -5428,10 +5526,10 @@
       "height": 3106,
       "tags": [],
       "popularity": {
-        "score": 177.2,
-        "pageviews_365d": 291,
+        "score": 178.6,
+        "pageviews_365d": 315,
         "sitelinks": 1,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Nationalmuseum",
@@ -5556,8 +5654,8 @@
       "height": 3200,
       "tags": [],
       "popularity": {
-        "score": 188.3,
-        "pageviews_365d": 522,
+        "score": 191.7,
+        "pageviews_365d": 598,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -5721,7 +5819,7 @@
       "tags": [],
       "popularity": {
         "score": 287,
-        "pageviews_365d": 9067,
+        "pageviews_365d": 9072,
         "sitelinks": 6,
         "globalusage": 52
       },
@@ -5792,7 +5890,7 @@
       "tags": [],
       "popularity": {
         "score": 281.4,
-        "pageviews_365d": 14633,
+        "pageviews_365d": 14642,
         "sitelinks": 3,
         "globalusage": 15
       },
@@ -5888,7 +5986,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T12:36:15.264Z",
+    "generated": "2026-12-02T00:50:49.201Z",
     "artist": {
       "qid": "Q105320",
       "name": "Berthe Morisot",
@@ -5899,6 +5997,6 @@
       "label": "paintings",
       "manifestKey": "paintings"
     },
-    "count": 177
+    "count": 180
   }
 }

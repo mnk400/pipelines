@@ -48,8 +48,8 @@
       "height": 623,
       "tags": [],
       "popularity": {
-        "score": 272.8,
-        "pageviews_365d": 8874,
+        "score": 274,
+        "pageviews_365d": 9304,
         "sitelinks": 4,
         "globalusage": 18
       },
@@ -116,8 +116,8 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 219.7,
-        "pageviews_365d": 963,
+        "score": 220.7,
+        "pageviews_365d": 1006,
         "sitelinks": 3,
         "globalusage": 29
       },
@@ -403,8 +403,8 @@
       "height": 3264,
       "tags": [],
       "popularity": {
-        "score": 211.8,
-        "pageviews_365d": 1299,
+        "score": 212.6,
+        "pageviews_365d": 1342,
         "sitelinks": 1,
         "globalusage": 12
       },
@@ -425,40 +425,6 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"//www.google.com/culturalinstitute/asset-viewer/IAGkIdZveew5CQ\">IAGkIdZveew5CQ at Google Cultural Institute</a> maximum zoom level",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
-        }
-      }
-    },
-    {
-      "id": "wd-Q95730067",
-      "title": "Bazille, Frédéric - Self Portrait at Saint-Sauveur",
-      "year": "1864",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bazille%2C_Fr%C3%A9d%C3%A9ric_-_Self_Portrait_at_Saint-Sauveur.jpeg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bazille%2C_Fr%C3%A9d%C3%A9ric_-_Self_Portrait_at_Saint-Sauveur.jpeg",
-      "width": 395,
-      "height": 512,
-      "tags": [],
-      "popularity": {
-        "score": 24,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 10
-      },
-      "meta": {
-        "Collection": "Musée Fabre"
-      },
-      "extras": {
-        "qid": "Q95730067",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 40.5,
-          "width_cm": 31.5
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.paintingall.com/simple_view.php?cat=2236&amp;page=1\">PaintingAll</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -679,8 +645,8 @@
       "height": 1099,
       "tags": [],
       "popularity": {
-        "score": 242.1,
-        "pageviews_365d": 3189,
+        "score": 242.2,
+        "pageviews_365d": 3194,
         "sitelinks": 2,
         "globalusage": 18
       },
@@ -817,8 +783,8 @@
       "height": 946,
       "tags": [],
       "popularity": {
-        "score": 216.3,
-        "pageviews_365d": 1397,
+        "score": 216.7,
+        "pageviews_365d": 1416,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -839,6 +805,40 @@
           "url": "https://creativecommons.org/licenses/by-sa/4.0",
           "usage_terms": "Creative Commons Attribution-Share Alike 4.0",
           "credit": "<p>Kunsthalle Mannheim - KUMA (DEU) \n</p>\n<a rel=\"nofollow\" class=\"external free\" href=\"http://sammlung-online.kuma.art/node/2321\">http://sammlung-online.kuma.art/node/2321</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q95730067",
+      "title": "Portrait of Frédéric Bazille",
+      "year": "1864",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bazille%2C_Fr%C3%A9d%C3%A9ric_-_Self_Portrait_at_Saint-Sauveur.jpeg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bazille%2C_Fr%C3%A9d%C3%A9ric_-_Self_Portrait_at_Saint-Sauveur.jpeg",
+      "width": 395,
+      "height": 512,
+      "tags": [],
+      "popularity": {
+        "score": 24,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 10
+      },
+      "meta": {
+        "Collection": "Musée Fabre"
+      },
+      "extras": {
+        "qid": "Q95730067",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 40.5,
+          "width_cm": 31.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.paintingall.com/simple_view.php?cat=2236&amp;page=1\">PaintingAll</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -925,10 +925,10 @@
       "height": 926,
       "tags": [],
       "popularity": {
-        "score": 251.4,
-        "pageviews_365d": 3338,
+        "score": 251.7,
+        "pageviews_365d": 3344,
         "sitelinks": 2,
-        "globalusage": 42
+        "globalusage": 43
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -962,8 +962,8 @@
       "height": 1960,
       "tags": [],
       "popularity": {
-        "score": 238.3,
-        "pageviews_365d": 3216,
+        "score": 237.6,
+        "pageviews_365d": 3131,
         "sitelinks": 1,
         "globalusage": 18
       },
@@ -1094,8 +1094,8 @@
       "height": 4144,
       "tags": [],
       "popularity": {
-        "score": 218.7,
-        "pageviews_365d": 1980,
+        "score": 219.7,
+        "pageviews_365d": 2062,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -1240,8 +1240,8 @@
       "height": 3031,
       "tags": [],
       "popularity": {
-        "score": 217.8,
-        "pageviews_365d": 1099,
+        "score": 219,
+        "pageviews_365d": 1149,
         "sitelinks": 2,
         "globalusage": 23
       },
@@ -1337,37 +1337,37 @@
       }
     },
     {
-      "id": "w-57",
-      "title": "Pavé de Chailly in the Fontainebleau forest",
+      "id": "w-54",
+      "title": "Portrait of Victor Jacquemont Holding a Parasol",
       "year": "1865",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg/960px-Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg",
-      "width": 1600,
-      "height": 1184,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle.jpg",
+      "width": 725,
+      "height": 1200,
       "tags": [],
       "popularity": {
-        "score": 173.5,
-        "pageviews_365d": 251,
+        "score": 28.9,
+        "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 16
+        "globalusage": 8
       },
       "meta": {
-        "Collection": "Museum Ordrupgaard"
+        "Collection": "Kunsthaus Zürich"
       },
       "extras": {
-        "qid": "Q50434661",
-        "catalog_number": "57",
-        "wildenstein": "57",
+        "qid": "Q50807967",
+        "catalog_number": "54",
+        "wildenstein": "54",
         "source": "wikidata",
         "dimensions": {
-          "height_cm": 97,
-          "width_cm": 130.5
+          "height_cm": 99,
+          "width_cm": 61
         },
         "license": {
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://ordrupgaard.dk/portfolio_page/monet-fontainebleau/\">Ordrupgaard</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://www.wikiart.org/en/claude-monet/the-pave-de-chailly-in-the-fontainbleau-forest\">WikiArt</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://books.google.ru/books?hl=ru&amp;id=kLEpf5a49V0C&amp;dq=Bazille+%C3%A9t%C3%A9+enchant%C3%A9+monet&amp;q=Ordrupgaard#v=snippet&amp;q=Ordrupgaard&amp;f=false\">Impressionnisme</a>",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collection.kunsthaus.ch/en/collection/item/2816/\">Kunsthaus Zürich</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file-description\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -1382,8 +1382,8 @@
       "height": 4337,
       "tags": [],
       "popularity": {
-        "score": 242.6,
-        "pageviews_365d": 3030,
+        "score": 241.4,
+        "pageviews_365d": 2883,
         "sitelinks": 3,
         "globalusage": 16
       },
@@ -1404,6 +1404,42 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.wikiart.org/en/claude-monet\">https://www.wikiart.org/en/claude-monet</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "w-57",
+      "title": "The Pavé de Chailly in the Forest of Fontainebleau",
+      "year": "1865",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg/960px-Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Le_Pav%C3%A9_de_Chailly_in_the_Forest_of_Fontainebleau_%28Monet%29.jpg",
+      "width": 1600,
+      "height": 1184,
+      "tags": [],
+      "popularity": {
+        "score": 175.1,
+        "pageviews_365d": 262,
+        "sitelinks": 1,
+        "globalusage": 17
+      },
+      "meta": {
+        "Collection": "Museum Ordrupgaard"
+      },
+      "extras": {
+        "qid": "Q50434661",
+        "catalog_number": "57",
+        "wildenstein": "57",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 97,
+          "width_cm": 130.5
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://ordrupgaard.dk/portfolio_page/monet-fontainebleau/\">Ordrupgaard</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://www.wikiart.org/en/claude-monet/the-pave-de-chailly-in-the-fontainbleau-forest\">WikiArt</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://books.google.ru/books?hl=ru&amp;id=kLEpf5a49V0C&amp;dq=Bazille+%C3%A9t%C3%A9+enchant%C3%A9+monet&amp;q=Ordrupgaard#v=snippet&amp;q=Ordrupgaard&amp;f=false\">Impressionnisme</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -1454,8 +1490,8 @@
       "height": 5856,
       "tags": [],
       "popularity": {
-        "score": 339.7,
-        "pageviews_365d": 49677,
+        "score": 339.5,
+        "pageviews_365d": 49314,
         "sitelinks": 9,
         "globalusage": 102
       },
@@ -1490,10 +1526,10 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 25.6,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 12
+        "globalusage": 11
       },
       "meta": {
         "Collection": "National Museum of Art of Romania"
@@ -1630,8 +1666,8 @@
       "height": 7069,
       "tags": [],
       "popularity": {
-        "score": 248.9,
-        "pageviews_365d": 3852,
+        "score": 248.8,
+        "pageviews_365d": 3843,
         "sitelinks": 4,
         "globalusage": 13
       },
@@ -1652,42 +1688,6 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.newestmuseum.ru/data/authors/m/monet_claude/breakfast_on_the_grass.php?lang=en\">The Museum of Modern Western Art (NWM), GMNZI: 133</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
-        }
-      }
-    },
-    {
-      "id": "w-63",
-      "title": "Luncheon on the Grass",
-      "year": "1866",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Claude_Monet_-_Le_dejeurner_sur_l%27herbe_%28left_panel%29.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Claude_Monet_-_Le_dejeurner_sur_l%27herbe_%28left_panel%29.jpg",
-      "width": 538,
-      "height": 1020,
-      "tags": [],
-      "popularity": {
-        "score": 353.8,
-        "pageviews_365d": 104009,
-        "sitelinks": 18,
-        "globalusage": 34
-      },
-      "meta": {
-        "Collection": "Musée d'Orsay"
-      },
-      "extras": {
-        "qid": "Q1167912",
-        "catalog_number": "63",
-        "wildenstein": "63",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 460,
-          "width_cm": 600
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.musee-orsay.fr/\">http://www.musee-orsay.fr/</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -1776,10 +1776,10 @@
       "height": 2490,
       "tags": [],
       "popularity": {
-        "score": 354,
-        "pageviews_365d": 62437,
+        "score": 354.2,
+        "pageviews_365d": 62747,
         "sitelinks": 23,
-        "globalusage": 100
+        "globalusage": 101
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -1813,8 +1813,8 @@
       "height": 2410,
       "tags": [],
       "popularity": {
-        "score": 279.6,
-        "pageviews_365d": 8482,
+        "score": 279.7,
+        "pageviews_365d": 8513,
         "sitelinks": 9,
         "globalusage": 20
       },
@@ -1912,8 +1912,8 @@
       "height": 4453,
       "tags": [],
       "popularity": {
-        "score": 360.9,
-        "pageviews_365d": 66294,
+        "score": 360.8,
+        "pageviews_365d": 66018,
         "sitelinks": 25,
         "globalusage": 159
       },
@@ -1948,10 +1948,10 @@
       "height": 1773,
       "tags": [],
       "popularity": {
-        "score": 200.9,
-        "pageviews_365d": 1143,
+        "score": 202.1,
+        "pageviews_365d": 1129,
         "sitelinks": 1,
-        "globalusage": 5
+        "globalusage": 6
       },
       "meta": {
         "Collection": "Allen Memorial Art Museum"
@@ -2093,10 +2093,10 @@
       "height": 2790,
       "tags": [],
       "popularity": {
-        "score": 302.8,
-        "pageviews_365d": 11997,
+        "score": 303.7,
+        "pageviews_365d": 12520,
         "sitelinks": 15,
-        "globalusage": 55
+        "globalusage": 54
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -2203,10 +2203,10 @@
       "height": 2961,
       "tags": [],
       "popularity": {
-        "score": 226.5,
-        "pageviews_365d": 2151,
+        "score": 228.5,
+        "pageviews_365d": 2220,
         "sitelinks": 3,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Alte Nationalgalerie"
@@ -2275,8 +2275,8 @@
       "height": 5021,
       "tags": [],
       "popularity": {
-        "score": 300.1,
-        "pageviews_365d": 16884,
+        "score": 299.9,
+        "pageviews_365d": 16761,
         "sitelinks": 9,
         "globalusage": 28
       },
@@ -2343,8 +2343,8 @@
       "height": 2750,
       "tags": [],
       "popularity": {
-        "score": 227.9,
-        "pageviews_365d": 1445,
+        "score": 227.8,
+        "pageviews_365d": 1444,
         "sitelinks": 2,
         "globalusage": 32
       },
@@ -2415,10 +2415,10 @@
       "height": 2260,
       "tags": [],
       "popularity": {
-        "score": 343.6,
-        "pageviews_365d": 39218,
+        "score": 343.4,
+        "pageviews_365d": 38751,
         "sitelinks": 19,
-        "globalusage": 136
+        "globalusage": 137
       },
       "meta": {
         "Collection": "Hermitage Museum"
@@ -2624,8 +2624,8 @@
       "height": 1500,
       "tags": [],
       "popularity": {
-        "score": 277.2,
-        "pageviews_365d": 8259,
+        "score": 277.6,
+        "pageviews_365d": 8381,
         "sitelinks": 7,
         "globalusage": 21
       },
@@ -2658,8 +2658,8 @@
       "height": 2691,
       "tags": [],
       "popularity": {
-        "score": 244.4,
-        "pageviews_365d": 2595,
+        "score": 244.3,
+        "pageviews_365d": 2581,
         "sitelinks": 4,
         "globalusage": 23
       },
@@ -2731,8 +2731,8 @@
       "height": 2425,
       "tags": [],
       "popularity": {
-        "score": 283.9,
-        "pageviews_365d": 9568,
+        "score": 283.8,
+        "pageviews_365d": 9545,
         "sitelinks": 6,
         "globalusage": 33
       },
@@ -2907,10 +2907,10 @@
       "height": 2909,
       "tags": [],
       "popularity": {
-        "score": 366.7,
-        "pageviews_365d": 93387,
+        "score": 367.3,
+        "pageviews_365d": 95471,
         "sitelinks": 20,
-        "globalusage": 149
+        "globalusage": 151
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -3016,8 +3016,8 @@
       "height": 4226,
       "tags": [],
       "popularity": {
-        "score": 247.4,
-        "pageviews_365d": 3118,
+        "score": 245.7,
+        "pageviews_365d": 2918,
         "sitelinks": 2,
         "globalusage": 33
       },
@@ -3088,10 +3088,10 @@
       "height": 2752,
       "tags": [],
       "popularity": {
-        "score": 350.4,
-        "pageviews_365d": 60106,
+        "score": 350.7,
+        "pageviews_365d": 60951,
         "sitelinks": 16,
-        "globalusage": 109
+        "globalusage": 108
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art"
@@ -3259,10 +3259,10 @@
       "height": 4139,
       "tags": [],
       "popularity": {
-        "score": 30.4,
+        "score": 30,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 20
+        "globalusage": 19
       },
       "meta": {
         "Collection": "J. Paul Getty Museum"
@@ -3467,8 +3467,8 @@
       "height": 4533,
       "tags": [],
       "popularity": {
-        "score": 268.7,
-        "pageviews_365d": 5988,
+        "score": 269.6,
+        "pageviews_365d": 6218,
         "sitelinks": 7,
         "globalusage": 20
       },
@@ -3504,8 +3504,8 @@
       "height": 3586,
       "tags": [],
       "popularity": {
-        "score": 230.5,
-        "pageviews_365d": 1887,
+        "score": 229.8,
+        "pageviews_365d": 1836,
         "sitelinks": 1,
         "globalusage": 32
       },
@@ -3649,10 +3649,10 @@
       "height": 4937,
       "tags": [],
       "popularity": {
-        "score": 243.9,
-        "pageviews_365d": 4554,
+        "score": 245.4,
+        "pageviews_365d": 4575,
         "sitelinks": 3,
-        "globalusage": 6
+        "globalusage": 7
       },
       "meta": {
         "Collection": "National Gallery"
@@ -3861,8 +3861,8 @@
       "height": 299,
       "tags": [],
       "popularity": {
-        "score": 262.7,
-        "pageviews_365d": 6722,
+        "score": 262.2,
+        "pageviews_365d": 6602,
         "sitelinks": 2,
         "globalusage": 22
       },
@@ -3990,7 +3990,7 @@
       "tags": [],
       "popularity": {
         "score": 289,
-        "pageviews_365d": 8014,
+        "pageviews_365d": 8007,
         "sitelinks": 9,
         "globalusage": 61
       },
@@ -4025,10 +4025,10 @@
       "height": 2161,
       "tags": [],
       "popularity": {
-        "score": 27.1,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 14
+        "score": 168.3,
+        "pageviews_365d": 199,
+        "sitelinks": 1,
+        "globalusage": 17
       },
       "meta": {
         "Collection": "Q2148186"
@@ -4372,8 +4372,8 @@
       "height": 1929,
       "tags": [],
       "popularity": {
-        "score": 233.6,
-        "pageviews_365d": 2223,
+        "score": 233.9,
+        "pageviews_365d": 2251,
         "sitelinks": 2,
         "globalusage": 19
       },
@@ -4482,8 +4482,8 @@
       "height": 1217,
       "tags": [],
       "popularity": {
-        "score": 216.1,
-        "pageviews_365d": 1250,
+        "score": 216.3,
+        "pageviews_365d": 1258,
         "sitelinks": 1,
         "globalusage": 21
       },
@@ -4516,8 +4516,8 @@
       "height": 2156,
       "tags": [],
       "popularity": {
-        "score": 269.6,
-        "pageviews_365d": 6423,
+        "score": 269.7,
+        "pageviews_365d": 6466,
         "sitelinks": 6,
         "globalusage": 21
       },
@@ -4952,8 +4952,8 @@
       "height": 2195,
       "tags": [],
       "popularity": {
-        "score": 230.1,
-        "pageviews_365d": 1599,
+        "score": 230.2,
+        "pageviews_365d": 1607,
         "sitelinks": 3,
         "globalusage": 23
       },
@@ -4990,9 +4990,9 @@
       "tags": [],
       "popularity": {
         "score": 446.9,
-        "pageviews_365d": 817889,
+        "pageviews_365d": 813516,
         "sitelinks": 52,
-        "globalusage": 800
+        "globalusage": 806
       },
       "meta": {
         "Collection": "Musée Marmottan Monet"
@@ -5121,8 +5121,8 @@
       "height": 3953,
       "tags": [],
       "popularity": {
-        "score": 250.6,
-        "pageviews_365d": 3441,
+        "score": 251.5,
+        "pageviews_365d": 3566,
         "sitelinks": 4,
         "globalusage": 21
       },
@@ -5192,10 +5192,10 @@
       "height": 656,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Mohamed Mahmoud Khalil Museum"
@@ -5264,8 +5264,8 @@
       "height": 3852,
       "tags": [],
       "popularity": {
-        "score": 311.9,
-        "pageviews_365d": 22791,
+        "score": 311.4,
+        "pageviews_365d": 22284,
         "sitelinks": 14,
         "globalusage": 29
       },
@@ -5338,13 +5338,13 @@
       "height": 1224,
       "tags": [],
       "popularity": {
-        "score": 266.4,
-        "pageviews_365d": 5658,
+        "score": 266.7,
+        "pageviews_365d": 5736,
         "sitelinks": 6,
         "globalusage": 21
       },
       "meta": {
-        "Collection": "Otto Krebs collection"
+        "Collection": "Hermitage Museum"
       },
       "extras": {
         "qid": "Q27975121",
@@ -5411,8 +5411,8 @@
       "height": 5037,
       "tags": [],
       "popularity": {
-        "score": 317.5,
-        "pageviews_365d": 28950,
+        "score": 317.8,
+        "pageviews_365d": 29333,
         "sitelinks": 11,
         "globalusage": 35
       },
@@ -5447,8 +5447,8 @@
       "height": 2068,
       "tags": [],
       "popularity": {
-        "score": 211.7,
-        "pageviews_365d": 792,
+        "score": 212.5,
+        "pageviews_365d": 818,
         "sitelinks": 3,
         "globalusage": 21
       },
@@ -5555,8 +5555,8 @@
       "height": 768,
       "tags": [],
       "popularity": {
-        "score": 225.8,
-        "pageviews_365d": 1779,
+        "score": 226.4,
+        "pageviews_365d": 1821,
         "sitelinks": 2,
         "globalusage": 15
       },
@@ -5664,7 +5664,7 @@
       "tags": [],
       "popularity": {
         "score": 214.9,
-        "pageviews_365d": 954,
+        "pageviews_365d": 957,
         "sitelinks": 3,
         "globalusage": 18
       },
@@ -5840,8 +5840,8 @@
       "height": 795,
       "tags": [],
       "popularity": {
-        "score": 174.6,
-        "pageviews_365d": 284,
+        "score": 178.6,
+        "pageviews_365d": 333,
         "sitelinks": 1,
         "globalusage": 13
       },
@@ -5948,8 +5948,8 @@
       "height": 3992,
       "tags": [],
       "popularity": {
-        "score": 305.3,
-        "pageviews_365d": 19075,
+        "score": 305.2,
+        "pageviews_365d": 18942,
         "sitelinks": 10,
         "globalusage": 32
       },
@@ -6055,8 +6055,8 @@
       "height": 1441,
       "tags": [],
       "popularity": {
-        "score": 265.7,
-        "pageviews_365d": 4209,
+        "score": 266.1,
+        "pageviews_365d": 4289,
         "sitelinks": 4,
         "globalusage": 59
       },
@@ -6127,8 +6127,8 @@
       "height": 2976,
       "tags": [],
       "popularity": {
-        "score": 225.7,
-        "pageviews_365d": 1504,
+        "score": 225.1,
+        "pageviews_365d": 1472,
         "sitelinks": 3,
         "globalusage": 17
       },
@@ -6154,7 +6154,7 @@
       }
     },
     {
-      "id": "w-269",
+      "id": "wd-Q10315096",
       "title": "Landscape. Seine at Asnieres",
       "year": "1873",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/La_Seine_%C3%A0_Asni%C3%A8re_-_Monet.jpg/960px-La_Seine_%C3%A0_Asni%C3%A8re_-_Monet.jpg",
@@ -6163,8 +6163,8 @@
       "height": 1611,
       "tags": [],
       "popularity": {
-        "score": 277,
-        "pageviews_365d": 6725,
+        "score": 277.4,
+        "pageviews_365d": 6815,
         "sitelinks": 9,
         "globalusage": 28
       },
@@ -6189,16 +6189,16 @@
       "id": "w-292",
       "title": "Le boulevard des Capucines",
       "year": "1873",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Claude_Monet_009.jpg/960px-Claude_Monet_009.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/d/df/Claude_Monet_009.jpg",
-      "width": 2536,
-      "height": 1889,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cluade_Monet_-_Boulevard_des_Capucines_%28Puschkin_Museum%29.jpg/960px-Cluade_Monet_-_Boulevard_des_Capucines_%28Puschkin_Museum%29.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/7/74/Cluade_Monet_-_Boulevard_des_Capucines_%28Puschkin_Museum%29.jpg",
+      "width": 2692,
+      "height": 2048,
       "tags": [],
       "popularity": {
-        "score": 275.6,
-        "pageviews_365d": 6097,
+        "score": 240.7,
+        "pageviews_365d": 6038,
         "sitelinks": 4,
-        "globalusage": 63
+        "globalusage": 1
       },
       "meta": {
         "Collection": "Pushkin Museum of Fine Arts"
@@ -6216,7 +6216,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<cite class=\"book\" style=\"font-style:normal\">The Yorck Project (2002)      <i> 10.000 Meisterwerke der Malerei</i> (DVD-ROM), distributed by <a href=\"//commons.wikimedia.org/wiki/Commons:10,000_paintings_from_Directmedia\" title=\"Commons:10,000 paintings from Directmedia\">DIRECTMEDIA</a> Publishing GmbH.  <small><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/ISBN\" class=\"extiw\" title=\"en:ISBN\"><span lang=\"en\" dir=\"ltr\">ISBN</span></a></span>:  <a href=\"//commons.wikimedia.org/wiki/Special:BookSources/3936122202\" title=\"Special:BookSources/3936122202\">3936122202</a>. </small></cite>",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://nelson-atkins.org\">https://nelson-atkins.org</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -6231,8 +6231,8 @@
       "height": 6512,
       "tags": [],
       "popularity": {
-        "score": 195.6,
-        "pageviews_365d": 625,
+        "score": 197.3,
+        "pageviews_365d": 667,
         "sitelinks": 3,
         "globalusage": 7
       },
@@ -6267,8 +6267,8 @@
       "height": 2436,
       "tags": [],
       "popularity": {
-        "score": 279.9,
-        "pageviews_365d": 9232,
+        "score": 279.7,
+        "pageviews_365d": 9137,
         "sitelinks": 6,
         "globalusage": 24
       },
@@ -6303,8 +6303,8 @@
       "height": 383,
       "tags": [],
       "popularity": {
-        "score": 264.7,
-        "pageviews_365d": 5733,
+        "score": 265.6,
+        "pageviews_365d": 5944,
         "sitelinks": 5,
         "globalusage": 20
       },
@@ -6557,8 +6557,8 @@
       "height": 2440,
       "tags": [],
       "popularity": {
-        "score": 183.6,
-        "pageviews_365d": 377,
+        "score": 191.9,
+        "pageviews_365d": 526,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -6629,8 +6629,8 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 297.6,
-        "pageviews_365d": 15116,
+        "score": 298.7,
+        "pageviews_365d": 15797,
         "sitelinks": 9,
         "globalusage": 29
       },
@@ -6666,8 +6666,8 @@
       "height": 602,
       "tags": [],
       "popularity": {
-        "score": 226.2,
-        "pageviews_365d": 1764,
+        "score": 226.7,
+        "pageviews_365d": 1799,
         "sitelinks": 2,
         "globalusage": 16
       },
@@ -6702,10 +6702,10 @@
       "height": 4258,
       "tags": [],
       "popularity": {
-        "score": 348.8,
-        "pageviews_365d": 92632,
+        "score": 349.1,
+        "pageviews_365d": 92768,
         "sitelinks": 11,
-        "globalusage": 44
+        "globalusage": 45
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -6739,8 +6739,8 @@
       "height": 4024,
       "tags": [],
       "popularity": {
-        "score": 254.4,
-        "pageviews_365d": 3875,
+        "score": 254.6,
+        "pageviews_365d": 3904,
         "sitelinks": 4,
         "globalusage": 23
       },
@@ -6776,8 +6776,8 @@
       "height": 1328,
       "tags": [],
       "popularity": {
-        "score": 251,
-        "pageviews_365d": 2976,
+        "score": 251.7,
+        "pageviews_365d": 3052,
         "sitelinks": 4,
         "globalusage": 32
       },
@@ -6801,7 +6801,7 @@
       }
     },
     {
-      "id": "wd-Q67183659",
+      "id": "w-269",
       "title": "The Seine at Asnières",
       "year": "1873",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/La_Seine_%C3%A0_Asni%C3%A8res_-_Claude_Monet_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-8633_%28without_frame%29.jpg/960px-La_Seine_%C3%A0_Asni%C3%A8res_-_Claude_Monet_-_Wallraf-Richartz-Museum_%26_Fondation_Corboud-8633_%28without_frame%29.jpg",
@@ -6846,8 +6846,8 @@
       "height": 830,
       "tags": [],
       "popularity": {
-        "score": 295.2,
-        "pageviews_365d": 13983,
+        "score": 295.4,
+        "pageviews_365d": 14097,
         "sitelinks": 6,
         "globalusage": 40
       },
@@ -7021,8 +7021,8 @@
       "height": 2501,
       "tags": [],
       "popularity": {
-        "score": 269.7,
-        "pageviews_365d": 5871,
+        "score": 270.1,
+        "pageviews_365d": 5965,
         "sitelinks": 6,
         "globalusage": 27
       },
@@ -7144,7 +7144,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.wikipaintings.org/en/search/Amsterdam/1\">http://www.wikipaintings.org/en/search/Amsterdam/1</a>",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.wikipaintings.org/en/search/Amsterdam/1\">https://www.wikipaintings.org/en/search/Amsterdam/1</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -7195,8 +7195,8 @@
       "height": 1112,
       "tags": [],
       "popularity": {
-        "score": 265.4,
-        "pageviews_365d": 5487,
+        "score": 265.9,
+        "pageviews_365d": 5612,
         "sitelinks": 5,
         "globalusage": 24
       },
@@ -7231,8 +7231,8 @@
       "height": 1900,
       "tags": [],
       "popularity": {
-        "score": 245.2,
-        "pageviews_365d": 3092,
+        "score": 245.4,
+        "pageviews_365d": 3115,
         "sitelinks": 3,
         "globalusage": 20
       },
@@ -7405,8 +7405,8 @@
       "height": 752,
       "tags": [],
       "popularity": {
-        "score": 190.4,
-        "pageviews_365d": 464,
+        "score": 195.1,
+        "pageviews_365d": 559,
         "sitelinks": 1,
         "globalusage": 19
       },
@@ -7735,10 +7735,10 @@
       "height": 2736,
       "tags": [],
       "popularity": {
-        "score": 229.1,
-        "pageviews_365d": 1963,
+        "score": 230,
+        "pageviews_365d": 1980,
         "sitelinks": 3,
-        "globalusage": 12
+        "globalusage": 13
       },
       "meta": {
         "Collection": "Alte Nationalgalerie"
@@ -7839,8 +7839,8 @@
       "height": 5998,
       "tags": [],
       "popularity": {
-        "score": 195.1,
-        "pageviews_365d": 712,
+        "score": 195.8,
+        "pageviews_365d": 730,
         "sitelinks": 1,
         "globalusage": 10
       },
@@ -8126,8 +8126,8 @@
       "height": 2524,
       "tags": [],
       "popularity": {
-        "score": 285.7,
-        "pageviews_365d": 13279,
+        "score": 286,
+        "pageviews_365d": 13453,
         "sitelinks": 8,
         "globalusage": 13
       },
@@ -8439,10 +8439,10 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 243,
-        "pageviews_365d": 2878,
+        "score": 244.1,
+        "pageviews_365d": 2941,
         "sitelinks": 4,
-        "globalusage": 15
+        "globalusage": 16
       },
       "meta": {
         "Collection": "Tate"
@@ -8691,8 +8691,8 @@
       "height": 2328,
       "tags": [],
       "popularity": {
-        "score": 195.3,
-        "pageviews_365d": 661,
+        "score": 198.4,
+        "pageviews_365d": 746,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -9038,8 +9038,8 @@
       "height": 1024,
       "tags": [],
       "popularity": {
-        "score": 263.1,
-        "pageviews_365d": 5473,
+        "score": 264,
+        "pageviews_365d": 5675,
         "sitelinks": 7,
         "globalusage": 14
       },
@@ -9111,8 +9111,8 @@
       "height": 4226,
       "tags": [],
       "popularity": {
-        "score": 302.7,
-        "pageviews_365d": 17834,
+        "score": 302.6,
+        "pageviews_365d": 17758,
         "sitelinks": 9,
         "globalusage": 32
       },
@@ -9263,7 +9263,7 @@
         "globalusage": 7
       },
       "meta": {
-        "Collection": "Museum of Art and History Geneva"
+        "Collection": "Musée d’Art et d’Histoire Genève"
       },
       "extras": {
         "qid": "Q124336209",
@@ -9359,8 +9359,8 @@
       "height": 4042,
       "tags": [],
       "popularity": {
-        "score": 231.8,
-        "pageviews_365d": 2432,
+        "score": 231.3,
+        "pageviews_365d": 2384,
         "sitelinks": 1,
         "globalusage": 19
       },
@@ -9468,8 +9468,8 @@
       "height": 1128,
       "tags": [],
       "popularity": {
-        "score": 286,
-        "pageviews_365d": 12506,
+        "score": 285.4,
+        "pageviews_365d": 12253,
         "sitelinks": 5,
         "globalusage": 24
       },
@@ -9505,7 +9505,7 @@
       "tags": [],
       "popularity": {
         "score": 216.2,
-        "pageviews_365d": 1387,
+        "pageviews_365d": 1388,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -9540,10 +9540,10 @@
       "height": 7455,
       "tags": [],
       "popularity": {
-        "score": 401.2,
-        "pageviews_365d": 296117,
+        "score": 401.6,
+        "pageviews_365d": 299781,
         "sitelinks": 25,
-        "globalusage": 212
+        "globalusage": 215
       },
       "meta": {
         "Collection": "Q214867"
@@ -9650,8 +9650,8 @@
       "height": 1890,
       "tags": [],
       "popularity": {
-        "score": 183.6,
-        "pageviews_365d": 322,
+        "score": 184.8,
+        "pageviews_365d": 338,
         "sitelinks": 1,
         "globalusage": 24
       },
@@ -9684,8 +9684,8 @@
       "height": 1107,
       "tags": [],
       "popularity": {
-        "score": 217.5,
-        "pageviews_365d": 1401,
+        "score": 216.4,
+        "pageviews_365d": 1342,
         "sitelinks": 1,
         "globalusage": 18
       },
@@ -9782,16 +9782,16 @@
       "id": "w-387",
       "title": "Madame Monet wearing a kimono",
       "year": "1876",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Claude_Monet-Madame_Monet_en_costume_japonais.jpg/960px-Claude_Monet-Madame_Monet_en_costume_japonais.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/9/99/Claude_Monet-Madame_Monet_en_costume_japonais.jpg",
-      "width": 1440,
-      "height": 2370,
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg/960px-Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Claude_Monet_-_La_Japonaise_%28Museum_of_Fine_Arts%2C_Boston%29.jpg",
+      "width": 4178,
+      "height": 6900,
       "tags": [],
       "popularity": {
-        "score": 353.6,
-        "pageviews_365d": 68100,
-        "sitelinks": 14,
-        "globalusage": 124
+        "score": 329,
+        "pageviews_365d": 68141,
+        "sitelinks": 15,
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston"
@@ -9809,7 +9809,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "Unknown source<span style=\"display: none;\">Unknown source</span>",
+          "credit": "High-resolution photograph from the <a rel=\"nofollow\" class=\"external text\" href=\"https://wahooart.com/en/art/claude-monet-madame-monet-in-japanese-costume-la-japonaise-5ZKBWC-en/\">WahooArt</a> archive (4,178 × 6,900 px). Embedded metadata identify a Museum of Fine Arts, Boston photograph taken with a Hasselblad H4D-200MS on 19 May 2014, with the museum credit line (1951 Purchase Fund).",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -9890,10 +9890,10 @@
       "height": 1475,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 11
       },
       "meta": {
         "Collection": "Detroit Institute of Arts"
@@ -10067,7 +10067,7 @@
       "tags": [],
       "popularity": {
         "score": 288.4,
-        "pageviews_365d": 11167,
+        "pageviews_365d": 11131,
         "sitelinks": 4,
         "globalusage": 50
       },
@@ -10102,8 +10102,8 @@
       "height": 825,
       "tags": [],
       "popularity": {
-        "score": 228,
-        "pageviews_365d": 1803,
+        "score": 229.3,
+        "pageviews_365d": 1897,
         "sitelinks": 1,
         "globalusage": 28
       },
@@ -10138,8 +10138,8 @@
       "height": 1460,
       "tags": [],
       "popularity": {
-        "score": 223.1,
-        "pageviews_365d": 1502,
+        "score": 223.2,
+        "pageviews_365d": 1507,
         "sitelinks": 3,
         "globalusage": 13
       },
@@ -10174,10 +10174,10 @@
       "height": 4418,
       "tags": [],
       "popularity": {
-        "score": 301.8,
-        "pageviews_365d": 14165,
+        "score": 302.3,
+        "pageviews_365d": 14339,
         "sitelinks": 7,
-        "globalusage": 66
+        "globalusage": 67
       },
       "meta": {
         "Collection": "Art Institute of Chicago"
@@ -10210,8 +10210,8 @@
       "height": 1317,
       "tags": [],
       "popularity": {
-        "score": 289.9,
-        "pageviews_365d": 10914,
+        "score": 290.7,
+        "pageviews_365d": 11265,
         "sitelinks": 7,
         "globalusage": 38
       },
@@ -10378,10 +10378,10 @@
       "height": 2637,
       "tags": [],
       "popularity": {
-        "score": 275.4,
-        "pageviews_365d": 6431,
+        "score": 276.2,
+        "pageviews_365d": 6584,
         "sitelinks": 3,
-        "globalusage": 68
+        "globalusage": 69
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -10477,8 +10477,8 @@
       "height": 662,
       "tags": [],
       "popularity": {
-        "score": 273.4,
-        "pageviews_365d": 6142,
+        "score": 274.1,
+        "pageviews_365d": 6313,
         "sitelinks": 6,
         "globalusage": 35
       },
@@ -10513,8 +10513,8 @@
       "height": 2859,
       "tags": [],
       "popularity": {
-        "score": 263.4,
-        "pageviews_365d": 5266,
+        "score": 264.2,
+        "pageviews_365d": 5439,
         "sitelinks": 7,
         "globalusage": 16
       },
@@ -10583,8 +10583,8 @@
       "height": 5087,
       "tags": [],
       "popularity": {
-        "score": 185.9,
-        "pageviews_365d": 403,
+        "score": 187,
+        "pageviews_365d": 422,
         "sitelinks": 2,
         "globalusage": 11
       },
@@ -10656,8 +10656,8 @@
       "height": 1238,
       "tags": [],
       "popularity": {
-        "score": 280.6,
-        "pageviews_365d": 8839,
+        "score": 280.3,
+        "pageviews_365d": 8714,
         "sitelinks": 4,
         "globalusage": 41
       },
@@ -10936,8 +10936,8 @@
       "height": 8753,
       "tags": [],
       "popularity": {
-        "score": 306.1,
-        "pageviews_365d": 22141,
+        "score": 306.2,
+        "pageviews_365d": 22176,
         "sitelinks": 8,
         "globalusage": 29
       },
@@ -11261,8 +11261,8 @@
       "height": 5860,
       "tags": [],
       "popularity": {
-        "score": 250.7,
-        "pageviews_365d": 3096,
+        "score": 251.3,
+        "pageviews_365d": 3177,
         "sitelinks": 2,
         "globalusage": 47
       },
@@ -11404,10 +11404,10 @@
       "height": 5087,
       "tags": [],
       "popularity": {
-        "score": 315.1,
-        "pageviews_365d": 25828,
+        "score": 316.6,
+        "pageviews_365d": 27281,
         "sitelinks": 8,
-        "globalusage": 49
+        "globalusage": 50
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -11798,8 +11798,8 @@
       "height": 1800,
       "tags": [],
       "popularity": {
-        "score": 262.7,
-        "pageviews_365d": 4168,
+        "score": 263.5,
+        "pageviews_365d": 4310,
         "sitelinks": 5,
         "globalusage": 37
       },
@@ -11940,7 +11940,7 @@
         "globalusage": 6
       },
       "meta": {
-        "Collection": "Museum of Art and History Geneva"
+        "Collection": "Musée d’Art et d’Histoire Genève"
       },
       "extras": {
         "qid": "Q124336210",
@@ -12296,8 +12296,8 @@
       "height": 674,
       "tags": [],
       "popularity": {
-        "score": 211.9,
-        "pageviews_365d": 1073,
+        "score": 211.7,
+        "pageviews_365d": 1068,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -12333,8 +12333,8 @@
       "height": 295,
       "tags": [],
       "popularity": {
-        "score": 175.7,
-        "pageviews_365d": 262,
+        "score": 177.5,
+        "pageviews_365d": 282,
         "sitelinks": 1,
         "globalusage": 18
       },
@@ -12365,8 +12365,8 @@
       "height": 2106,
       "tags": [],
       "popularity": {
-        "score": 171.9,
-        "pageviews_365d": 271,
+        "score": 171.6,
+        "pageviews_365d": 268,
         "sitelinks": 1,
         "globalusage": 11
       },
@@ -12693,8 +12693,8 @@
       "height": 7384,
       "tags": [],
       "popularity": {
-        "score": 210.6,
-        "pageviews_365d": 1112,
+        "score": 211.6,
+        "pageviews_365d": 1155,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -12869,8 +12869,8 @@
       "height": 482,
       "tags": [],
       "popularity": {
-        "score": 199.3,
-        "pageviews_365d": 512,
+        "score": 201.1,
+        "pageviews_365d": 549,
         "sitelinks": 1,
         "globalusage": 37
       },
@@ -12937,10 +12937,10 @@
       "height": 1023,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Mohamed Mahmoud Khalil Museum"
@@ -13195,7 +13195,7 @@
         "globalusage": 7
       },
       "meta": {
-        "Collection": "Foundation E.G. Bührle Collection"
+        "Collection": "Kunsthaus Zürich"
       },
       "extras": {
         "qid": "Q64174086",
@@ -13367,8 +13367,8 @@
       "height": 3691,
       "tags": [],
       "popularity": {
-        "score": 241.2,
-        "pageviews_365d": 3192,
+        "score": 243,
+        "pageviews_365d": 3431,
         "sitelinks": 3,
         "globalusage": 12
       },
@@ -13381,8 +13381,8 @@
         "wildenstein": "576",
         "source": "wikidata",
         "dimensions": {
-          "height_cm": 100,
-          "width_cm": 150
+          "height_cm": 135,
+          "width_cm": 186
         },
         "license": {
           "short_name": "Public domain",
@@ -13547,10 +13547,10 @@
       "height": 2132,
       "tags": [],
       "popularity": {
-        "score": 212,
-        "pageviews_365d": 1189,
+        "score": 211.5,
+        "pageviews_365d": 1208,
         "sitelinks": 2,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Department of Paintings of the Louvre"
@@ -13583,10 +13583,10 @@
       "height": 990,
       "tags": [],
       "popularity": {
-        "score": 26.4,
+        "score": 27.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 13
+        "globalusage": 14
       },
       "meta": {
         "Collection": "Southampton City Art Gallery"
@@ -13872,10 +13872,10 @@
       "height": 772,
       "tags": [],
       "popularity": {
-        "score": 25.6,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 12
+        "globalusage": 13
       },
       "meta": {
         "Collection": "Harvard Art Museums"
@@ -13981,8 +13981,8 @@
       "height": 1881,
       "tags": [],
       "popularity": {
-        "score": 244.1,
-        "pageviews_365d": 3298,
+        "score": 243.8,
+        "pageviews_365d": 3252,
         "sitelinks": 3,
         "globalusage": 15
       },
@@ -14158,8 +14158,8 @@
       "height": 3966,
       "tags": [],
       "popularity": {
-        "score": 245.9,
-        "pageviews_365d": 2337,
+        "score": 245.5,
+        "pageviews_365d": 2307,
         "sitelinks": 1,
         "globalusage": 89
       },
@@ -14551,10 +14551,10 @@
       "height": 4226,
       "tags": [],
       "popularity": {
-        "score": 230.8,
-        "pageviews_365d": 1447,
+        "score": 230.9,
+        "pageviews_365d": 1471,
         "sitelinks": 3,
-        "globalusage": 32
+        "globalusage": 31
       },
       "meta": {
         "Collection": "Hugh Lane Gallery"
@@ -14637,42 +14637,6 @@
         "dimensions": {
           "height_cm": 59.5,
           "width_cm": 74.5
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "Sammlung Museum Barberini, Potsdam",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
-        }
-      }
-    },
-    {
-      "id": "w-703",
-      "title": "MB-Mon-11 Monet Der-Fluss 1",
-      "year": "1881",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MB-Mon-11_Monet_Der-Fluss_1.jpg/960px-MB-Mon-11_Monet_Der-Fluss_1.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/b/b5/MB-Mon-11_Monet_Der-Fluss_1.jpg",
-      "width": 2560,
-      "height": 1878,
-      "tags": [],
-      "popularity": {
-        "score": 22,
-        "pageviews_365d": 0,
-        "sitelinks": 0,
-        "globalusage": 8
-      },
-      "meta": {
-        "Collection": "Impressionism: The Hasso Plattner Collection"
-      },
-      "extras": {
-        "qid": "Q108479168",
-        "catalog_number": "703",
-        "wildenstein": "703",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 54,
-          "width_cm": 73
         },
         "license": {
           "short_name": "Public domain",
@@ -14901,8 +14865,8 @@
       "height": 3130,
       "tags": [],
       "popularity": {
-        "score": 261.4,
-        "pageviews_365d": 5345,
+        "score": 261.8,
+        "pageviews_365d": 5417,
         "sitelinks": 2,
         "globalusage": 35
       },
@@ -14996,6 +14960,42 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "Museo Thyssen-Bornemisza: <a rel=\"nofollow\" class=\"external text\" href=\"http://www.museothyssen.org\">Website</a>, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.museothyssen.org/en/thyssen/ficha_obra/674\">Info</a>, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.museothyssen.org//img/obras_grande/CTB.1987.3.jpg\">Pic</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "w-703",
+      "title": "The River",
+      "year": "1881",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MB-Mon-11_Monet_Der-Fluss_1.jpg/960px-MB-Mon-11_Monet_Der-Fluss_1.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/b/b5/MB-Mon-11_Monet_Der-Fluss_1.jpg",
+      "width": 2944,
+      "height": 2160,
+      "tags": [],
+      "popularity": {
+        "score": 22,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 8
+      },
+      "meta": {
+        "Collection": "Impressionism: The Hasso Plattner Collection"
+      },
+      "extras": {
+        "qid": "Q108479168",
+        "catalog_number": "703",
+        "wildenstein": "703",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 54,
+          "width_cm": 73
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://sammlung.museum-barberini.de/de/MB-Mon-11_claude-monet-der-fluss\">Museum Barberini, Potsdam</a>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -15264,8 +15264,8 @@
       "height": 589,
       "tags": [],
       "popularity": {
-        "score": 248.9,
-        "pageviews_365d": 3734,
+        "score": 249.3,
+        "pageviews_365d": 3792,
         "sitelinks": 3,
         "globalusage": 18
       },
@@ -15366,10 +15366,10 @@
       "height": 550,
       "tags": [],
       "popularity": {
-        "score": 314,
-        "pageviews_365d": 23869,
-        "sitelinks": 11,
-        "globalusage": 40
+        "score": 316,
+        "pageviews_365d": 24038,
+        "sitelinks": 13,
+        "globalusage": 41
       },
       "meta": {
         "Collection": "National Museum in Poznań"
@@ -15901,8 +15901,8 @@
       "height": 1400,
       "tags": [],
       "popularity": {
-        "score": 210.9,
-        "pageviews_365d": 1152,
+        "score": 212.4,
+        "pageviews_365d": 1223,
         "sitelinks": 1,
         "globalusage": 15
       },
@@ -15971,10 +15971,10 @@
       "height": 2554,
       "tags": [],
       "popularity": {
-        "score": 258,
-        "pageviews_365d": 5773,
+        "score": 260.1,
+        "pageviews_365d": 5957,
         "sitelinks": 8,
-        "globalusage": 6
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Belvedere"
@@ -16259,10 +16259,10 @@
       "height": 2774,
       "tags": [],
       "popularity": {
-        "score": 241.2,
-        "pageviews_365d": 1814,
+        "score": 242.4,
+        "pageviews_365d": 1891,
         "sitelinks": 3,
-        "globalusage": 52
+        "globalusage": 53
       },
       "meta": {},
       "extras": {
@@ -16503,8 +16503,8 @@
       "height": 837,
       "tags": [],
       "popularity": {
-        "score": 165.4,
-        "pageviews_365d": 224,
+        "score": 170.5,
+        "pageviews_365d": 275,
         "sitelinks": 1,
         "globalusage": 9
       },
@@ -16569,8 +16569,8 @@
       "height": 2613,
       "tags": [],
       "popularity": {
-        "score": 210,
-        "pageviews_365d": 1399,
+        "score": 210.6,
+        "pageviews_365d": 1430,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -16639,8 +16639,8 @@
       "height": 3508,
       "tags": [],
       "popularity": {
-        "score": 290.1,
-        "pageviews_365d": 10830,
+        "score": 290,
+        "pageviews_365d": 10822,
         "sitelinks": 8,
         "globalusage": 35
       },
@@ -17102,8 +17102,8 @@
       "height": 2251,
       "tags": [],
       "popularity": {
-        "score": 315.6,
-        "pageviews_365d": 32293,
+        "score": 315.4,
+        "pageviews_365d": 31985,
         "sitelinks": 7,
         "globalusage": 33
       },
@@ -17276,8 +17276,8 @@
       "height": 240,
       "tags": [],
       "popularity": {
-        "score": 233.3,
-        "pageviews_365d": 3409,
+        "score": 232.6,
+        "pageviews_365d": 3315,
         "sitelinks": 1,
         "globalusage": 9
       },
@@ -17333,7 +17333,7 @@
           "short_name": "Public domain",
           "url": null,
           "usage_terms": "Public domain",
-          "credit": "<table style=\"width:80%; margin: 0 10%; border-collapse: collapse; padding: 3px; clear: both; background-color: #fafafa; border: 1px solid #a3a3a3; border-left: 20px solid #adadda; border-right: 10px solid #adadda;\">\n<tbody><tr>\n<td style=\"height: 100%;\">\n<table style=\"background: transparent; border: 0px; height: 100%;\">\n<tbody><tr>\n<td style=\"vertical-align: top; text-align: left; text-align: center;\">\n</td></tr>\n<tr>\n<td style=\"vertical-align: middle; text-align: left; text-align: center;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:WalsallArtGallery.jpg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WalsallArtGallery.jpg/120px-WalsallArtGallery.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"107\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WalsallArtGallery.jpg/250px-WalsallArtGallery.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"600\" data-file-height=\"800\"></a></span>\n</td></tr>\n<tr>\n<td style=\"vertical-align: bottom; text-align: left; text-align: center;\">\n</td></tr></tbody></table>\n</td>\n<td style=\"text-align: center; padding: 1em;\"><b>Artwork in the permanent collection of <a href=\"https://en.wikipedia.org/wiki/The_New_Art_Gallery_Walsall\" class=\"extiw\" title=\"w:The New Art Gallery Walsall\">The New Art Gallery Walsall</a>, uploaded as part of <a href=\"https://en.wikipedia.org/wiki/Wikipedia:GLAM/NAGW\" class=\"extiw\" title=\"w:Wikipedia:GLAM/NAGW\">a Wikipedian in Residency project</a>.</b>\n</td>\n<td style=\"height: 100%;\">\n<table style=\"background: transparent; border: 0px; height: 100%;\">\n<tbody><tr>\n<td style=\"vertical-align: top; text-align: right; text-align: center;\">\n</td></tr>\n<tr>\n<td style=\"vertical-align: middle; text-align: right; text-align: center;\">\n</td></tr>\n<tr>\n<td style=\"vertical-align: bottom; text-align: right; text-align: center;\">\n</td></tr></tbody></table>\n</td></tr></tbody></table>",
+          "credit": "<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice\" role=\"presentation\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:WalsallArtGallery.jpg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WalsallArtGallery.jpg/120px-WalsallArtGallery.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"107\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/WalsallArtGallery.jpg/250px-WalsallArtGallery.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"600\" data-file-height=\"800\"></a></span></td><td class=\"mbox-text\"><b>Artwork in the permanent collection of <a href=\"https://en.wikipedia.org/wiki/The_New_Art_Gallery_Walsall\" class=\"extiw\" title=\"w:The New Art Gallery Walsall\">The New Art Gallery Walsall</a>, uploaded as part of <a href=\"https://en.wikipedia.org/wiki/Wikipedia:GLAM/NAGW\" class=\"extiw\" title=\"w:Wikipedia:GLAM/NAGW\">a Wikipedian in Residency project</a>.</b></td></tr></tbody></table>",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -17457,10 +17457,10 @@
       "height": 2396,
       "tags": [],
       "popularity": {
-        "score": 22,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Columbus Museum of Art"
@@ -17529,8 +17529,8 @@
       "height": 3763,
       "tags": [],
       "popularity": {
-        "score": 211.2,
-        "pageviews_365d": 887,
+        "score": 212,
+        "pageviews_365d": 918,
         "sitelinks": 2,
         "globalusage": 20
       },
@@ -17637,8 +17637,8 @@
       "height": 1209,
       "tags": [],
       "popularity": {
-        "score": 277.1,
-        "pageviews_365d": 7241,
+        "score": 277,
+        "pageviews_365d": 7202,
         "sitelinks": 8,
         "globalusage": 26
       },
@@ -17774,8 +17774,8 @@
       "height": 684,
       "tags": [],
       "popularity": {
-        "score": 243.7,
-        "pageviews_365d": 2767,
+        "score": 244.4,
+        "pageviews_365d": 2850,
         "sitelinks": 4,
         "globalusage": 18
       },
@@ -17938,6 +17938,38 @@
           "url": null,
           "usage_terms": "Public domain",
           "credit": "Clipped from <a rel=\"nofollow\" class=\"external free\" href=\"https://wpi.art/2019/01/16/monet/\">https://wpi.art/2019/01/16/monet/</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
+        }
+      }
+    },
+    {
+      "id": "wd-Q142163796",
+      "title": "Paysage à Villez (1883)",
+      "year": "1883",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Paysage_%C3%A0_Villez_%281883%29_Claude_Monet.jpg/960px-Paysage_%C3%A0_Villez_%281883%29_Claude_Monet.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Paysage_%C3%A0_Villez_%281883%29_Claude_Monet.jpg",
+      "width": 2000,
+      "height": 1562,
+      "tags": [],
+      "popularity": {
+        "score": 17.9,
+        "pageviews_365d": 0,
+        "sitelinks": 0,
+        "globalusage": 5
+      },
+      "meta": {},
+      "extras": {
+        "qid": "Q142163796",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 60.3,
+          "width_cm": 78.8
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a href=\"https://en.wikipedia.org/wiki/Christie%27s\" class=\"extiw\" title=\"en:Christie's\">Christie's</a>, LotFinder:  entry  <a rel=\"nofollow\" class=\"external text\" href=\"https://www.christies.com/LotFinder/lot_details.aspx?intObjectID=5938650\">5938650</a> (sale 3785, New York, 13 November 2015, lot 1265)",
           "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
         }
       }
@@ -18272,10 +18304,10 @@
       "height": 1474,
       "tags": [],
       "popularity": {
-        "score": 24.8,
+        "score": 24,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 11
+        "globalusage": 10
       },
       "meta": {
         "Collection": "Impressionism: The Hasso Plattner Collection"
@@ -18308,10 +18340,10 @@
       "height": 2393,
       "tags": [],
       "popularity": {
-        "score": 235.4,
-        "pageviews_365d": 1830,
+        "score": 236.3,
+        "pageviews_365d": 1874,
         "sitelinks": 2,
-        "globalusage": 38
+        "globalusage": 39
       },
       "meta": {
         "Collection": "Potter Palmer Collection"
@@ -18560,8 +18592,8 @@
       "height": 1532,
       "tags": [],
       "popularity": {
-        "score": 261.3,
-        "pageviews_365d": 6068,
+        "score": 261.2,
+        "pageviews_365d": 6030,
         "sitelinks": 5,
         "globalusage": 12
       },
@@ -18705,10 +18737,10 @@
       "height": 1290,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {
         "Collection": "New National Museum of Monaco"
@@ -19137,8 +19169,8 @@
       "height": 4572,
       "tags": [],
       "popularity": {
-        "score": 273.2,
-        "pageviews_365d": 4951,
+        "score": 273.8,
+        "pageviews_365d": 5071,
         "sitelinks": 8,
         "globalusage": 46
       },
@@ -19386,10 +19418,10 @@
       "height": 3688,
       "tags": [],
       "popularity": {
-        "score": 238.2,
-        "pageviews_365d": 2052,
+        "score": 239.2,
+        "pageviews_365d": 2109,
         "sitelinks": 3,
-        "globalusage": 28
+        "globalusage": 29
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -19567,8 +19599,8 @@
       "height": 2364,
       "tags": [],
       "popularity": {
-        "score": 166.4,
-        "pageviews_365d": 210,
+        "score": 168.6,
+        "pageviews_365d": 230,
         "sitelinks": 1,
         "globalusage": 12
       },
@@ -19679,7 +19711,7 @@
         "globalusage": 19
       },
       "meta": {
-        "Collection": "Musée d'Orsay"
+        "Collection": "Musée des Beaux-Arts de Caen"
       },
       "extras": {
         "qid": "Q17491356",
@@ -19810,10 +19842,10 @@
       "height": 980,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 11
       },
       "meta": {
         "Collection": "Virginia Museum of Fine Arts"
@@ -19955,10 +19987,10 @@
       "height": 681,
       "tags": [],
       "popularity": {
-        "score": 17.9,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 5
+        "globalusage": 6
       },
       "meta": {
         "Series": "haystacks"
@@ -20232,10 +20264,10 @@
       "height": 4551,
       "tags": [],
       "popularity": {
-        "score": 201.8,
-        "pageviews_365d": 572,
+        "score": 201.1,
+        "pageviews_365d": 562,
         "sitelinks": 1,
-        "globalusage": 36
+        "globalusage": 35
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston"
@@ -20268,8 +20300,8 @@
       "height": 3388,
       "tags": [],
       "popularity": {
-        "score": 203.6,
-        "pageviews_365d": 731,
+        "score": 206.9,
+        "pageviews_365d": 833,
         "sitelinks": 2,
         "globalusage": 15
       },
@@ -20413,8 +20445,8 @@
       "height": 3207,
       "tags": [],
       "popularity": {
-        "score": 194.4,
-        "pageviews_365d": 445,
+        "score": 197.8,
+        "pageviews_365d": 510,
         "sitelinks": 1,
         "globalusage": 32
       },
@@ -20445,10 +20477,10 @@
       "height": 1279,
       "tags": [],
       "popularity": {
-        "score": 293.8,
-        "pageviews_365d": 12060,
+        "score": 295.5,
+        "pageviews_365d": 12874,
         "sitelinks": 3,
-        "globalusage": 89
+        "globalusage": 90
       },
       "meta": {
         "Collection": "Clark Art Institute"
@@ -20481,8 +20513,8 @@
       "height": 2380,
       "tags": [],
       "popularity": {
-        "score": 200.5,
-        "pageviews_365d": 701,
+        "score": 201.2,
+        "pageviews_365d": 721,
         "sitelinks": 2,
         "globalusage": 12
       },
@@ -20697,10 +20729,10 @@
       "height": 2960,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Pola Museum of Art"
@@ -20841,8 +20873,8 @@
       "height": 2175,
       "tags": [],
       "popularity": {
-        "score": 281.5,
-        "pageviews_365d": 11750,
+        "score": 281.6,
+        "pageviews_365d": 11812,
         "sitelinks": 7,
         "globalusage": 13
       },
@@ -20986,8 +21018,8 @@
       "height": 10277,
       "tags": [],
       "popularity": {
-        "score": 281,
-        "pageviews_365d": 15666,
+        "score": 280.9,
+        "pageviews_365d": 15604,
         "sitelinks": 3,
         "globalusage": 12
       },
@@ -21059,8 +21091,8 @@
       "height": 4800,
       "tags": [],
       "popularity": {
-        "score": 267.3,
-        "pageviews_365d": 6280,
+        "score": 267.7,
+        "pageviews_365d": 6367,
         "sitelinks": 4,
         "globalusage": 25
       },
@@ -21236,10 +21268,10 @@
       "height": 1600,
       "tags": [],
       "popularity": {
-        "score": 25.6,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 12
+        "globalusage": 13
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston"
@@ -21486,10 +21518,10 @@
       "height": 1572,
       "tags": [],
       "popularity": {
-        "score": 28.9,
+        "score": 29.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 17
+        "globalusage": 18
       },
       "meta": {},
       "extras": {
@@ -21696,8 +21728,8 @@
       "height": 2393,
       "tags": [],
       "popularity": {
-        "score": 205.2,
-        "pageviews_365d": 791,
+        "score": 202.3,
+        "pageviews_365d": 706,
         "sitelinks": 1,
         "globalusage": 22
       },
@@ -21838,8 +21870,8 @@
       "height": 2792,
       "tags": [],
       "popularity": {
-        "score": 244.3,
-        "pageviews_365d": 2538,
+        "score": 244.9,
+        "pageviews_365d": 2600,
         "sitelinks": 4,
         "globalusage": 24
       },
@@ -21911,8 +21943,8 @@
       "height": 2360,
       "tags": [],
       "popularity": {
-        "score": 260.9,
-        "pageviews_365d": 5389,
+        "score": 261,
+        "pageviews_365d": 5429,
         "sitelinks": 3,
         "globalusage": 24
       },
@@ -21947,8 +21979,8 @@
       "height": 3537,
       "tags": [],
       "popularity": {
-        "score": 221.3,
-        "pageviews_365d": 1196,
+        "score": 221.7,
+        "pageviews_365d": 1219,
         "sitelinks": 1,
         "globalusage": 40
       },
@@ -22127,8 +22159,8 @@
       "height": 1200,
       "tags": [],
       "popularity": {
-        "score": 255.4,
-        "pageviews_365d": 5726,
+        "score": 255.9,
+        "pageviews_365d": 5839,
         "sitelinks": 4,
         "globalusage": 9
       },
@@ -22268,10 +22300,10 @@
       "height": 2580,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "New Orleans Museum of Art"
@@ -22413,7 +22445,7 @@
       "tags": [],
       "popularity": {
         "score": 309.2,
-        "pageviews_365d": 36086,
+        "pageviews_365d": 36145,
         "sitelinks": 8,
         "globalusage": 11
       },
@@ -22549,10 +22581,10 @@
       "height": 1772,
       "tags": [],
       "popularity": {
-        "score": 215.5,
-        "pageviews_365d": 1149,
+        "score": 216.8,
+        "pageviews_365d": 1185,
         "sitelinks": 2,
-        "globalusage": 16
+        "globalusage": 17
       },
       "meta": {
         "Collection": "Carlos Slim Foundation"
@@ -22617,10 +22649,10 @@
       "height": 764,
       "tags": [],
       "popularity": {
-        "score": 258,
-        "pageviews_365d": 4029,
+        "score": 258.5,
+        "pageviews_365d": 4162,
         "sitelinks": 4,
-        "globalusage": 30
+        "globalusage": 29
       },
       "meta": {
         "Collection": "Musée d'Orsay"
@@ -22799,8 +22831,8 @@
       "height": 798,
       "tags": [],
       "popularity": {
-        "score": 217.7,
-        "pageviews_365d": 1286,
+        "score": 219.2,
+        "pageviews_365d": 1363,
         "sitelinks": 3,
         "globalusage": 11
       },
@@ -22908,8 +22940,8 @@
       "height": 858,
       "tags": [],
       "popularity": {
-        "score": 229.3,
-        "pageviews_365d": 2155,
+        "score": 229.9,
+        "pageviews_365d": 2207,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -22942,8 +22974,8 @@
       "height": 4533,
       "tags": [],
       "popularity": {
-        "score": 224.3,
-        "pageviews_365d": 1475,
+        "score": 224.7,
+        "pageviews_365d": 1497,
         "sitelinks": 2,
         "globalusage": 21
       },
@@ -23369,10 +23401,10 @@
       "height": 2424,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 31.8,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 10
+        "globalusage": 11
       },
       "meta": {
         "Collection": "The William L. Elkins Collection, 1924"
@@ -23577,10 +23609,10 @@
       "height": 2640,
       "tags": [],
       "popularity": {
-        "score": 245.8,
-        "pageviews_365d": 2786,
+        "score": 246.6,
+        "pageviews_365d": 2935,
         "sitelinks": 4,
-        "globalusage": 22
+        "globalusage": 21
       },
       "meta": {
         "Collection": "Hermitage Museum"
@@ -23795,8 +23827,8 @@
       "height": 682,
       "tags": [],
       "popularity": {
-        "score": 174,
-        "pageviews_365d": 347,
+        "score": 176,
+        "pageviews_365d": 375,
         "sitelinks": 1,
         "globalusage": 7
       },
@@ -23827,10 +23859,10 @@
       "height": 3549,
       "tags": [],
       "popularity": {
-        "score": 32.2,
+        "score": 31.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 24
+        "globalusage": 23
       },
       "meta": {
         "Collection": "Art Institute of Chicago",
@@ -24040,10 +24072,10 @@
       "height": 9452,
       "tags": [],
       "popularity": {
-        "score": 28.9,
+        "score": 27.7,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 8
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Tel Aviv Museum of Art",
@@ -24291,8 +24323,8 @@
       "height": 829,
       "tags": [],
       "popularity": {
-        "score": 259.7,
-        "pageviews_365d": 4249,
+        "score": 260.4,
+        "pageviews_365d": 4367,
         "sitelinks": 6,
         "globalusage": 22
       },
@@ -24471,8 +24503,8 @@
       "height": 2081,
       "tags": [],
       "popularity": {
-        "score": 248.4,
-        "pageviews_365d": 4498,
+        "score": 248.3,
+        "pageviews_365d": 4492,
         "sitelinks": 4,
         "globalusage": 8
       },
@@ -24651,8 +24683,8 @@
       "height": 4025,
       "tags": [],
       "popularity": {
-        "score": 287.7,
-        "pageviews_365d": 8484,
+        "score": 287.9,
+        "pageviews_365d": 8534,
         "sitelinks": 10,
         "globalusage": 42
       },
@@ -24714,42 +24746,6 @@
       }
     },
     {
-      "id": "w-1258",
-      "title": "Champ d'avoine aux coquelicots",
-      "year": "1890",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG/960px-Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG",
-      "width": 1000,
-      "height": 706,
-      "tags": [],
-      "popularity": {
-        "score": 274.8,
-        "pageviews_365d": 6385,
-        "sitelinks": 7,
-        "globalusage": 32
-      },
-      "meta": {
-        "Collection": "Strasbourg Museum of Modern and Contemporary Art"
-      },
-      "extras": {
-        "qid": "Q47510174",
-        "catalog_number": "1258",
-        "wildenstein": "1258",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 65,
-          "width_cm": 92
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mamcs.videomuseum.fr/Navigart/images/full_img.php?src=%2FmediaNavigart%2Fplein%2F3H%2F00%2F3H00015.JPG&amp;is_sel=0&amp;iid=1602&amp;cnt=&amp;so=&amp;ccex=0\">http://mamcs.videomuseum.fr/Navigart/images/full_img.php?src=%2FmediaNavigart%2Fplein%2F3H%2F00%2F3H00015.JPG&amp;is_sel=0&amp;iid=1602&amp;cnt=&amp;so=&amp;ccex=0</a>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "w-1251",
       "title": "Field of Poppies",
       "year": "1890",
@@ -24759,10 +24755,10 @@
       "height": 442,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 11
       },
       "meta": {
         "Collection": "Q14715853"
@@ -24941,10 +24937,10 @@
       "height": 283,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {
         "Collection": "Fukushima Prefectural Museum of Art"
@@ -24968,6 +24964,42 @@
       }
     },
     {
+      "id": "w-1258",
+      "title": "Papaver field",
+      "year": "1890",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG/960px-Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Monet%2C_Champ_d%27avoine_aux_coquelicots_%28_Mus%C3%A9e_d%27art_moderne_et_contemporain%2C_Strasbourg_%29.JPG",
+      "width": 1000,
+      "height": 706,
+      "tags": [],
+      "popularity": {
+        "score": 276.2,
+        "pageviews_365d": 6739,
+        "sitelinks": 7,
+        "globalusage": 32
+      },
+      "meta": {
+        "Collection": "Strasbourg Museum of Modern and Contemporary Art"
+      },
+      "extras": {
+        "qid": "Q47510174",
+        "catalog_number": "1258",
+        "wildenstein": "1258",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 65,
+          "width_cm": 92
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://mamcs.videomuseum.fr/Navigart/images/full_img.php?src=%2FmediaNavigart%2Fplein%2F3H%2F00%2F3H00015.JPG&amp;is_sel=0&amp;iid=1602&amp;cnt=&amp;so=&amp;ccex=0\">http://mamcs.videomuseum.fr/Navigart/images/full_img.php?src=%2FmediaNavigart%2Fplein%2F3H%2F00%2F3H00015.JPG&amp;is_sel=0&amp;iid=1602&amp;cnt=&amp;so=&amp;ccex=0</a>",
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "w-1255",
       "title": "Poppy Field",
       "year": "1890",
@@ -24977,8 +25009,8 @@
       "height": 3163,
       "tags": [],
       "popularity": {
-        "score": 265.4,
-        "pageviews_365d": 6605,
+        "score": 265.6,
+        "pageviews_365d": 6655,
         "sitelinks": 4,
         "globalusage": 18
       },
@@ -25275,8 +25307,8 @@
       "height": 1772,
       "tags": [],
       "popularity": {
-        "score": 195,
-        "pageviews_365d": 582,
+        "score": 194.7,
+        "pageviews_365d": 573,
         "sitelinks": 1,
         "globalusage": 17
       },
@@ -25640,10 +25672,10 @@
       "height": 4365,
       "tags": [],
       "popularity": {
-        "score": 40.9,
+        "score": 41.3,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 29
+        "globalusage": 30
       },
       "meta": {
         "Collection": "Musée d'Orsay",
@@ -25678,10 +25710,10 @@
       "height": 5031,
       "tags": [],
       "popularity": {
-        "score": 37.8,
+        "score": 37.4,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 21
+        "globalusage": 20
       },
       "meta": {
         "Collection": "National Galleries Scotland",
@@ -25992,8 +26024,8 @@
       "height": 5353,
       "tags": [],
       "popularity": {
-        "score": 206.6,
-        "pageviews_365d": 886,
+        "score": 207.7,
+        "pageviews_365d": 925,
         "sitelinks": 1,
         "globalusage": 19
       },
@@ -26139,10 +26171,10 @@
       "height": 3297,
       "tags": [],
       "popularity": {
-        "score": 231,
-        "pageviews_365d": 1618,
+        "score": 232.8,
+        "pageviews_365d": 1703,
         "sitelinks": 2,
-        "globalusage": 33
+        "globalusage": 35
       },
       "meta": {
         "Collection": "Tate",
@@ -26176,8 +26208,8 @@
       "height": 4001,
       "tags": [],
       "popularity": {
-        "score": 236,
-        "pageviews_365d": 2448,
+        "score": 236.3,
+        "pageviews_365d": 2478,
         "sitelinks": 2,
         "globalusage": 19
       },
@@ -26386,10 +26418,10 @@
       "height": 1061,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 30.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 21
+        "globalusage": 20
       },
       "meta": {},
       "extras": {
@@ -26622,10 +26654,10 @@
       "height": 3629,
       "tags": [],
       "popularity": {
-        "score": 37.4,
+        "score": 36.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 20
+        "globalusage": 19
       },
       "meta": {
         "Collection": "National Museum of Serbia",
@@ -26838,10 +26870,10 @@
       "height": 5635,
       "tags": [],
       "popularity": {
-        "score": 43.8,
+        "score": 44.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 79
+        "globalusage": 81
       },
       "meta": {
         "Collection": "Musée Marmottan Monet",
@@ -27092,8 +27124,8 @@
       "height": 2522,
       "tags": [],
       "popularity": {
-        "score": 171.8,
-        "pageviews_365d": 204,
+        "score": 174.2,
+        "pageviews_365d": 225,
         "sitelinks": 1,
         "globalusage": 23
       },
@@ -27445,10 +27477,10 @@
       "height": 5995,
       "tags": [],
       "popularity": {
-        "score": 31.8,
+        "score": 31.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 23
+        "globalusage": 22
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston",
@@ -27520,8 +27552,8 @@
       "height": 2449,
       "tags": [],
       "popularity": {
-        "score": 198.3,
-        "pageviews_365d": 437,
+        "score": 199,
+        "pageviews_365d": 450,
         "sitelinks": 2,
         "globalusage": 33
       },
@@ -27632,10 +27664,10 @@
       "height": 1280,
       "tags": [],
       "popularity": {
-        "score": 25.6,
+        "score": 24.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 12
+        "globalusage": 11
       },
       "meta": {
         "Collection": "Basil and Elise Goulandris Foundation",
@@ -27778,10 +27810,10 @@
       "height": 1537,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -27810,10 +27842,10 @@
       "height": 768,
       "tags": [],
       "popularity": {
-        "score": 34.7,
+        "score": 34,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 15
+        "globalusage": 14
       },
       "meta": {
         "Collection": "Princeton Art Museum"
@@ -27987,8 +28019,8 @@
       "height": 10423,
       "tags": [],
       "popularity": {
-        "score": 134.1,
-        "pageviews_365d": 59,
+        "score": 135.4,
+        "pageviews_365d": 62,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -28024,8 +28056,8 @@
       "height": 10000,
       "tags": [],
       "popularity": {
-        "score": 166,
-        "pageviews_365d": 214,
+        "score": 166.7,
+        "pageviews_365d": 220,
         "sitelinks": 2,
         "globalusage": 7
       },
@@ -28061,10 +28093,10 @@
       "height": 9521,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 34,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 14
       },
       "meta": {
         "Collection": "J. Paul Getty Museum",
@@ -28170,10 +28202,10 @@
       "height": 3557,
       "tags": [],
       "popularity": {
-        "score": 198.8,
-        "pageviews_365d": 648,
+        "score": 198.6,
+        "pageviews_365d": 657,
         "sitelinks": 1,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "Israel Museum"
@@ -28238,10 +28270,10 @@
       "height": 535,
       "tags": [],
       "popularity": {
-        "score": 34.3,
+        "score": 34.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 30
+        "globalusage": 31
       },
       "meta": {
         "Collection": "Brooklyn Museum"
@@ -28310,10 +28342,10 @@
       "height": 3456,
       "tags": [],
       "popularity": {
-        "score": 34,
+        "score": 33.3,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 14
+        "globalusage": 13
       },
       "meta": {
         "Collection": "Philadelphia Museum of Art"
@@ -28593,10 +28625,10 @@
       "height": 2784,
       "tags": [],
       "popularity": {
-        "score": 36.6,
+        "score": 36.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 38
+        "globalusage": 39
       },
       "meta": {
         "Collection": "Kunsthaus Zürich"
@@ -28735,8 +28767,8 @@
       "height": 2369,
       "tags": [],
       "popularity": {
-        "score": 205.2,
-        "pageviews_365d": 756,
+        "score": 207.6,
+        "pageviews_365d": 830,
         "sitelinks": 1,
         "globalusage": 25
       },
@@ -28843,8 +28875,8 @@
       "height": 600,
       "tags": [],
       "popularity": {
-        "score": 198,
-        "pageviews_365d": 604,
+        "score": 194.5,
+        "pageviews_365d": 526,
         "sitelinks": 1,
         "globalusage": 21
       },
@@ -28879,8 +28911,8 @@
       "height": 4000,
       "tags": [],
       "popularity": {
-        "score": 164.4,
-        "pageviews_365d": 249,
+        "score": 167.5,
+        "pageviews_365d": 282,
         "sitelinks": 1,
         "globalusage": 6
       },
@@ -28915,10 +28947,10 @@
       "height": 2493,
       "tags": [],
       "popularity": {
-        "score": 28.3,
+        "score": 27.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Ny Carlsberg Glyptotek"
@@ -28951,8 +28983,8 @@
       "height": 635,
       "tags": [],
       "popularity": {
-        "score": 191.5,
-        "pageviews_365d": 667,
+        "score": 191.9,
+        "pageviews_365d": 677,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -29060,8 +29092,8 @@
       "height": 549,
       "tags": [],
       "popularity": {
-        "score": 217,
-        "pageviews_365d": 1573,
+        "score": 217.2,
+        "pageviews_365d": 1588,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -29306,8 +29338,8 @@
       "height": 3821,
       "tags": [],
       "popularity": {
-        "score": 180.5,
-        "pageviews_365d": 325,
+        "score": 184.3,
+        "pageviews_365d": 379,
         "sitelinks": 1,
         "globalusage": 17
       },
@@ -29630,10 +29662,10 @@
       "height": 731,
       "tags": [],
       "popularity": {
-        "score": 202,
-        "pageviews_365d": 852,
+        "score": 204.1,
+        "pageviews_365d": 901,
         "sitelinks": 1,
-        "globalusage": 13
+        "globalusage": 14
       },
       "meta": {
         "Collection": "Fondazione Magnani-Rocca"
@@ -29777,10 +29809,10 @@
       "height": 2936,
       "tags": [],
       "popularity": {
-        "score": 30,
+        "score": 29.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 19
+        "globalusage": 18
       },
       "meta": {
         "Collection": "White House",
@@ -29888,8 +29920,8 @@
       "height": 2012,
       "tags": [],
       "popularity": {
-        "score": 220.8,
-        "pageviews_365d": 1389,
+        "score": 220.7,
+        "pageviews_365d": 1381,
         "sitelinks": 2,
         "globalusage": 17
       },
@@ -29924,8 +29956,8 @@
       "height": 599,
       "tags": [],
       "popularity": {
-        "score": 198.7,
-        "pageviews_365d": 755,
+        "score": 199.3,
+        "pageviews_365d": 775,
         "sitelinks": 2,
         "globalusage": 8
       },
@@ -30422,8 +30454,8 @@
       "height": 480,
       "tags": [],
       "popularity": {
-        "score": 245.4,
-        "pageviews_365d": 3111,
+        "score": 245.1,
+        "pageviews_365d": 3072,
         "sitelinks": 1,
         "globalusage": 41
       },
@@ -30532,10 +30564,10 @@
       "height": 315,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Mohamed Mahmoud Khalil Museum",
@@ -30717,8 +30749,8 @@
       "height": 3225,
       "tags": [],
       "popularity": {
-        "score": 267.6,
-        "pageviews_365d": 14002,
+        "score": 270,
+        "pageviews_365d": 15408,
         "sitelinks": 1,
         "globalusage": 8
       },
@@ -30827,8 +30859,8 @@
       "height": 4127,
       "tags": [],
       "popularity": {
-        "score": 207.9,
-        "pageviews_365d": 783,
+        "score": 207.8,
+        "pageviews_365d": 782,
         "sitelinks": 1,
         "globalusage": 30
       },
@@ -30898,8 +30930,8 @@
       "height": 1242,
       "tags": [],
       "popularity": {
-        "score": 312.9,
-        "pageviews_365d": 38966,
+        "score": 313.5,
+        "pageviews_365d": 39931,
         "sitelinks": 4,
         "globalusage": 25
       },
@@ -30936,8 +30968,8 @@
       "height": 5821,
       "tags": [],
       "popularity": {
-        "score": 283.8,
-        "pageviews_365d": 16765,
+        "score": 284.4,
+        "pageviews_365d": 17180,
         "sitelinks": 1,
         "globalusage": 28
       },
@@ -31110,8 +31142,8 @@
       "height": 2372,
       "tags": [],
       "popularity": {
-        "score": 227.1,
-        "pageviews_365d": 2013,
+        "score": 227.9,
+        "pageviews_365d": 2079,
         "sitelinks": 1,
         "globalusage": 19
       },
@@ -31184,10 +31216,10 @@
       "height": 4081,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 33.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 27
+        "globalusage": 28
       },
       "meta": {
         "Collection": "Q1117704",
@@ -31332,10 +31364,10 @@
       "height": 216,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Mohamed Mahmoud Khalil Museum",
@@ -31443,8 +31475,8 @@
       "height": 3231,
       "tags": [],
       "popularity": {
-        "score": 247.5,
-        "pageviews_365d": 3961,
+        "score": 247.9,
+        "pageviews_365d": 4015,
         "sitelinks": 2,
         "globalusage": 18
       },
@@ -31517,8 +31549,8 @@
       "height": 871,
       "tags": [],
       "popularity": {
-        "score": 347.7,
-        "pageviews_365d": 76372,
+        "score": 346.9,
+        "pageviews_365d": 73939,
         "sitelinks": 14,
         "globalusage": 51
       },
@@ -31622,10 +31654,10 @@
       "height": 996,
       "tags": [],
       "popularity": {
-        "score": 28.9,
+        "score": 28.3,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 17
+        "globalusage": 16
       },
       "meta": {},
       "extras": {
@@ -32013,8 +32045,8 @@
       "height": 3618,
       "tags": [],
       "popularity": {
-        "score": 222.8,
-        "pageviews_365d": 1440,
+        "score": 223.2,
+        "pageviews_365d": 1467,
         "sitelinks": 3,
         "globalusage": 14
       },
@@ -32433,10 +32465,10 @@
       "height": 2447,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 31.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 21
+        "globalusage": 22
       },
       "meta": {
         "Collection": "Matsukata Collection",
@@ -32721,10 +32753,10 @@
       "height": 469,
       "tags": [],
       "popularity": {
-        "score": 28.3,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 16
+        "globalusage": 17
       },
       "meta": {
         "Collection": "Art Gallery of Ontario",
@@ -32758,10 +32790,10 @@
       "height": 2082,
       "tags": [],
       "popularity": {
-        "score": 30.4,
+        "score": 30.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 20
+        "globalusage": 21
       },
       "meta": {
         "Collection": "Museum of Fine Arts of Lyon",
@@ -32791,10 +32823,10 @@
       "height": 1908,
       "tags": [],
       "popularity": {
-        "score": 28.3,
+        "score": 28.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 16
+        "globalusage": 17
       },
       "meta": {
         "Collection": "Harvard Art Museums",
@@ -33693,10 +33725,10 @@
       "height": 662,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 33,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 27
+        "globalusage": 26
       },
       "meta": {
         "Collection": "Museum of Fine Arts, St. Petersburg, Florida, USA",
@@ -33726,8 +33758,8 @@
       "height": 1752,
       "tags": [],
       "popularity": {
-        "score": 174.6,
-        "pageviews_365d": 248,
+        "score": 177.1,
+        "pageviews_365d": 274,
         "sitelinks": 2,
         "globalusage": 12
       },
@@ -33837,10 +33869,10 @@
       "height": 889,
       "tags": [],
       "popularity": {
-        "score": 52.6,
+        "score": 52.7,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 95
+        "globalusage": 96
       },
       "meta": {
         "Collection": "Musée d'Orsay",
@@ -34018,8 +34050,8 @@
       "height": 1604,
       "tags": [],
       "popularity": {
-        "score": 240,
-        "pageviews_365d": 2346,
+        "score": 240.9,
+        "pageviews_365d": 2433,
         "sitelinks": 2,
         "globalusage": 32
       },
@@ -35143,8 +35175,8 @@
       "height": 5001,
       "tags": [],
       "popularity": {
-        "score": 196.5,
-        "pageviews_365d": 503,
+        "score": 200.1,
+        "pageviews_365d": 581,
         "sitelinks": 1,
         "globalusage": 29
       },
@@ -35176,8 +35208,8 @@
       "height": 425,
       "tags": [],
       "popularity": {
-        "score": 203.1,
-        "pageviews_365d": 843,
+        "score": 203.8,
+        "pageviews_365d": 868,
         "sitelinks": 1,
         "globalusage": 15
       },
@@ -35206,10 +35238,10 @@
       "height": 1654,
       "tags": [],
       "popularity": {
-        "score": 24,
+        "score": 23,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 10
+        "globalusage": 9
       },
       "meta": {
         "Collection": "Mohamed Mahmoud Khalil Museum",
@@ -36130,8 +36162,8 @@
       "height": 10488,
       "tags": [],
       "popularity": {
-        "score": 204.5,
-        "pageviews_365d": 941,
+        "score": 205.4,
+        "pageviews_365d": 975,
         "sitelinks": 1,
         "globalusage": 13
       },
@@ -36236,8 +36268,8 @@
       "height": 1966,
       "tags": [],
       "popularity": {
-        "score": 195.6,
-        "pageviews_365d": 531,
+        "score": 198.9,
+        "pageviews_365d": 606,
         "sitelinks": 2,
         "globalusage": 15
       },
@@ -36306,10 +36338,10 @@
       "height": 1293,
       "tags": [],
       "popularity": {
-        "score": 202,
-        "pageviews_365d": 564,
+        "score": 205.6,
+        "pageviews_365d": 642,
         "sitelinks": 2,
-        "globalusage": 25
+        "globalusage": 26
       },
       "meta": {
         "Collection": "Impressionism: The Hasso Plattner Collection"
@@ -36684,10 +36716,10 @@
       "height": 1758,
       "tags": [],
       "popularity": {
-        "score": 342.3,
-        "pageviews_365d": 64665,
+        "score": 341.5,
+        "pageviews_365d": 63218,
         "sitelinks": 12,
-        "globalusage": 52
+        "globalusage": 51
       },
       "meta": {
         "Collection": "Amgueddfa Cymru – Museum Wales"
@@ -36720,10 +36752,10 @@
       "height": 4710,
       "tags": [],
       "popularity": {
-        "score": 33.3,
+        "score": 33.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 27
+        "globalusage": 28
       },
       "meta": {
         "Collection": "Q1117704"
@@ -36792,8 +36824,8 @@
       "height": 2712,
       "tags": [],
       "popularity": {
-        "score": 295.6,
-        "pageviews_365d": 11944,
+        "score": 295.9,
+        "pageviews_365d": 12090,
         "sitelinks": 8,
         "globalusage": 48
       },
@@ -36864,10 +36896,10 @@
       "height": 1748,
       "tags": [],
       "popularity": {
-        "score": 311.8,
-        "pageviews_365d": 18645,
+        "score": 312,
+        "pageviews_365d": 18730,
         "sitelinks": 9,
-        "globalusage": 72
+        "globalusage": 73
       },
       "meta": {
         "Collection": "Museum of Fine Arts Boston"
@@ -36900,10 +36932,10 @@
       "height": 1206,
       "tags": [],
       "popularity": {
-        "score": 40.6,
+        "score": 40.9,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 28
+        "globalusage": 29
       },
       "meta": {
         "Collection": "Fine Arts Museums of San Francisco"
@@ -37164,7 +37196,7 @@
         "wildenstein": "1769",
         "source": "wikidata",
         "dimensions": {
-          "height_cm": 73,
+          "height_cm": 7300000000000000000,
           "width_cm": 92.5
         },
         "license": {
@@ -38230,8 +38262,8 @@
       "height": 2818,
       "tags": [],
       "popularity": {
-        "score": 274.6,
-        "pageviews_365d": 8275,
+        "score": 275,
+        "pageviews_365d": 8408,
         "sitelinks": 4,
         "globalusage": 26
       },
@@ -38299,10 +38331,10 @@
       "height": 4173,
       "tags": [],
       "popularity": {
-        "score": 48,
+        "score": 48.2,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 60
+        "globalusage": 61
       },
       "meta": {
         "Collection": "Bavarian State Painting Collections",
@@ -38738,8 +38770,8 @@
       "height": 8363,
       "tags": [],
       "popularity": {
-        "score": 190.5,
-        "pageviews_365d": 457,
+        "score": 192.5,
+        "pageviews_365d": 494,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -38809,10 +38841,10 @@
       "height": 2706,
       "tags": [],
       "popularity": {
-        "score": 27.1,
+        "score": 26.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 14
+        "globalusage": 13
       },
       "meta": {
         "Collection": "McNay Art Museum",
@@ -38914,8 +38946,8 @@
       "height": 2277,
       "tags": [],
       "popularity": {
-        "score": 250.3,
-        "pageviews_365d": 4171,
+        "score": 250.2,
+        "pageviews_365d": 4161,
         "sitelinks": 2,
         "globalusage": 21
       },
@@ -39237,8 +39269,8 @@
       "height": 492,
       "tags": [],
       "popularity": {
-        "score": 213.5,
-        "pageviews_365d": 1260,
+        "score": 213.8,
+        "pageviews_365d": 1277,
         "sitelinks": 2,
         "globalusage": 10
       },
@@ -39822,10 +39854,10 @@
       "height": 1976,
       "tags": [],
       "popularity": {
-        "score": 42.5,
+        "score": 43,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 34
+        "globalusage": 36
       },
       "meta": {
         "Collection": "Honolulu Museum of Art",
@@ -39859,10 +39891,10 @@
       "height": 1221,
       "tags": [],
       "popularity": {
-        "score": 277.5,
-        "pageviews_365d": 6463,
+        "score": 281,
+        "pageviews_365d": 7354,
         "sitelinks": 6,
-        "globalusage": 47
+        "globalusage": 48
       },
       "meta": {
         "Collection": "Columbus Museum of Art"
@@ -39931,10 +39963,10 @@
       "height": 2991,
       "tags": [],
       "popularity": {
-        "score": 212.6,
-        "pageviews_365d": 862,
+        "score": 214.2,
+        "pageviews_365d": 911,
         "sitelinks": 1,
-        "globalusage": 38
+        "globalusage": 39
       },
       "meta": {
         "Collection": "Kimbell Art Museum"
@@ -40157,10 +40189,10 @@
       "height": 619,
       "tags": [],
       "popularity": {
-        "score": 315.7,
-        "pageviews_365d": 25709,
+        "score": 315.1,
+        "pageviews_365d": 25019,
         "sitelinks": 6,
-        "globalusage": 68
+        "globalusage": 69
       },
       "meta": {
         "Collection": "Metropolitan Museum of Art",
@@ -40194,10 +40226,10 @@
       "height": 9344,
       "tags": [],
       "popularity": {
-        "score": 19.5,
+        "score": 20.8,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 6
+        "globalusage": 7
       },
       "meta": {
         "Collection": "Tel Aviv Museum of Art",
@@ -40338,8 +40370,8 @@
       "height": 817,
       "tags": [],
       "popularity": {
-        "score": 222.8,
-        "pageviews_365d": 1716,
+        "score": 223.4,
+        "pageviews_365d": 1757,
         "sitelinks": 2,
         "globalusage": 12
       },
@@ -40808,10 +40840,10 @@
       "height": 1440,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -41196,10 +41228,10 @@
       "height": 7188,
       "tags": [],
       "popularity": {
-        "score": 36.6,
+        "score": 36.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 38
+        "globalusage": 39
       },
       "meta": {
         "Collection": "Kunstmuseum Den Haag"
@@ -41864,8 +41896,8 @@
       "height": 723,
       "tags": [],
       "popularity": {
-        "score": 201.5,
-        "pageviews_365d": 934,
+        "score": 202.7,
+        "pageviews_365d": 982,
         "sitelinks": 2,
         "globalusage": 6
       },
@@ -41938,10 +41970,10 @@
       "height": 394,
       "tags": [],
       "popularity": {
-        "score": 35.8,
+        "score": 36.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 35
+        "globalusage": 36
       },
       "meta": {
         "Series": "haystacks"
@@ -42011,8 +42043,8 @@
       "height": 8034,
       "tags": [],
       "popularity": {
-        "score": 263.3,
-        "pageviews_365d": 6857,
+        "score": 263.4,
+        "pageviews_365d": 6886,
         "sitelinks": 6,
         "globalusage": 9
       },
@@ -42116,10 +42148,10 @@
       "height": 2620,
       "tags": [],
       "popularity": {
-        "score": 33.7,
+        "score": 34.3,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 28
+        "globalusage": 30
       },
       "meta": {
         "Collection": "Art Institute of Chicago",
@@ -42153,8 +42185,8 @@
       "height": 5936,
       "tags": [],
       "popularity": {
-        "score": 257.9,
-        "pageviews_365d": 4013,
+        "score": 258.1,
+        "pageviews_365d": 4056,
         "sitelinks": 4,
         "globalusage": 30
       },
@@ -42190,10 +42222,10 @@
       "height": 3637,
       "tags": [],
       "popularity": {
-        "score": 234,
-        "pageviews_365d": 2765,
-        "sitelinks": 3,
-        "globalusage": 8
+        "score": 247.4,
+        "pageviews_365d": 3852,
+        "sitelinks": 4,
+        "globalusage": 11
       },
       "meta": {},
       "extras": {
@@ -42222,8 +42254,8 @@
       "height": 800,
       "tags": [],
       "popularity": {
-        "score": 223.6,
-        "pageviews_365d": 1872,
+        "score": 223.8,
+        "pageviews_365d": 1886,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -42355,10 +42387,10 @@
       "height": 1932,
       "tags": [],
       "popularity": {
-        "score": 28.3,
+        "score": 27.7,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 16
+        "globalusage": 15
       },
       "meta": {
         "Collection": "Harvard Art Museums"
@@ -42761,10 +42793,10 @@
       "height": 4800,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 19.5,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 6
       },
       "meta": {},
       "extras": {
@@ -42790,8 +42822,8 @@
       "height": 2002,
       "tags": [],
       "popularity": {
-        "score": 224.5,
-        "pageviews_365d": 1647,
+        "score": 224.7,
+        "pageviews_365d": 1661,
         "sitelinks": 2,
         "globalusage": 16
       },
@@ -42926,8 +42958,8 @@
       "height": 998,
       "tags": [],
       "popularity": {
-        "score": 221,
-        "pageviews_365d": 1681,
+        "score": 220.6,
+        "pageviews_365d": 1655,
         "sitelinks": 1,
         "globalusage": 16
       },
@@ -43021,6 +43053,42 @@
       }
     },
     {
+      "id": "w-63",
+      "title": "Luncheon on the Grass",
+      "year": null,
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/74/Monet_dejeunersurlherbe.jpg",
+      "full": "https://upload.wikimedia.org/wikipedia/commons/7/74/Monet_dejeunersurlherbe.jpg",
+      "width": 894,
+      "height": 1024,
+      "tags": [],
+      "popularity": {
+        "score": 366.7,
+        "pageviews_365d": 103778,
+        "sitelinks": 19,
+        "globalusage": 121
+      },
+      "meta": {
+        "Collection": "Musée d'Orsay"
+      },
+      "extras": {
+        "qid": "Q1167912",
+        "catalog_number": "63",
+        "wildenstein": "63",
+        "source": "wikidata",
+        "dimensions": {
+          "height_cm": 218,
+          "width_cm": 248.9
+        },
+        "license": {
+          "short_name": "Public domain",
+          "url": null,
+          "usage_terms": "Public domain",
+          "credit": null,
+          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
+        }
+      }
+    },
+    {
       "id": "w-867",
       "title": "Maison de jardinier 1884 (W867)",
       "year": null,
@@ -43050,42 +43118,6 @@
       }
     },
     {
-      "id": "w-54",
-      "title": "Man with a Parasol",
-      "year": null,
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle_-_2334_-_Kunsthaus_Z%C3%BCrich.jpg",
-      "full": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Claude_Monet_-_L%E2%80%99Homme_%C3%A0_l%E2%80%99ombrelle_-_2334_-_Kunsthaus_Z%C3%BCrich.jpg",
-      "width": 725,
-      "height": 1200,
-      "tags": [],
-      "popularity": {
-        "score": 28.9,
-        "pageviews_365d": 0,
-        "sitelinks": 1,
-        "globalusage": 8
-      },
-      "meta": {
-        "Collection": "Kunsthaus Zürich"
-      },
-      "extras": {
-        "qid": "Q50807967",
-        "catalog_number": "54",
-        "wildenstein": "54",
-        "source": "wikidata",
-        "dimensions": {
-          "height_cm": 99,
-          "width_cm": 61
-        },
-        "license": {
-          "short_name": "Public domain",
-          "url": null,
-          "usage_terms": "Public domain",
-          "credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://collection.kunsthaus.ch/en/collection/item/2816/\">Kunsthaus Zürich</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:OOjs_UI_icon_edit-ltr-progressive.svg\" class=\"mw-file-description\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
-          "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Monet\" class=\"extiw\" title=\"w:en:Claude Monet\"><span title=\"French painter (1840–1926)\">Claude Monet</span></a></bdi>"
-        }
-      }
-    },
-    {
       "id": "w-105",
       "title": "Monet - ice-floes-on-the-seine-at-bougival-1868",
       "year": null,
@@ -43095,8 +43127,8 @@
       "height": 1200,
       "tags": [],
       "popularity": {
-        "score": 217.1,
-        "pageviews_365d": 1326,
+        "score": 218.2,
+        "pageviews_365d": 1385,
         "sitelinks": 2,
         "globalusage": 13
       },
@@ -43264,8 +43296,8 @@
       "height": 1868,
       "tags": [],
       "popularity": {
-        "score": 214.3,
-        "pageviews_365d": 776,
+        "score": 214.8,
+        "pageviews_365d": 792,
         "sitelinks": 2,
         "globalusage": 39
       },
@@ -43407,10 +43439,10 @@
       "height": 1074,
       "tags": [],
       "popularity": {
-        "score": 37.8,
+        "score": 38.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 43
+        "globalusage": 44
       },
       "meta": {
         "Collection": "Musée Marmottan Monet",
@@ -43615,8 +43647,8 @@
       "height": 803,
       "tags": [],
       "popularity": {
-        "score": 222,
-        "pageviews_365d": 1371,
+        "score": 222.4,
+        "pageviews_365d": 1392,
         "sitelinks": 2,
         "globalusage": 20
       },
@@ -43781,10 +43813,10 @@
       "height": 4632,
       "tags": [],
       "popularity": {
-        "score": 36.9,
+        "score": 37.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 39
+        "globalusage": 40
       },
       "meta": {
         "Collection": "Batliner Collection"
@@ -43882,10 +43914,10 @@
       "height": 3493,
       "tags": [],
       "popularity": {
-        "score": 30.9,
+        "score": 30.4,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 21
+        "globalusage": 20
       },
       "meta": {
         "Collection": "São Paulo Museum of Art"
@@ -43984,8 +44016,8 @@
       "height": 3408,
       "tags": [],
       "popularity": {
-        "score": 258.8,
-        "pageviews_365d": 7478,
+        "score": 259,
+        "pageviews_365d": 7536,
         "sitelinks": 2,
         "globalusage": 11
       },
@@ -44020,8 +44052,8 @@
       "height": 3893,
       "tags": [],
       "popularity": {
-        "score": 242.3,
-        "pageviews_365d": 1962,
+        "score": 245,
+        "pageviews_365d": 2190,
         "sitelinks": 4,
         "globalusage": 38
       },
@@ -44092,10 +44124,10 @@
       "height": 14500,
       "tags": [],
       "popularity": {
-        "score": 302.1,
-        "pageviews_365d": 13772,
-        "sitelinks": 9,
-        "globalusage": 58
+        "score": 304,
+        "pageviews_365d": 14118,
+        "sitelinks": 10,
+        "globalusage": 60
       },
       "meta": {
         "Collection": "Cleveland Museum of Art"
@@ -44128,10 +44160,10 @@
       "height": 2655,
       "tags": [],
       "popularity": {
-        "score": 36.4,
+        "score": 36.6,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 37
+        "globalusage": 38
       },
       "meta": {
         "Collection": "Musée Marmottan Monet"
@@ -44512,10 +44544,10 @@
       "height": 1096,
       "tags": [],
       "popularity": {
-        "score": 47.4,
+        "score": 47.5,
         "pageviews_365d": 0,
         "sitelinks": 1,
-        "globalusage": 56
+        "globalusage": 57
       },
       "meta": {
         "Series": "nympheas"
@@ -45392,10 +45424,10 @@
       "height": 3577,
       "tags": [],
       "popularity": {
-        "score": 195,
-        "pageviews_365d": 359,
+        "score": 197.2,
+        "pageviews_365d": 387,
         "sitelinks": 1,
-        "globalusage": 59
+        "globalusage": 61
       },
       "meta": {
         "Collection": "National Gallery",
@@ -45609,10 +45641,10 @@
       "height": 1215,
       "tags": [],
       "popularity": {
-        "score": 43.9,
+        "score": 44.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 80
+        "globalusage": 81
       },
       "meta": {
         "Series": "nympheas"
@@ -45776,8 +45808,8 @@
       "height": 2118,
       "tags": [],
       "popularity": {
-        "score": 220.2,
-        "pageviews_365d": 889,
+        "score": 221.2,
+        "pageviews_365d": 925,
         "sitelinks": 4,
         "globalusage": 30
       },
@@ -46837,10 +46869,10 @@
       "height": 278,
       "tags": [],
       "popularity": {
-        "score": 6.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 1
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -49099,10 +49131,10 @@
       "height": 417,
       "tags": [],
       "popularity": {
-        "score": 16.1,
+        "score": 17.9,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 4
+        "globalusage": 5
       },
       "meta": {},
       "extras": {
@@ -49157,10 +49189,10 @@
       "height": 539,
       "tags": [],
       "popularity": {
-        "score": 20.8,
+        "score": 22,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 7
+        "globalusage": 8
       },
       "meta": {},
       "extras": {
@@ -67746,10 +67778,10 @@
       "height": 256,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -69109,10 +69141,10 @@
       "height": 254,
       "tags": [],
       "popularity": {
-        "score": 6.9,
+        "score": 11,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 1
+        "globalusage": 2
       },
       "meta": {},
       "extras": {
@@ -69196,10 +69228,10 @@
       "height": 257,
       "tags": [],
       "popularity": {
-        "score": 13.9,
+        "score": 16.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 3
+        "globalusage": 4
       },
       "meta": {},
       "extras": {
@@ -69769,7 +69801,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T12:32:54.444Z",
+    "generated": "2026-12-02T00:48:42.128Z",
     "artist": {
       "qid": "Q296",
       "name": "Claude Monet",
@@ -69780,6 +69812,6 @@
       "label": "paintings",
       "manifestKey": "paintings"
     },
-    "count": 2117
+    "count": 2118
   }
 }

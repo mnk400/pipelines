@@ -1461,10 +1461,10 @@
       "height": 1322,
       "tags": [],
       "popularity": {
-        "score": 36.9,
+        "score": 37.1,
         "pageviews_365d": 0,
         "sitelinks": 0,
-        "globalusage": 39
+        "globalusage": 40
       },
       "meta": {},
       "extras": {
@@ -2561,7 +2561,7 @@
   ],
   "source": {
     "generator": "pipelines-paintings",
-    "generated": "2026-11-01T13:23:07.296Z",
+    "generated": "2026-12-02T01:14:41.853Z",
     "artist": {
       "qid": "Q3735411",
       "name": "Edwin Lord Weeks",
