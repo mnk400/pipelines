@@ -1,0 +1,91 @@
+{
+  "artist": {
+    "qid": "Q1342683",
+    "name": "John Henry Twachtman",
+    "slug": "twachtman"
+  },
+  "work": {
+    "qid": "Q3305213",
+    "label": "paintings",
+    "manifestKey": "paintings"
+  },
+  "commonsCategory": {
+    "title": "Category:Paintings by John Henry Twachtman",
+    "sourceName": "commons-category",
+    "titleStripPatterns": [
+      "\\s+\\([0-9a-f]{8}-[0-9a-f-]+\\)$",
+      "^Brooklyn Museum\\s*-\\s*",
+      "\\s+-\\s+John Henry Twachtman(\\s+-\\s+overall)?$",
+      "^John Henry Twachtman\\s*-\\s*",
+      "^Twachtman-John-Henry-",
+      "^Twachtman,?\\s+John\\s+",
+      "^Twachtman,\\s*",
+      "^John-?Twachtman[\\s-]+",
+      "^JHTwachtman",
+      "\\s+(painting\\s+)?by (John\\s+)?(Henry\\s+|H\\.?\\s+)?Twachtman.*$",
+      "\\s+John Twachtman.*$",
+      "\\s+twachtman$",
+      "\\s+-\\s+(Google Art Project|promised gift.*|[0-9][0-9A-Z.\\-]*\\s+-\\s+.*)$",
+      "\\s+MET DP[0-9]+$",
+      "\\s+LACMA\\s+.*$",
+      "\\s+\\((ca\\.\\s*)?[0-9]{4}\\).*$",
+      ",\\s*(c\\.\\s*|ca\\.?\\s*)?[0-9]{4}.*$",
+      "\\s+c\\.?[0-9]{4}$",
+      "^['\"]+",
+      "['\"]+$"
+    ],
+    "excludeFilePatterns": [
+      "American railway",
+      "Twachtman 001|Twachtman 1\\.jpg$|Twachtman ?(9|21)\\.jpg$|Art Institute of Chicago-0988|El Paso Museum of Art|黃石",
+      "^File:Twachtman John (Arques la Bataille|Court of Honor|Spring Landscape|Springtime)",
+      "^File:John-Twachtman Spring-Landscape",
+      "^File:John Henry Twachtman - The White Bridge(\\.jpg| - Google Art Project)",
+      "ponte bianco|congelato|giorno d'estate|venezia, 1877|WLA ima Twachtman|16v1",
+      "Dredging in the East River|^File:Fishing Boats at Gloucester John|JohnTwachtman-Hemlock Pool",
+      "^File:John Twachtman Emerald Pool|^File:Brooklyn Museum - Meadow Flowers|^File:My-summer-studio",
+      "^File:'The Coast Scene'|^File:John Henry Twachtman - The Rainbow's Source\\.jpg|The Shore \\(ca\\. 1879\\)\\.jpg$",
+      "^File:Twachtman, Inlet|^File:\"J\\. Alden Weir's Cottage\""
+    ],
+    "titleOverrides": {
+      "File:John-Henry-Twachtman-Artist-s-Home-In-Autumn-Greenwich-Connecticut.jpg": "Artist's Home in Autumn, Greenwich, Connecticut",
+      "File:SNOW Twachtman.PNG": "Snow",
+      "File:SUMMER AFTERNOON .PNG": "Summer Afternoon (Figures on a Bridge)",
+      "File:John henry twachtman, bloody run, 1882.jpg": "Bloody Run",
+      "File:John henry twachtman, cascata, 1895-99.jpg": "Cascade",
+      "File:John henry twatchtman, scena nevosa, 1882.jpg": "Snow Scene",
+      "File:John h. twatchtman, old holley house, cos cob, 1901.jpg": "Old Holley House, Cos Cob",
+      "File:John Henry Twachtman - Paisaje.jpg": "Landscape",
+      "File:John Henry Twachman - Paysage d'hiver.jpg": "Winter Landscape",
+      "File:Twachtman John L-Etang.jpg": "L'Étang",
+      "File:Twachtman, Canalscene, Holland.jpg": "Canal Scene, Holland",
+      "File:Holland meadows johnhenry-twachtman.jpg": "Holland Meadows",
+      "File:Captain Bickford's Float, by John Henry Twachtman.jpg": "Captain Bickford's Float"
+    }
+  },
+  "seriesRules": [
+    {
+      "name": "winter",
+      "pattern": "\\b(snow|snowbound|winter|wintry|ice|icebound|frozen|february)\\b"
+    },
+    {
+      "name": "waterfalls",
+      "pattern": "\\b(falls?|waterfall|cascade|rapids|yellowstone|niagara|pool|brook|torrent|bloody run|rainbow.s source)\\b"
+    },
+    {
+      "name": "harbor",
+      "pattern": "\\b(harbou?r|gloucester|boats?|wharf|inlet|coast|shore|float|lighthouse|dock|anchor|dredging|seine)\\b"
+    },
+    {
+      "name": "europe",
+      "pattern": "(\\b(venice|venetian|canal|holland|dordrecht|windmills?|arques|flanders|tuscan|fujiyama)\\b|[ée]tang)"
+    },
+    {
+      "name": "greenwich",
+      "pattern": "\\b(my house|home|cos cob|greenwich|holley|brush house|studio|white bridge|branchville|weir'?s cottage)\\b"
+    },
+    {
+      "name": "landscape",
+      "pattern": "\\b(landscape|meadows?|flowers|spring|springtime|summer|autumn|october|september|trees?|path|road|river|rain|clouds|misty|lilacs|reflections|farm)\\b"
+    }
+  ]
+}

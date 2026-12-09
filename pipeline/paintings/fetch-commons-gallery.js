@@ -40,6 +40,9 @@ function titleFromFilename(fileTitle, catalogNumber) {
 }
 
 function titleFromCategoryFile(fileTitle) {
+  const override = categoryConfig.titleOverrides?.[fileTitle];
+  if (override) return override;
+
   const basename = decodeURIComponent(fileTitle.replace(/^File:/, ""))
     .replace(/\.[^.]+$/, "")
     .replace(/_/g, " ")

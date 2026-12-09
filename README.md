@@ -69,7 +69,7 @@ manik.cc/pipelines/paintings/gwen-john/manifest.json
 manik.cc/pipelines/paintings/sargent/manifest.json
 manik.cc/pipelines/paintings/kroyer/manifest.json
 manik.cc/pipelines/paintings/cassatt/manifest.json
-manik.cc/pipelines/paintings/renoir/manifest.json
+manik.cc/pipelines/paintings/twachtman/manifest.json
 ```
 
 GitHub Pages serves `docs/`, Cloudflare handles caching and CORS.
